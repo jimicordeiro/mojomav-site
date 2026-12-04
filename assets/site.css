@@ -125,7 +125,7 @@ footer .signup{margin-left:auto;flex-shrink:0}
 .site header.top nav a[aria-current="page"]{color:var(--cream)}
 
 .site footer{border-top:1px solid var(--line);padding:40px 0;background:var(--charcoal);margin-top:auto}
-.site footer .wordmark{height:56px;width:auto}
+.site footer .wordmark{height:68px;width:auto}
 .site footer p{font-size:13px;color:var(--cream-dim);letter-spacing:.04em}
 .site footer a{text-decoration:none;border-bottom:1px solid var(--line)}
 .site footer a:hover{color:var(--brass)}
