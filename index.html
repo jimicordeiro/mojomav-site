@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MojoMav</title>
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+</style>
+</head>
+<body class="site">
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="MojoMav" aria-current="page"><img src="assets/lockups/mojomav-parent_lockup-horizontal_mono-white.svg" alt="MojoMav"></a>
+    <nav class="brand-nav" aria-label="Site">
+      <ul>
+        <li><a href="./" aria-current="page">Home</a></li>
+        <li><a href="design/">Design</a></li>
+        <li><a href="chocolate/">Chocolate</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="home">
+    <div class="wrap">
+      <div class="mark">
+        <img src="assets/lockups/mojomav-parent_lockup-stacked_mono-white.svg" alt="MojoMav">
+      </div>
+      <div class="entries">
+        <a class="entry" href="design/">
+          <img src="assets/entry-design.jpg" alt="" width="1400" height="1400">
+          <span>Design</span>
+        </a>
+        <a class="entry" href="chocolate/">
+          <img src="assets/entry-chocolate.jpg" alt="" width="1400" height="1400">
+          <span>Chocolate</span>
+        </a>
+      </div>
+      <a class="mail" href="mailto:designs@mojomav.com">designs@mojomav.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+    <img class="wordmark" src="assets/lockups/mojomav-parent_lockup-horizontal_mono-white.svg" alt="MojoMav">
+    <p><a href="https://mojomav.substack.com" target="_blank" rel="noopener">Newsletter</a></p>
+    </div>
+    <form class="signup" action="https://mojomav.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+      <label for="signup-email">MojoMav letters</label>
+      <div class="signup-row">
+        <input type="email" id="signup-email" name="email" required autocomplete="email" spellcheck="false">
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</footer>
+<script src="assets/config.js"></script>
+</body>
+</html>

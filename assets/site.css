@@ -1,0 +1,215 @@
+@font-face{font-family:"Fraunces Local";src:local("Fraunces"),url("fonts/Fraunces-Variable.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Mulish Local";src:local("Mulish"),url("fonts/Mulish-Variable.ttf") format("truetype");font-weight:200 1000;font-display:swap}
+
+/* Shared MojoMav site styles: tokens, header brand nav, footer signup,
+   plus the home, chocolate, and 404 page layouts. */
+
+:root{
+  --charcoal:#2B2A28;
+  --charcoal-deep:#222120;
+  --panel:#32312E;
+  --cream:#F5EFE6;
+  --cream-dim:#C9C2B6;
+  --brass:#C9A66B;
+  --brass-deep:#9C7A45;
+  --lime:#B7D13A;
+  --line:rgba(201,166,107,.28);
+  --serif:"Fraunces","Fraunces Local",Georgia,serif;
+  --sans:"Mulish","Mulish Local","Helvetica Neue",Arial,sans-serif;
+}
+
+/* Brand nav + page nav grouping on the design header */
+header.top .navs{display:flex;align-items:center;gap:34px;flex-wrap:wrap;justify-content:flex-end}
+header.top .brand-nav ul,
+header.top .page-nav ul{display:flex;gap:34px;list-style:none}
+header.top .brand-nav a[aria-current="page"]{color:var(--cream)}
+
+/* Footer signup */
+.footer-grid{display:flex;justify-content:space-between;align-items:center;gap:28px 40px;flex-wrap:wrap}
+.footer-brand{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;min-width:0;flex:1}
+.footer-brand p{min-width:0}
+footer .signup{margin-left:auto;flex-shrink:0}
+@media (min-width:981px){
+  .footer-grid{flex-wrap:nowrap}
+}
+.signup{display:flex;flex-direction:column;gap:10px;min-width:min(100%,280px)}
+.signup label{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass);font-weight:700}
+.signup-row{display:flex;align-items:stretch;width:100%;max-width:420px}
+.signup input[type="email"]{
+  flex:1;min-width:0;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-right:0;
+  color:var(--cream);
+  padding:14px 16px;
+  font-family:var(--sans);
+  font-size:15px;
+  font-weight:400;
+  border-radius:0;
+  outline:none;
+  -webkit-appearance:none;
+  appearance:none;
+}
+.signup input[type="email"]:focus{border-color:var(--brass)}
+.signup button{
+  background:var(--brass);
+  color:var(--charcoal);
+  border:1px solid var(--brass);
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:12px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  padding:14px 20px;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.signup button:hover{background:var(--cream);border-color:var(--cream);color:var(--charcoal)}
+
+@media (max-width:980px){
+  header.top .navs{gap:18px}
+  header.top .brand-nav ul{gap:22px}
+}
+@media (max-width:800px){
+  .footer-grid,footer .signup{margin-left:0}
+}
+@media (max-width:600px){
+  .footer-grid,footer .signup{margin-left:0}
+  .signup-row{max-width:none}
+  .signup button{padding:14px 16px}
+}
+
+/* ---------- Pages that use only site.css (home, chocolate, 404) ---------- */
+.site{
+  background:var(--charcoal);
+  color:var(--cream);
+  font-family:var(--sans);
+  font-size:17px;
+  line-height:1.65;
+  font-weight:400;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+.site img{display:block;max-width:100%;height:auto}
+.site a{color:inherit}
+.site .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 32px}
+.site .eyebrow{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass);font-weight:700}
+.site h1,.site h2,.site h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacing:-.01em}
+.site h2{font-size:clamp(32px,4vw,48px);margin-top:14px}
+
+.site .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:16px 28px;border:1px solid var(--brass);color:var(--cream);transition:background .2s,color .2s;text-align:center}
+.site .btn:hover{background:var(--brass);color:var(--charcoal)}
+.site .btn.solid{background:var(--brass);color:var(--charcoal)}
+.site .btn.solid:hover{background:var(--cream);border-color:var(--cream)}
+
+.site header.top{position:sticky;top:0;z-index:20;background:var(--charcoal);border-bottom:1px solid var(--line)}
+.site header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:92px}
+.site header.top .logo img{height:64px;width:auto}
+.site header.top nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0}
+.site header.top nav a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--cream-dim);font-weight:700}
+.site header.top nav a:hover{color:var(--brass)}
+.site header.top nav a[aria-current="page"]{color:var(--cream)}
+
+.site footer{border-top:1px solid var(--line);padding:40px 0;background:var(--charcoal);margin-top:auto}
+.site footer .wordmark{height:56px;width:auto}
+.site footer p{font-size:13px;color:var(--cream-dim);letter-spacing:.04em}
+.site footer a{text-decoration:none;border-bottom:1px solid var(--line)}
+.site footer a:hover{color:var(--brass)}
+
+.site main{flex:1}
+
+/* Home */
+.home{padding:72px 0 80px}
+.home .mark{display:flex;justify-content:center}
+.home .mark img{height:clamp(140px,22vw,220px);width:auto}
+.home .entries{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:64px}
+.home .entry{position:relative;display:block;text-decoration:none;border:1px solid var(--line);background:var(--charcoal-deep);overflow:hidden;min-height:420px}
+.home .entry img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;transition:transform .4s ease}
+.home .entry:hover img{transform:scale(1.03)}
+.home .entry span{position:absolute;left:0;right:0;bottom:0;padding:28px 28px 26px;font-family:var(--serif);font-size:clamp(28px,3.2vw,40px);letter-spacing:-.01em;background:linear-gradient(to top,rgba(34,33,32,.92),rgba(34,33,32,.2) 70%,transparent);color:var(--cream)}
+.home .mail{display:block;text-align:center;margin-top:64px;font-family:var(--serif);font-size:clamp(22px,3vw,32px);color:var(--brass);text-decoration:none;border-bottom:none}
+.home .mail:hover{color:var(--cream)}
+
+/* Chocolate */
+.choc-hero{padding:88px 0 96px}
+.choc-hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}
+.choc-hero h1{font-size:clamp(40px,5.6vw,72px);margin-top:20px;font-weight:350}
+.choc-hero .place{color:var(--cream-dim);font-size:19px;margin-top:20px}
+.choc-hero .frame img{width:100%;border:1px solid var(--line)}
+
+.choc-offer{background:var(--charcoal-deep);padding:104px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.choc-offer .cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:0}
+.choc-offer .card{background:var(--panel);border:1px solid var(--line);padding:44px 36px 40px;display:flex;flex-direction:column}
+.choc-offer .card h3{font-size:30px;margin-top:12px}
+.choc-offer .price{font-family:var(--serif);font-size:56px;font-weight:350;margin-top:26px;line-height:1}
+.choc-offer .price small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream-dim);margin-top:10px;font-weight:600}
+.choc-offer .card .btn{margin-top:36px;align-self:flex-start}
+
+.choc-bars{padding:104px 0}
+.choc-bars .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;margin-top:52px;align-items:stretch}
+.choc-bars .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.choc-bars img{width:100%;border:1px solid var(--line)}
+.choc-bars .pair img{aspect-ratio:850/1570;object-fit:cover}
+.choc-bars .life img{height:100%;object-fit:cover;aspect-ratio:1/1}
+
+.choc-design{background:var(--charcoal-deep);padding:104px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.choc-design a.line{display:inline-block;margin-top:28px;font-family:var(--serif);font-size:clamp(26px,3.4vw,40px);color:var(--brass);text-decoration:none;border-bottom:1px solid var(--brass-deep);padding-bottom:6px}
+.choc-design a.line:hover{color:var(--cream)}
+
+.choc-ig{padding:104px 0;text-align:center}
+.choc-ig a{font-family:var(--serif);font-size:clamp(26px,4vw,44px);color:var(--brass);text-decoration:none;border-bottom:1px solid var(--brass-deep);padding-bottom:6px}
+.choc-ig a:hover{color:var(--cream)}
+
+/* 404 */
+.err{padding:120px 0 160px;text-align:center}
+.err .mark img{height:120px;width:auto;margin:0 auto 48px}
+.err h1{font-size:clamp(48px,8vw,96px)}
+.err a{display:inline-block;margin-top:36px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--brass);text-decoration:none;border-bottom:1px solid var(--brass-deep);padding-bottom:4px}
+
+@media (max-width:980px){
+  .choc-hero .wrap,.choc-bars .grid{grid-template-columns:1fr;gap:48px}
+  .choc-offer .cards,.home .entries{grid-template-columns:1fr}
+  .home .entry{min-height:0}
+}
+@media (max-width:600px){
+  .site{font-size:16px}
+  .site .wrap{padding:0 22px}
+  .site header.top .wrap{height:72px}
+  .site header.top .logo img{height:48px}
+  .site header.top nav ul{gap:18px}
+  .home{padding:40px 0 56px}
+  .home .entries{margin-top:40px;gap:16px}
+  .home .entry span{padding:20px}
+  .home .mail{margin-top:40px}
+  .choc-hero{padding:48px 0 64px}
+  .choc-offer,.choc-bars,.choc-design,.choc-ig{padding:68px 0}
+  .choc-offer .card{padding:34px 24px 30px}
+  .choc-offer .price{font-size:48px}
+  .choc-bars .pair{max-width:520px}
+}
+
+/* Design page (no .site class): brand nav + section nav stacked, header grows */
+body:not(.site) header.top .wrap{
+  height:auto;
+  min-height:92px;
+  padding-top:14px;
+  padding-bottom:16px;
+  align-items:center;
+  gap:12px 32px;
+}
+body:not(.site) header.top .navs{
+  flex-direction:column;
+  align-items:flex-end;
+  gap:8px;
+}
+body:not(.site) header.top .brand-nav ul{gap:28px}
+body:not(.site) header.top .page-nav ul{gap:28px}
+@media (max-width:600px){
+  body:not(.site) header.top .wrap{
+    min-height:72px;
+    padding-top:10px;
+    padding-bottom:10px;
+  }
+}
