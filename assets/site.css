@@ -231,3 +231,11 @@ body:not(.site) header.top .page-nav ul{gap:28px}
   body:not(.site) header.top .brand-nav ul{width:100%;justify-content:space-between;gap:0}
   header.top .page-nav{display:none}
 }
+
+/* Footer contact */
+.footer-contact{display:flex;flex-direction:column;gap:8px;flex-shrink:0}
+.footer-contact span{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass);font-weight:700}
+footer .footer-contact a{font-family:var(--serif);font-size:22px;color:var(--cream);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+footer .footer-contact a:hover{color:var(--brass)}
+@media (max-width:800px){.footer-contact{flex:1 0 100%}}
+@media (max-width:600px){footer .footer-contact a{font-size:20px;padding:6px 0;align-self:flex-start}footer .footer-brand p{white-space:nowrap}}
