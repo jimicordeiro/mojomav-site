@@ -23,6 +23,8 @@ header.top .navs{display:flex;align-items:center;gap:34px;flex-wrap:wrap;justify
 header.top .brand-nav ul,
 header.top .page-nav ul{display:flex;gap:34px;list-style:none}
 header.top .brand-nav a[aria-current="page"]{color:var(--cream)}
+header.top .logo{flex-shrink:0}
+header.top .logo img{max-width:none}
 
 /* Footer signup */
 .footer-grid{display:flex;justify-content:space-between;align-items:center;gap:28px 40px;flex-wrap:wrap}
@@ -69,7 +71,15 @@ footer .signup{margin-left:auto;flex-shrink:0}
 
 @media (max-width:980px){
   header.top .navs{gap:18px}
-  header.top .brand-nav ul{gap:22px}
+  header.top .brand-nav ul,
+  header.top .page-nav ul{gap:22px}
+  header.top nav a{padding:14px 0;display:inline-block}
+  body:not(.site) header.top .wrap{flex-wrap:wrap}
+  body:not(.site) header.top .navs{display:contents}
+  body:not(.site) header.top .brand-nav{margin-left:auto}
+  body:not(.site) header.top .page-nav{flex:1 0 100%}
+  body:not(.site) header.top .page-nav ul{flex-wrap:wrap;justify-content:flex-end;gap:8px 22px}
+  body:not(.site) header.top .brand-nav ul{gap:22px}
 }
 @media (max-width:800px){
   .footer-grid,footer .signup{margin-left:0}
@@ -78,6 +88,8 @@ footer .signup{margin-left:auto;flex-shrink:0}
   .footer-grid,footer .signup{margin-left:0}
   .signup-row{max-width:none}
   .signup button{padding:14px 16px}
+  footer p{font-size:14px}
+  footer .footer-brand a{display:inline-block;padding:8px 0}
 }
 
 /* ---------- Pages that use only site.css (home, chocolate, 404) ---------- */
@@ -177,9 +189,10 @@ footer .signup{margin-left:auto;flex-shrink:0}
 @media (max-width:600px){
   .site{font-size:16px}
   .site .wrap{padding:0 22px}
-  .site header.top .wrap{height:72px}
-  .site header.top .logo img{height:48px}
-  .site header.top nav ul{gap:18px}
+  .site header.top .wrap{height:auto;min-height:72px;flex-wrap:wrap;gap:2px 20px;padding-top:8px;padding-bottom:8px}
+  .site header.top .logo img{height:48px;width:auto;max-width:none}
+  .site header.top nav{flex:1 1 100%}
+  .site header.top nav ul{width:100%;justify-content:space-between;gap:0}
   .home{padding:40px 0 56px}
   .home .entries{margin-top:0;gap:16px}
   .home .entry span{padding:20px}
@@ -210,7 +223,11 @@ body:not(.site) header.top .page-nav ul{gap:28px}
 @media (max-width:600px){
   body:not(.site) header.top .wrap{
     min-height:72px;
-    padding-top:10px;
-    padding-bottom:10px;
+    padding-top:8px;
+    padding-bottom:8px;
+    flex-wrap:wrap;
   }
+  body:not(.site) header.top .brand-nav{flex:1 1 100%;margin-left:0}
+  body:not(.site) header.top .brand-nav ul{width:100%;justify-content:space-between;gap:0}
+  header.top .page-nav{display:none}
 }
