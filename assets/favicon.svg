@@ -1,6 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="40.000mm" height="40.000mm" viewBox="0 0 112.000 112.000" overflow="visible">
 <rect x="0" y="0" width="112.000" height="112.000" fill="#2B2A28"/>
-<g transform="translate(6 6)"><path d="M 3.000,50.000 a 47.000,47.000 0 1,0 94.000,0 a 47.000,47.000 0 1,0 -94.000,0 M 7.000,50.000 a 43.000,43.000 0 1,0 86.000,0 a 43.000,43.000 0 1,0 -86.000,0" fill="#F5EFE6" fill-rule="evenodd"/>
+<g transform="translate(6 6)"><polygon points="16.000,39.200 50.000,56.200 50.000,88.200 16.000,71.200" fill="#F5EFE6" />
+<polygon points="50.000,56.200 84.000,39.200 84.000,71.200 50.000,88.200" fill="none" stroke="#F5EFE6" stroke-width="3.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polygon points="16.000,28.800 50.000,45.800 50.000,50.400 16.000,33.400" fill="#C9A66B" />
+<polygon points="50.000,45.800 84.000,28.800 84.000,33.400 50.000,50.400" fill="#C9A66B" />
+<polygon points="50.000,11.800 84.000,28.800 50.000,45.800 16.000,28.800" fill="none" stroke="#C9A66B" stroke-width="3.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<g id="mmc" transform="matrix(0.21752 -0.10876 0.00000 0.24320 56.12377 56.97812)"><path d="M 3.000,50.000 a 47.000,47.000 0 1,0 94.000,0 a 47.000,47.000 0 1,0 -94.000,0 M 7.000,50.000 a 43.000,43.000 0 1,0 86.000,0 a 43.000,43.000 0 1,0 -86.000,0" fill="#F5EFE6" fill-rule="evenodd"/>
 <polygon points="12.400,28.000 23.300,28.000 37.750,72.000 27.250,72.000" fill="#F5EFE6" />
 <polygon points="34.750,72.000 40.350,72.000 52.600,28.000 46.800,28.000" fill="#F5EFE6" />
 <polygon points="47.400,28.000 58.300,28.000 72.750,72.000 62.250,72.000" fill="#F5EFE6" />
@@ -13,5 +18,5 @@
 <rect x="44.000" y="24.8" width="12" height="3.2" fill="#F5EFE6"/>
 <rect x="44.000" y="72" width="12" height="3.2" fill="#F5EFE6"/>
 <rect x="79.000" y="24.8" width="12" height="3.2" fill="#F5EFE6"/>
-<rect x="79.000" y="72" width="12" height="3.2" fill="#F5EFE6"/></g>
+<rect x="79.000" y="72" width="12" height="3.2" fill="#F5EFE6"/></g></g>
 </svg>
