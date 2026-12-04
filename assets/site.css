@@ -143,6 +143,7 @@ footer .signup{margin-left:auto;flex-shrink:0}
 .choc-offer .cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:0}
 .choc-offer .card{background:var(--panel);border:1px solid var(--line);padding:44px 36px 40px;display:flex;flex-direction:column}
 .choc-offer .card h3{font-size:30px;margin-top:12px}
+.choc-offer .card .min{font-family:var(--sans);font-size:14px;letter-spacing:.04em;color:var(--cream-dim);margin-top:10px}
 .choc-offer .price{font-family:var(--serif);font-size:56px;font-weight:350;margin-top:26px;line-height:1}
 .choc-offer .price small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream-dim);margin-top:10px;font-weight:600}
 .choc-offer .card .btn{margin-top:36px;align-self:flex-start}
