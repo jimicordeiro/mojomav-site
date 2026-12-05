@@ -145,20 +145,23 @@ footer .signup{margin-left:auto;flex-shrink:0}
 .home .mail:hover{color:var(--cream)}
 
 /* Chocolate */
-.choc-hero{padding:88px 0 96px}
-.choc-hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}
-.choc-hero h1{font-size:clamp(40px,5.6vw,72px);margin-top:20px;font-weight:350}
+.choc-hero{padding:72px 0 28px}
+.choc-hero .wrap{display:block}
+.choc-hero h1{font-size:clamp(40px,5.6vw,72px);margin-top:0;font-weight:350}
 .choc-hero .place{color:var(--cream-dim);font-size:19px;margin-top:20px}
-.choc-hero .frame img{width:100%;border:1px solid var(--line)}
 
-.choc-offer{background:var(--charcoal-deep);padding:104px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.choc-offer{background:var(--charcoal-deep);padding:28px 0 104px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .choc-offer .cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:0}
-.choc-offer .card{background:var(--panel);border:1px solid var(--line);padding:44px 36px 40px;display:flex;flex-direction:column}
+.choc-offer .card{background:var(--panel);border:1px solid var(--line);padding:0 0 36px;display:flex;flex-direction:column;overflow:hidden}
+.choc-offer .card .shot img{width:100%;border:0;border-bottom:1px solid var(--line);aspect-ratio:4/5;object-fit:cover}
+.choc-offer .card .body{padding:28px 36px 0;display:flex;flex-direction:column;flex:1}
 .choc-offer .card h3{font-size:30px;margin-top:12px}
 .choc-offer .card .min{font-family:var(--sans);font-size:14px;letter-spacing:.04em;color:var(--cream-dim);margin-top:10px}
 .choc-offer .price{font-family:var(--serif);font-size:56px;font-weight:350;margin-top:26px;line-height:1}
 .choc-offer .price small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream-dim);margin-top:10px;font-weight:600}
-.choc-offer .card .btn{margin-top:36px;align-self:flex-start}
+.choc-offer .card .btn{margin-top:32px;align-self:stretch;width:100%}
+.choc-offer .pickup{margin-top:18px;align-self:center;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brass);text-decoration:none;border-bottom:1px solid var(--brass-deep);padding-bottom:3px}
+.choc-offer .pickup:hover{color:var(--cream);border-color:var(--cream)}
 
 .choc-bars{padding:104px 0}
 .choc-bars .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;margin-top:52px;align-items:stretch}
@@ -197,9 +200,11 @@ footer .signup{margin-left:auto;flex-shrink:0}
   .home .entries{margin-top:0;gap:16px}
   .home .entry span{padding:20px}
   .home .mail{margin-top:40px}
-  .choc-hero{padding:48px 0 64px}
-  .choc-offer,.choc-bars,.choc-design,.choc-ig{padding:68px 0}
-  .choc-offer .card{padding:34px 24px 30px}
+  .choc-hero{padding:48px 0 16px}
+  .choc-offer{padding:16px 0 68px}
+  .choc-bars,.choc-design,.choc-ig{padding:68px 0}
+  .choc-offer .card{padding:0 0 30px}
+  .choc-offer .card .body{padding:24px 24px 0}
   .choc-offer .price{font-size:48px}
   .choc-bars .pair{max-width:520px}
 }
