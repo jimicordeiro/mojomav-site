@@ -43,13 +43,8 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
 <section class="choc-hero">
   <div class="wrap">
-    <div>
-      <h1>MojoMav Chocolate</h1>
-      <p class="place">St. Augustine, Florida</p>
-    </div>
-    <figure class="frame">
-      <img src="assets/hero-case.jpg" alt="3D render of a MojoMav chocolate bar display carton with a Crème Cinnamon Rooibos bar and broken pieces beside it" width="1600" height="1600">
-    </figure>
+    <h1>MojoMav Chocolate</h1>
+    <p class="place">St. Augustine, Florida</p>
   </div>
 </section>
 
@@ -57,33 +52,31 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <div class="wrap">
     <div class="cards">
       <article class="card">
-        <div class="eyebrow">Couverture</div>
-        <h3>Couverture blocks</h3>
-        <div class="price">$45 <small>/ lb</small></div>
-        <p class="min">2 lb minimum · $12 ground shipping</p>
-        <a class="btn solid" href="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05">Order couverture</a>
+        <figure class="shot">
+          <img src="assets/couverture-pouch.jpg" alt="3D render of a MojoMav couverture bulk pouch with couverture pistoles at the base" width="2000" height="2500">
+        </figure>
+        <div class="body">
+          <div class="eyebrow">Couverture</div>
+          <h3>Couverture blocks</h3>
+          <div class="price">$45 <small>/ lb</small></div>
+          <p class="min">2 lb minimum · $12 ground shipping</p>
+          <a class="btn solid" href="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05">Order couverture</a>
+          <a class="pickup" href="https://buy.stripe.com/dRm28kc4x8o71elabpeME06">Local pickup, St. Augustine</a>
+        </div>
       </article>
       <article class="card">
-        <div class="eyebrow">Cacao</div>
-        <h3>Ceremonial cacao</h3>
-        <div class="price">$60 <small>/ lb</small></div>
-        <p class="min">5 lb minimum · free shipping</p>
-        <a class="btn solid" href="https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04">Order ceremonial cacao</a>
+        <figure class="shot">
+          <img src="assets/ceremonial-cacao-pouch.jpg" alt="3D render of a MojoMav ceremonial cacao bulk pouch beside a broken cacao block" width="2000" height="2500">
+        </figure>
+        <div class="body">
+          <div class="eyebrow">Cacao</div>
+          <h3>Ceremonial cacao</h3>
+          <div class="price">$60 <small>/ lb</small></div>
+          <p class="min">5 lb minimum · free shipping</p>
+          <a class="btn solid" href="https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04">Order ceremonial cacao</a>
+          <a class="pickup" href="https://buy.stripe.com/00w3co2tX9sbcX3fvJeME07">Local pickup, St. Augustine</a>
+        </div>
       </article>
-    </div>
-  </div>
-</section>
-
-<section class="choc-bars">
-  <div class="wrap">
-    <div class="grid">
-      <div class="pair">
-        <img src="assets/bar-blood-orange.jpg" alt="3D render of a MojoMav Blood Orange Olive Oil chocolate bar wrapper" width="850" height="1570">
-        <img src="assets/bar-rooibos.jpg" alt="3D render of a MojoMav Crème Cinnamon Rooibos chocolate bar wrapper" width="850" height="1570">
-      </div>
-      <figure class="life">
-        <img src="assets/lifestyle.jpg" alt="3D render of a MojoMav chocolate bar display carton" width="1600" height="1600">
-      </figure>
     </div>
   </div>
 </section>
@@ -123,7 +116,13 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   var params = new URLSearchParams(location.search);
   if (params.get("ordered") === "1") {
     var el = document.getElementById("ordered");
-    if (el) el.hidden = false;
+    if (el) {
+      el.hidden = false;
+      if (params.get("pickup") === "1") {
+        var p = el.querySelector("p");
+        if (p) p.textContent = "Order received. We'll email you to set a pickup time.";
+      }
+    }
   }
 })();
 </script>
