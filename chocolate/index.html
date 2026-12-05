@@ -13,6 +13,8 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+.ordered{padding:28px 0 0}
+.ordered p{color:var(--brass);font-size:18px}
 </style>
 </head>
 <body class="site">
@@ -27,11 +29,17 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
         <li><a href="./" aria-current="page">Chocolate</a></li>
       </ul>
     </nav>
-    <a class="header-cta" href="#request">Request chocolate</a>
+    <a class="header-cta" href="#request">Order chocolate</a>
   </div>
 </header>
 
 <main id="top">
+
+<div class="ordered" id="ordered" hidden>
+  <div class="wrap">
+    <p>Order received. We'll email you when it ships.</p>
+  </div>
+</div>
 
 <section class="choc-hero">
   <div class="wrap">
@@ -51,14 +59,16 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
       <article class="card">
         <div class="eyebrow">Couverture</div>
         <h3>Couverture blocks</h3>
-        <p class="min">2 lb minimum</p>
-        <a class="btn solid" href="mailto:hello@mojomav.com?subject=Couverture%20blocks%20request">Request</a>
+        <div class="price">$45 <small>/ lb</small></div>
+        <p class="min">2 lb minimum · $12 ground shipping</p>
+        <a class="btn solid" href="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05">Order couverture</a>
       </article>
       <article class="card">
         <div class="eyebrow">Cacao</div>
         <h3>Ceremonial cacao</h3>
-        <p class="min">5 lb minimum</p>
-        <a class="btn solid" href="mailto:hello@mojomav.com?subject=Ceremonial%20cacao%20request">Request</a>
+        <div class="price">$60 <small>/ lb</small></div>
+        <p class="min">5 lb minimum · free shipping</p>
+        <a class="btn solid" href="https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04">Order ceremonial cacao</a>
       </article>
     </div>
   </div>
@@ -108,5 +118,14 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   </div>
 </footer>
 <script src="../assets/config.js"></script>
+<script>
+(function(){
+  var params = new URLSearchParams(location.search);
+  if (params.get("ordered") === "1") {
+    var el = document.getElementById("ordered");
+    if (el) el.hidden = false;
+  }
+})();
+</script>
 </body>
 </html>
