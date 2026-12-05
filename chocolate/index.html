@@ -40,10 +40,10 @@ document.addEventListener('submit', function (event) {
 }, true);
 </script>
 <title>MojoMav Chocolate | Couverture and ceremonial cacao</title>
-<meta name="description" content="MojoMav chocolate made in St. Augustine, Florida. Couverture is 50% cacao and 50% cacao butter. Ceremonial cacao is 100% cacao.">
+<meta name="description" content="MojoMav chocolate in St. Augustine, Florida. First Pour, eight ounces of 100% cacao, $42. Couverture, 50% cacao and 50% cacao butter, $45 per lb. Ceremonial cacao, 100% cacao, $60 per lb.">
 <link rel="canonical" href="https://mojomav.com/chocolate/">
 <meta property="og:title" content="MojoMav Chocolate | Couverture and ceremonial cacao">
-<meta property="og:description" content="MojoMav chocolate made in St. Augustine, Florida. Couverture is 50% cacao and 50% cacao butter. Ceremonial cacao is 100% cacao.">
+<meta property="og:description" content="MojoMav chocolate in St. Augustine, Florida. First Pour, eight ounces of 100% cacao, $42. Couverture, 50% cacao and 50% cacao butter, $45 per lb. Ceremonial cacao, 100% cacao, $60 per lb.">
 <meta property="og:url" content="https://mojomav.com/chocolate/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://mojomav.com/chocolate/assets/og.jpg">
@@ -51,7 +51,7 @@ document.addEventListener('submit', function (event) {
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MojoMav Chocolate | Couverture and ceremonial cacao">
-<meta name="twitter:description" content="MojoMav chocolate made in St. Augustine, Florida. Couverture is 50% cacao and 50% cacao butter. Ceremonial cacao is 100% cacao.">
+<meta name="twitter:description" content="MojoMav chocolate in St. Augustine, Florida. First Pour, eight ounces of 100% cacao, $42. Couverture, 50% cacao and 50% cacao butter, $45 per lb. Ceremonial cacao, 100% cacao, $60 per lb.">
 <meta name="twitter:image" content="https://mojomav.com/chocolate/assets/og.jpg">
 <link rel="icon" href="../assets/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -64,12 +64,136 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 .ordered{padding:28px 0 0}
 .ordered p{color:var(--brass);font-size:18px}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mojomav.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Chocolate", "item": "https://mojomav.com/chocolate/"}
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "Ceremonial Cacao, First Pour",
+      "description": "Eight ounces of 100% cacao, crafted in St. Augustine. $8 USPS Ground. Free St. Augustine pickup.",
+      "image": "https://mojomav.com/chocolate/assets/ceremonial-cacao-pouch-v2.jpg",
+      "brand": {"@type": "Brand", "name": "MojoMav"},
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Shipped",
+          "price": "42",
+          "priceCurrency": "USD",
+          "url": "https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {"@type": "MonetaryAmount", "value": "8", "currency": "USD"},
+            "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "US"}
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "St. Augustine pickup",
+          "price": "42",
+          "priceCurrency": "USD",
+          "url": "https://buy.stripe.com/dRmcMYfgJcEncX36ZdeME09"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "Couverture",
+      "description": "50% cacao and 50% cacao butter. $45 per lb. 2 lb minimum. $12 ground shipping. Local pickup in St. Augustine.",
+      "image": "https://mojomav.com/chocolate/assets/couverture-pouch-v2.jpg",
+      "brand": {"@type": "Brand", "name": "MojoMav"},
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Shipped",
+          "price": "45",
+          "priceCurrency": "USD",
+          "url": "https://buy.stripe.com/14A4gs6KdbAj1elerFeME05",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "45",
+            "priceCurrency": "USD",
+            "referenceQuantity": {"@type": "QuantitativeValue", "value": "1", "unitCode": "LBR"}
+          },
+          "eligibleQuantity": {"@type": "QuantitativeValue", "minValue": 2, "unitCode": "LBR"},
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {"@type": "MonetaryAmount", "value": "12", "currency": "USD"}
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "St. Augustine pickup",
+          "price": "45",
+          "priceCurrency": "USD",
+          "url": "https://buy.stripe.com/dRm28kc4x8o71elabpeME06",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "45",
+            "priceCurrency": "USD",
+            "referenceQuantity": {"@type": "QuantitativeValue", "value": "1", "unitCode": "LBR"}
+          },
+          "eligibleQuantity": {"@type": "QuantitativeValue", "minValue": 2, "unitCode": "LBR"}
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "Ceremonial cacao",
+      "description": "100% cacao. $60 per lb. 5 lb minimum. Free shipping. Local pickup in St. Augustine.",
+      "image": "https://mojomav.com/chocolate/assets/ceremonial-cacao-pouch-v2.jpg",
+      "brand": {"@type": "Brand", "name": "MojoMav"},
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Shipped",
+          "price": "60",
+          "priceCurrency": "USD",
+          "url": "https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "60",
+            "priceCurrency": "USD",
+            "referenceQuantity": {"@type": "QuantitativeValue", "value": "1", "unitCode": "LBR"}
+          },
+          "eligibleQuantity": {"@type": "QuantitativeValue", "minValue": 5, "unitCode": "LBR"},
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "USD"}
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "St. Augustine pickup",
+          "price": "60",
+          "priceCurrency": "USD",
+          "url": "https://buy.stripe.com/00w3co2tX9sbcX3fvJeME07",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "60",
+            "priceCurrency": "USD",
+            "referenceQuantity": {"@type": "QuantitativeValue", "value": "1", "unitCode": "LBR"}
+          },
+          "eligibleQuantity": {"@type": "QuantitativeValue", "minValue": 5, "unitCode": "LBR"}
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="site">
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="./" aria-label="MojoMav Chocolate"><img src="../assets/lockups/mojomav-boxmm_lockup-horizontal_on-dark.svg" alt="MojoMav"></a>
+    <a class="logo" href="./" aria-label="MojoMav Chocolate"><img src="../assets/lockups/mojomav-boxmm_lockup-horizontal_on-dark.svg" alt="MojoMav" width="672" height="260"></a>
     <nav class="brand-nav" aria-label="Site">
       <ul>
         <li><a href="../">Home</a></li>
@@ -101,7 +225,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="cards">
       <article class="card">
         <figure class="shot">
-          <img src="assets/ceremonial-cacao-pouch-v2.jpg" alt="3D render of a MojoMav ceremonial cacao bulk pouch beside a broken cacao block" width="2000" height="2500">
+          <img src="assets/ceremonial-cacao-pouch-v2.jpg" alt="3D render of a MojoMav ceremonial cacao pouch labeled 100% cacao, beside a broken cacao block" width="2000" height="2500">
         </figure>
         <div class="body">
           <div class="eyebrow">Eight ounces of 100% cacao, crafted in St. Augustine.</div>
@@ -114,7 +238,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
       </article>
       <article class="card">
         <figure class="shot">
-          <img src="assets/couverture-pouch-v2.jpg" alt="3D render of a MojoMav couverture bulk pouch with broken cacao and cacao butter at the base" width="2000" height="2500">
+          <img src="assets/couverture-pouch-v2.jpg" alt="3D render of a MojoMav couverture pouch, 50% cacao and 50% cacao butter, with broken cacao and cacao butter" width="2000" height="2500">
         </figure>
         <div class="body">
           <div class="eyebrow">50% cacao · 50% cacao butter</div>
@@ -127,7 +251,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
       </article>
       <article class="card">
         <figure class="shot">
-          <img src="assets/ceremonial-cacao-pouch-v2.jpg" alt="3D render of a MojoMav ceremonial cacao bulk pouch beside a broken cacao block" width="2000" height="2500">
+          <img src="assets/ceremonial-cacao-pouch-v2.jpg" alt="3D render of a MojoMav ceremonial cacao pouch labeled 100% cacao, beside a broken cacao block" width="2000" height="2500">
         </figure>
         <div class="body">
           <div class="eyebrow">100% cacao</div>
@@ -147,7 +271,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <footer>
   <div class="wrap footer-grid">
     <div class="footer-brand">
-    <img class="wordmark" src="../assets/lockups/mojomav-boxmm_lockup-horizontal_on-dark.svg" alt="MojoMav">
+    <img class="wordmark" src="../assets/lockups/mojomav-boxmm_lockup-horizontal_on-dark.svg" alt="MojoMav" width="672" height="260">
     <p><a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Newsletter</a></p>
     <p>Packaging designed in-house by <a href="/design/">MojoMav Design</a></p>
     </div>
