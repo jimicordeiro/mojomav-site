@@ -10,6 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 <style>
+.home .entry-col{display:flex;flex-direction:column;gap:14px}
+.home .entry-order{display:block;width:100%}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 </style>
@@ -33,14 +35,20 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <section class="home">
     <div class="wrap">
       <div class="entries">
-        <a class="entry" href="design/">
-          <img src="assets/entry-design.jpg" alt="" width="1400" height="1400">
-          <span>Design</span>
-        </a>
-        <a class="entry" href="chocolate/">
-          <img src="assets/entry-chocolate.jpg" alt="" width="1400" height="1400">
-          <span>Chocolate</span>
-        </a>
+        <div class="entry-col">
+          <a class="entry" href="design/">
+            <img src="assets/entry-design.jpg" alt="" width="1400" height="1400">
+            <span>Design</span>
+          </a>
+          <a class="btn solid entry-order" href="design/#packages">Order design</a>
+        </div>
+        <div class="entry-col">
+          <a class="entry" href="chocolate/">
+            <img src="assets/entry-chocolate.jpg" alt="" width="1400" height="1400">
+            <span>Chocolate</span>
+          </a>
+          <a class="btn solid entry-order" href="chocolate/#request">Order chocolate</a>
+        </div>
       </div>
     </div>
   </section>
