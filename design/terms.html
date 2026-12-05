@@ -3,6 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-30BYKY39JC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-30BYKY39JC');
+document.addEventListener('click', function (event) {
+  var link = event.target.closest ? event.target.closest('a') : null;
+  if (!link || !link.href) return;
+  var host;
+  try { host = new URL(link.href).hostname; } catch (e) { return; }
+  if (host === 'etsy.com' || host.slice(-9) === '.etsy.com') {
+    gtag('event', 'etsy_click', { link_url: link.href, transport_type: 'beacon' });
+    return;
+  }
+  if (host === 'buy.stripe.com') {
+    var text = (link.textContent || '').replace(/\s+/g, ' ').trim();
+    var named = text.match(/^Order\s+(.+)$/i);
+    var item = named ? named[1] : '';
+    if (!item) {
+      var card = link.closest && link.closest('article');
+      var heading = card && card.querySelector('h3');
+      if (heading) item = heading.textContent.replace(/\s+/g, ' ').trim();
+    }
+    var params = { link_url: link.href, transport_type: 'beacon' };
+    if (item) params.item_name = item;
+    gtag('event', 'begin_checkout', params);
+  }
+});
+document.addEventListener('submit', function (event) {
+  var form = event.target;
+  if (!form || form.id !== 'brief-form') return;
+  gtag('event', 'generate_lead', { transport_type: 'beacon' });
+}, true);
+</script>
 <title>MojoMav Design | Terms</title>
 <meta name="description" content="Terms for Mojo Mav Design custom packaging packages: turnaround, revisions, files, payment, rights and scope.">
 <link rel="canonical" href="https://mojomav.com/design/terms.html">
