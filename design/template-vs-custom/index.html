@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-30BYKY39JC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-30BYKY39JC');
+document.addEventListener('click', function (event) {
+  var link = event.target.closest ? event.target.closest('a') : null;
+  if (!link || !link.href) return;
+  var host;
+  try { host = new URL(link.href).hostname; } catch (e) { return; }
+  if (host === 'etsy.com' || host.slice(-9) === '.etsy.com') {
+    gtag('event', 'etsy_click', { link_url: link.href, transport_type: 'beacon' });
+    return;
+  }
+  if (host === 'buy.stripe.com') {
+    var text = (link.textContent || '').replace(/\s+/g, ' ').trim();
+    var named = text.match(/^Order\s+(.+)$/i);
+    var item = named ? named[1] : '';
+    if (!item) {
+      var card = link.closest && link.closest('article');
+      var heading = card && card.querySelector('h3');
+      if (heading) item = heading.textContent.replace(/\s+/g, ' ').trim();
+    }
+    var params = { link_url: link.href, transport_type: 'beacon' };
+    if (item) params.item_name = item;
+    gtag('event', 'begin_checkout', params);
+  }
+});
+document.addEventListener('submit', function (event) {
+  var form = event.target;
+  if (!form || form.id !== 'brief-form') return;
+  gtag('event', 'generate_lead', { transport_type: 'beacon' });
+}, true);
+</script>
+<title>MojoMav Design | Template or custom packaging</title>
+<meta name="description" content="A MojoMav Design template is a ready-made, printable dieline for a bar wrapper, truffle box or soap box, sold as an instant download on Etsy; custom packaging starts at $3,500 for one product.">
+<link rel="canonical" href="https://mojomav.com/design/template-vs-custom/">
+<meta property="og:title" content="MojoMav Design | Template or custom packaging">
+<meta property="og:description" content="A MojoMav Design template is a ready-made, printable dieline for a bar wrapper, truffle box or soap box, sold as an instant download on Etsy; custom packaging starts at $3,500 for one product.">
+<meta property="og:url" content="https://mojomav.com/design/template-vs-custom/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://mojomav.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MojoMav Design | Template or custom packaging">
+<meta name="twitter:description" content="A MojoMav Design template is a ready-made, printable dieline for a bar wrapper, truffle box or soap box, sold as an instant download on Etsy; custom packaging starts at $3,500 for one product.">
+<meta name="twitter:image" content="https://mojomav.com/assets/og.jpg">
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mojomav.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Design", "item": "https://mojomav.com/design/"},
+        {"@type": "ListItem", "position": 3, "name": "Template or custom packaging", "item": "https://mojomav.com/design/template-vs-custom/"}
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Template or custom packaging",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {"@type": "Organization", "name": "MojoMav", "url": "https://mojomav.com/"},
+      "publisher": {"@type": "Organization", "name": "MojoMav Design", "url": "https://mojomav.com/design/"},
+      "mainEntityOfPage": "https://mojomav.com/design/template-vs-custom/",
+      "description": "A MojoMav Design template is a ready-made, printable dieline for a bar wrapper, truffle box or soap box, sold as an instant download on Etsy; custom packaging starts at $3,500 for one product."
+    }
+  ]
+}
+</script>
+</head>
+<body class="site">
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../" aria-label="MojoMav Design"><img src="../../assets/lockups/mojomav-design_lockup-horizontal_on-dark.svg" alt="MojoMav Design" width="672" height="260"></a>
+    <nav class="brand-nav" aria-label="Site">
+      <ul>
+        <li><a href="../../">Home</a></li>
+        <li><a href="../" aria-current="page">Design</a></li>
+        <li><a href="../../chocolate/">Chocolate</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="../#packages">Order design</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="facts">
+  <div class="wrap">
+    <div class="eyebrow">MojoMav Design</div>
+    <h1>Template or custom packaging</h1>
+    <p class="byline">MojoMav &middot; December 5, 2026</p>
+    <p class="lead">A MojoMav Design template is a ready-made, printable dieline for a bar wrapper, truffle box or soap box, sold as an instant download on Etsy; custom packaging starts at $3,500 for one product, with a custom dieline, artwork, print-ready files and 3D stills.</p>
+
+    <h2>Templates</h2>
+    <p>The Etsy shop is where the ready-made templates and the 3D render services are sold. Templates are printable dielines for bar wrappers, truffle boxes and soap boxes, delivered as an instant digital download. 3D packaging renders place your finished art on a 3D model of your pack. They are made for smaller projects, and they are not a custom dieline or custom artwork.</p>
+    <div class="cta-row">
+      <a class="btn" href="https://mojomavdesign.etsy.com" target="_blank" rel="noopener">Visit the Etsy shop</a>
+    </div>
+
+    <h2>Custom packaging</h2>
+    <p>Custom work is designed for artisan makers ready for retail, from a maker who packages his own bean-to-bar chocolate, from cacao to finished bar. Each package includes custom dielines and artwork, a print-ready PDF, the source Illustrator (AI) file, 3D still renders, and a handoff to your printer. Printing, shipping and prototypes are not included. Turnaround is counted from payment and a complete brief. Two revision rounds are included; Launch adds one round on the landing page. Paid in full through a Stripe link. Refundable before kickoff, minus fees. Not refundable after kickoff. You own the final artwork once paid. One SKU is one flavor or variant. Rush jobs and non-standard formats are quoted separately. An extra SKU is $850. An extra 3D still set is $595. <a href="../terms.html">Full terms</a>.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th>Starter</th>
+          <th>Signature</th>
+          <th>Launch</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Price</td>
+          <td>$3,500</td>
+          <td>$7,200</td>
+          <td>$9,800</td>
+        </tr>
+        <tr>
+          <td>Scope</td>
+          <td>1 SKU: a box, wrapper, label or sleeve</td>
+          <td>3 SKUs as one line, plus a product video</td>
+          <td>Everything in Signature, plus a landing page</td>
+        </tr>
+        <tr>
+          <td>Turnaround</td>
+          <td>About 1 week</td>
+          <td>About 2 weeks</td>
+          <td>About 3 weeks</td>
+        </tr>
+        <tr>
+          <td>Revisions</td>
+          <td>2 rounds</td>
+          <td>2 rounds</td>
+          <td>2 rounds, plus 1 on the landing page</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="cta-row">
+      <a class="btn" href="https://buy.stripe.com/9B63co8Sl7k33mt2IXeME00">Order Starter</a>
+      <a class="btn solid" href="https://buy.stripe.com/6oU6oA6Kd0VF8GN5V9eME01">Order Signature</a>
+      <a class="btn" href="https://buy.stripe.com/00w4gs8SlfQz6yF83heME02">Order Launch</a>
+    </div>
+
+    <h2>Which to order</h2>
+    <p>Order a template when a ready-made bar wrapper, truffle box or soap box dieline will do, and you want an instant download. Commission custom packaging when the product needs its own dieline and artwork, print-ready files, and 3D stills, starting at $3,500 for one SKU. Questions: <a href="mailto:designs@mojomav.com">designs@mojomav.com</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+    <img class="wordmark" src="../../assets/lockups/mojomav-design_lockup-horizontal_on-dark.svg" alt="MojoMav Design" width="672" height="260">
+    <p>&copy; 2026 Mojo Mav Design &middot; <a href="https://mojomavdesign.etsy.com">Etsy shop</a> &middot; <a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Newsletter</a></p>
+    <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+    </div>
+    <div class="footer-contact">
+      <span>Contact</span>
+      <a href="mailto:designs@mojomav.com">designs@mojomav.com</a>
+    </div>
+    <form class="signup" action="https://mojomav.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+      <label for="signup-email">MojoMav letters</label>
+      <div class="signup-row">
+        <input type="email" id="signup-email" name="email" required autocomplete="email" spellcheck="false">
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</footer>
+<script src="../../assets/config.js"></script>
+</body>
+</html>

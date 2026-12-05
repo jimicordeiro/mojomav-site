@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-30BYKY39JC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-30BYKY39JC');
+document.addEventListener('click', function (event) {
+  var link = event.target.closest ? event.target.closest('a') : null;
+  if (!link || !link.href) return;
+  var host;
+  try { host = new URL(link.href).hostname; } catch (e) { return; }
+  if (host === 'etsy.com' || host.slice(-9) === '.etsy.com') {
+    gtag('event', 'etsy_click', { link_url: link.href, transport_type: 'beacon' });
+    return;
+  }
+  if (host === 'buy.stripe.com') {
+    var text = (link.textContent || '').replace(/\s+/g, ' ').trim();
+    var named = text.match(/^Order\s+(.+)$/i);
+    var item = named ? named[1] : '';
+    if (!item) {
+      var card = link.closest && link.closest('article');
+      var heading = card && card.querySelector('h3');
+      if (heading) item = heading.textContent.replace(/\s+/g, ' ').trim();
+    }
+    var params = { link_url: link.href, transport_type: 'beacon' };
+    if (item) params.item_name = item;
+    gtag('event', 'begin_checkout', params);
+  }
+});
+document.addEventListener('submit', function (event) {
+  var form = event.target;
+  if (!form || form.id !== 'brief-form') return;
+  gtag('event', 'generate_lead', { transport_type: 'beacon' });
+}, true);
+</script>
+<title>MojoMav Chocolate | Couverture or ceremonial cacao</title>
+<meta name="description" content="MojoMav couverture is 50% cacao and 50% cacao butter, made for chocolatiers and bakers; ceremonial cacao is 100% cacao, made for drinking. Both are bean-to-bar, made in small batches in St. Augustine, Florida.">
+<link rel="canonical" href="https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/">
+<meta property="og:title" content="MojoMav Chocolate | Couverture or ceremonial cacao">
+<meta property="og:description" content="MojoMav couverture is 50% cacao and 50% cacao butter, made for chocolatiers and bakers; ceremonial cacao is 100% cacao, made for drinking. Both are bean-to-bar, made in small batches in St. Augustine, Florida.">
+<meta property="og:url" content="https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://mojomav.com/chocolate/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MojoMav Chocolate | Couverture or ceremonial cacao">
+<meta name="twitter:description" content="MojoMav couverture is 50% cacao and 50% cacao butter, made for chocolatiers and bakers; ceremonial cacao is 100% cacao, made for drinking. Both are bean-to-bar, made in small batches in St. Augustine, Florida.">
+<meta name="twitter:image" content="https://mojomav.com/chocolate/assets/og.jpg">
+<link rel="icon" href="../../assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mojomav.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Chocolate", "item": "https://mojomav.com/chocolate/"},
+        {"@type": "ListItem", "position": 3, "name": "Couverture or ceremonial cacao", "item": "https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/"}
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Couverture or ceremonial cacao",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {"@type": "Organization", "name": "MojoMav", "url": "https://mojomav.com/"},
+      "publisher": {"@type": "Organization", "name": "MojoMav", "url": "https://mojomav.com/"},
+      "mainEntityOfPage": "https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/",
+      "description": "MojoMav couverture is 50% cacao and 50% cacao butter, made for chocolatiers and bakers; ceremonial cacao is 100% cacao, made for drinking. Both are bean-to-bar, made in small batches in St. Augustine, Florida."
+    }
+  ]
+}
+</script>
+</head>
+<body class="site">
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../" aria-label="MojoMav Chocolate"><img src="../../assets/lockups/mojomav-boxmm_lockup-horizontal_on-dark.svg" alt="MojoMav" width="672" height="260"></a>
+    <nav class="brand-nav" aria-label="Site">
+      <ul>
+        <li><a href="../../">Home</a></li>
+        <li><a href="../../design/">Design</a></li>
+        <li><a href="../" aria-current="page">Chocolate</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="../#request">Order chocolate</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="facts">
+  <div class="wrap">
+    <div class="eyebrow">MojoMav Chocolate</div>
+    <h1>Couverture or ceremonial cacao</h1>
+    <p class="byline">MojoMav &middot; December 5, 2026</p>
+    <p class="lead">MojoMav couverture is 50% cacao and 50% cacao butter, made for chocolatiers and bakers; ceremonial cacao is 100% cacao, made for drinking. Both are bean-to-bar chocolate, made in small batches in St. Augustine, Florida.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th>Couverture</th>
+          <th>Ceremonial cacao</th>
+          <th>First Pour</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Cacao</td>
+          <td>50% cacao, 50% cacao butter</td>
+          <td>100% cacao</td>
+          <td>Eight ounces of 100% cacao</td>
+        </tr>
+        <tr>
+          <td>Made for</td>
+          <td>Chocolatiers and bakers</td>
+          <td>Drinking</td>
+          <td>Drinking</td>
+        </tr>
+        <tr>
+          <td>Price</td>
+          <td>$45 per lb</td>
+          <td>$60 per lb</td>
+          <td>$42</td>
+        </tr>
+        <tr>
+          <td>Minimum</td>
+          <td>2 lb</td>
+          <td>5 lb</td>
+          <td>Eight ounces</td>
+        </tr>
+        <tr>
+          <td>Shipping</td>
+          <td>$12 ground shipping</td>
+          <td>Free shipping</td>
+          <td>$8 USPS Ground</td>
+        </tr>
+        <tr>
+          <td>Pickup</td>
+          <td>Free, St. Augustine</td>
+          <td>Free, St. Augustine</td>
+          <td>Free, St. Augustine</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Couverture</h2>
+    <p>50% cacao and 50% cacao butter. $45 per lb, with a 2 lb minimum and $12 ground shipping. Local pickup in St. Augustine is free.</p>
+    <div class="cta-row">
+      <a class="btn solid" href="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05">Order couverture</a>
+      <a class="pickup" href="https://buy.stripe.com/dRm28kc4x8o71elabpeME06">Local pickup, St. Augustine</a>
+    </div>
+
+    <h2>Ceremonial cacao</h2>
+    <p>100% cacao, made for drinking. $60 per lb, with a 5 lb minimum and free shipping. Local pickup in St. Augustine is free. First Pour is eight ounces of 100% cacao, crafted in St. Augustine, at $42, with $8 USPS Ground or free local pickup — the smaller amount, without a pound minimum.</p>
+    <div class="cta-row">
+      <a class="btn solid" href="https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04">Order ceremonial cacao</a>
+      <a class="pickup" href="https://buy.stripe.com/00w3co2tX9sbcX3fvJeME07">Local pickup, St. Augustine</a>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08">Order Ceremonial Cacao, First Pour</a>
+      <a class="pickup" href="https://buy.stripe.com/dRmcMYfgJcEncX36ZdeME09">Local pickup, St. Augustine</a>
+    </div>
+
+    <p>Questions: <a href="mailto:hello@mojomav.com">hello@mojomav.com</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+    <img class="wordmark" src="../../assets/lockups/mojomav-boxmm_lockup-horizontal_on-dark.svg" alt="MojoMav" width="672" height="260">
+    <p><a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Newsletter</a></p>
+    <p>Packaging designed in-house by <a href="/design/">MojoMav Design</a></p>
+    <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+    </div>
+    <div class="footer-contact">
+      <span>Contact</span>
+      <a href="mailto:hello@mojomav.com">hello@mojomav.com</a>
+    </div>
+    <form class="signup" action="https://mojomav.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+      <label for="signup-email">MojoMav letters</label>
+      <div class="signup-row">
+        <input type="email" id="signup-email" name="email" required autocomplete="email" spellcheck="false">
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</footer>
+<script src="../../assets/config.js"></script>
+</body>
+</html>
