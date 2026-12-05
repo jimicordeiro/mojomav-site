@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project brief | Mojo Mav Design</title>
+<meta name="description" content="Project brief for a Mojo Mav Design packaging package.">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+.brief{padding:72px 0 96px}
+.brief h1{font-size:clamp(36px,5vw,64px);font-weight:350;margin:0}
+.brief .paid{color:var(--brass);margin-top:16px;font-size:18px}
+.brief form{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:22px 28px;max-width:840px}
+.brief label{display:flex;flex-direction:column;gap:8px;font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);font-weight:700}
+.brief .full{grid-column:1/-1}
+.brief input,
+.brief select,
+.brief textarea{
+  background:var(--panel);
+  border:1px solid var(--line);
+  color:var(--cream);
+  padding:14px 16px;
+  font-family:var(--sans);
+  font-size:16px;
+  font-weight:400;
+  border-radius:0;
+  outline:none;
+  width:100%;
+  color-scheme:dark;
+}
+.brief select{
+  -webkit-appearance:none;
+  appearance:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path fill='%23C9A66B' d='M1 1l5 5 5-5'/></svg>");
+  background-repeat:no-repeat;
+  background-position:right 16px center;
+  padding-right:40px;
+}
+.brief textarea{min-height:132px;resize:vertical;line-height:1.5}
+.brief input:focus,
+.brief select:focus,
+.brief textarea:focus{border-color:var(--brass)}
+.brief input[type="file"]{padding:10px 0;border:0;background:transparent;background-image:none;font-size:15px;color:var(--cream-dim)}
+.brief input[type="file"]::file-selector-button{
+  background:transparent;
+  color:var(--cream);
+  border:1px solid var(--line);
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:11px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  padding:10px 14px;
+  margin-right:12px;
+  cursor:pointer;
+}
+.brief .send{
+  margin-top:8px;
+  cursor:pointer;
+  font-family:var(--sans);
+  background:var(--brass);
+  color:var(--charcoal);
+  border:1px solid var(--brass);
+}
+.brief .send:hover{background:var(--cream);border-color:var(--cream)}
+.brief-done{display:none;padding:88px 0 120px;max-width:720px}
+.brief-done p{font-family:var(--serif);font-size:clamp(24px,3.4vw,36px);line-height:1.3;font-weight:350}
+.brief-done a{display:inline-block;margin-top:36px}
+body.brief-sent .brief-form-wrap{display:none}
+body.brief-sent .brief-done{display:block}
+.site footer .footer-brand img{height:68px;width:auto}
+@media (max-width:700px){
+  .brief{padding:48px 0 72px}
+  .brief form{grid-template-columns:1fr;gap:18px}
+}
+@media (max-width:600px){
+  .site header.top .navs{flex:1 1 100%;order:2;width:100%;margin:0}
+  .site header.top .navs .brand-nav{width:100%;margin-left:0}
+  .site header.top .navs ul{width:100%;justify-content:space-between;gap:0}
+}
+</style>
+</head>
+<body class="site">
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="MojoMav Design"><img src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark.svg" alt="MojoMav Design"></a>
+    <div class="navs">
+      <nav class="brand-nav" aria-label="Site">
+        <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="./">Design</a></li>
+          <li><a href="../chocolate/">Chocolate</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="brief-form-wrap">
+    <section class="brief">
+      <div class="wrap">
+        <h1>Project brief</h1>
+        <p class="paid" id="paid" hidden>Payment received.</p>
+        <form id="brief-form" action="https://formsubmit.co/designs@mojomav.com" method="post" enctype="multipart/form-data">
+          <input type="hidden" name="_subject" value="New project brief">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" id="next" value="https://mojomav.com/design/brief.html?sent=1">
+          <input type="hidden" name="stripe_session" id="stripe_session" value="">
+
+          <label>Package
+            <select name="package" id="package" required>
+              <option value="" disabled selected></option>
+              <option value="starter">Starter</option>
+              <option value="signature">Signature</option>
+              <option value="launch">Launch</option>
+            </select>
+          </label>
+
+          <label>Name
+            <input type="text" name="name" required autocomplete="name">
+          </label>
+
+          <label>Email
+            <input type="email" name="email" required autocomplete="email">
+          </label>
+
+          <label>Brand name
+            <input type="text" name="brand_name" required>
+          </label>
+
+          <label>Product
+            <input type="text" name="product" required>
+          </label>
+
+          <label>Packaging type
+            <select name="packaging_type" required>
+              <option value="" disabled selected></option>
+              <option value="bar wrap">bar wrap</option>
+              <option value="box">box</option>
+              <option value="sleeve">sleeve</option>
+              <option value="label">label</option>
+              <option value="pouch">pouch</option>
+              <option value="other">other</option>
+            </select>
+          </label>
+
+          <label>Size / dimensions
+            <input type="text" name="size" required>
+          </label>
+
+          <label>Quantity per run
+            <input type="text" name="quantity" required>
+          </label>
+
+          <label class="full">Style and vibe
+            <textarea name="style" required></textarea>
+          </label>
+
+          <label class="full">Brand colors
+            <input type="text" name="brand_colors">
+          </label>
+
+          <label class="full">Must-have text
+            <textarea name="must_have_text" required></textarea>
+          </label>
+
+          <label>Deadline
+            <input type="date" name="deadline" required>
+          </label>
+
+          <label>Logo upload
+            <input type="file" name="logo" accept="image/*,.ai,.eps,.pdf,.svg">
+          </label>
+
+          <label class="full">Reference images upload
+            <input type="file" name="references" accept="image/*" multiple>
+          </label>
+
+          <label class="full">Notes
+            <textarea name="notes"></textarea>
+          </label>
+
+          <div class="full">
+            <button class="btn solid send" type="submit">Send brief</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <section class="brief-done" id="brief-sent">
+    <div class="wrap">
+      <p id="sent-msg">Brief received. First concepts within the turnaround for your package.</p>
+      <a class="btn" href="./">Mojo Mav Design</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+    <img class="wordmark" src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark.svg" alt="MojoMav Design">
+    <p>&copy; 2026 Mojo Mav Design &middot; <a href="https://mojomavdesign.etsy.com">Etsy shop</a> &middot; <a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Newsletter</a></p>
+    </div>
+    <div class="footer-contact">
+      <span>Contact</span>
+      <a href="mailto:designs@mojomav.com">designs@mojomav.com</a>
+    </div>
+    <form class="signup" action="https://mojomav.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+      <label for="signup-email">MojoMav letters</label>
+      <div class="signup-row">
+        <input type="email" id="signup-email" name="email" required autocomplete="email" spellcheck="false">
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</footer>
+<script src="../assets/config.js"></script>
+<script>
+(function(){
+  var params = new URLSearchParams(location.search);
+  var sent = params.get("sent") === "1";
+  var pkg = (params.get("pkg") || "").toLowerCase();
+  var session = params.get("session") || "";
+  var turnaround = {
+    starter: "about 3 weeks, from payment and a complete brief",
+    signature: "about 5 weeks, from payment and a complete brief",
+    launch: "about 6 to 7 weeks, from payment and a complete brief"
+  };
+  if (sent) {
+    document.body.classList.add("brief-sent");
+    if (turnaround[pkg]) {
+      document.getElementById("sent-msg").textContent =
+        "Brief received. First concepts within " + turnaround[pkg] + ".";
+    }
+    return;
+  }
+  if (session) {
+    document.getElementById("paid").hidden = false;
+    document.getElementById("stripe_session").value = session;
+  }
+  if (turnaround[pkg]) document.getElementById("package").value = pkg;
+  var next = "https://mojomav.com/design/brief.html?sent=1";
+  if (turnaround[pkg]) next += "&pkg=" + encodeURIComponent(pkg);
+  document.getElementById("next").value = next;
+})();
+</script>
+</body>
+</html>
