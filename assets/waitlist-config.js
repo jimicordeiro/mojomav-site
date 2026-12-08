@@ -1,5 +1,5 @@
 /* Out-of-state waitlist configuration (cottage food, Florida only).
-   While endpoint is empty, the form falls back to a prefilled email to hello@mojomav.com.
+   While endpoint is empty, the form falls back to a prefilled email to chocolate@mojomav.com.
    To switch to a Google Form: paste the form's formResponse URL and the four entry ids
    (see WAITLIST_SPEC_v1.md). No other code change is needed. */
 window.MOJOMAV_WAITLIST = {
@@ -10,5 +10,5 @@ window.MOJOMAV_WAITLIST = {
     state:   "",
     product: ""
   },
-  mailto: "hello@mojomav.com"
+  mailto: "chocolate@mojomav.com"
 };

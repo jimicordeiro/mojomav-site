@@ -161,9 +161,9 @@
       body.append(cfg.fields.state, state); body.append(cfg.fields.product, product);
       fetch(cfg.endpoint, { method: "POST", mode: "no-cors", body: body })
         .then(function () { finish(name, state, product, false); })
-        .catch(function () { err.textContent = "That did not go through. Please try again, or write to " + (cfg.mailto || "hello@mojomav.com") + "."; err.hidden = false; });
+        .catch(function () { err.textContent = "That did not go through. Please try again, or write to " + (cfg.mailto || "chocolate@mojomav.com") + "."; err.hidden = false; });
     } else {
-      var to = cfg.mailto || "hello@mojomav.com";
+      var to = cfg.mailto || "chocolate@mojomav.com";
       var subject = "Waitlist: " + product + " (" + state + ")";
       var text = "Please add me to the out-of-state waitlist.\n\nName: " + name + "\nEmail: " + email + "\nState: " + state + "\nProduct: " + product + "\n";
       window.location.href = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(text);
