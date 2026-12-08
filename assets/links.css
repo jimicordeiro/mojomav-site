@@ -1,0 +1,27 @@
+/* Link-in-bio page (/links). Uses only the site tokens from site.css. */
+.links{display:flex;align-items:flex-start;justify-content:center;padding:72px 24px 80px;min-height:100vh}
+.links-wrap{width:100%;max-width:520px;text-align:center}
+.links-mark{display:inline-block}
+.links-mark img{height:118px;width:auto;margin:0 auto}
+.links-tag{font-family:var(--serif);font-style:italic;font-weight:300;font-size:19px;line-height:1.5;color:var(--cream-dim);margin-top:26px}
+.link-list{list-style:none;margin:44px 0 0;padding:0;display:flex;flex-direction:column;gap:14px}
+.link-list li[hidden]{display:none}
+.link-btn{
+  display:block;text-decoration:none;border:1px solid var(--line);background:var(--charcoal-deep);
+  padding:20px 24px;transition:border-color .2s,background .2s;
+}
+.link-btn:hover{border-color:var(--brass);background:var(--panel)}
+.link-title{display:block;font-family:var(--serif);font-weight:350;font-size:28px;line-height:1.15;letter-spacing:-.01em;color:var(--cream)}
+.link-title small{font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:700;vertical-align:middle;margin-left:6px}
+.link-sub{display:block;font-family:var(--sans);font-size:14px;letter-spacing:.04em;color:var(--cream-dim);margin-top:6px}
+.links-foot{margin-top:40px;font-family:var(--sans);font-size:13px;letter-spacing:.04em}
+.links-foot a{color:var(--cream-dim);text-decoration:none;border-bottom:1px solid var(--line)}
+.links-foot a:hover{color:var(--brass)}
+@media (max-width:600px){
+  .links{padding:44px 22px 56px}
+  .links-mark img{height:88px}
+  .links-tag{font-size:17px;margin-top:18px}
+  .link-list{margin-top:32px;gap:12px}
+  .link-btn{padding:18px 18px}
+  .link-title{font-size:25px}
+}

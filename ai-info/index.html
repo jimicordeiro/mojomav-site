@@ -53,11 +53,14 @@ document.addEventListener('submit', function (event) {
 <meta name="twitter:title" content="MojoMav | Facts for assistants">
 <meta name="twitter:description" content="MojoMav prices, packages, buy links and contacts for bean-to-bar chocolate and custom packaging design in St. Augustine, Florida. Last checked December 5, 2026.">
 <meta name="twitter:image" content="https://mojomav.com/assets/og.jpg">
-<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="icon" href="../assets/favicon-mm-ring_v1.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-mm-ring_v1_32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/favicon-mm-ring_v1_96.png" type="image/png" sizes="96x96">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/cottage-gate.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -89,7 +92,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="../" aria-label="MojoMav"><img src="../assets/lockups/mojomav-boxmm_lockup-horizontal_on-dark.svg" alt="MojoMav" width="672" height="260"></a>
+    <a class="logo" href="../" aria-label="MojoMav"><img src="../assets/lockups/mojomav-parent_mm-ring_lockup-horizontal_on-dark_v1.svg" alt="MojoMav" width="707" height="307"></a>
     <nav class="brand-nav" aria-label="Site">
       <ul>
         <li><a href="../">Home</a></li>
@@ -110,27 +113,30 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <p class="lead">MojoMav makes bean-to-bar chocolate and designs custom packaging for artisan makers, in St. Augustine, Florida.</p>
 
     <h2>Chocolate</h2>
-    <p>Bean-to-bar chocolate, made in small batches in St. Augustine, FL. Couverture for chocolatiers and bakers, and 100% ceremonial cacao for drinking. <a href="../chocolate/couverture-vs-ceremonial-cacao/">Couverture or ceremonial cacao</a>. Questions: <a href="mailto:hello@mojomav.com">hello@mojomav.com</a>.</p>
+    <p>Bean-to-bar chocolate, made in small batches in St. Augustine, FL. Couverture for chocolatiers and bakers, and 100% ceremonial cacao for drinking. <a href="../chocolate/couverture-vs-ceremonial-cacao/">Couverture or ceremonial cacao</a>. Questions: <a href="mailto:chocolate@mojomav.com">chocolate@mojomav.com</a>.</p>
 
     <h3>Ceremonial Cacao, First Pour</h3>
     <p>Eight ounces of 100% cacao, crafted in St. Augustine. $42. $8 USPS Ground. Free St. Augustine pickup.</p>
+    <p class="ship-note">Ships within Florida</p>
     <div class="cta-row">
-      <a class="btn solid" href="https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08">Order Ceremonial Cacao, First Pour</a>
-      <a class="pickup" href="https://buy.stripe.com/dRmcMYfgJcEncX36ZdeME09">Local pickup, St. Augustine</a>
+      <a class="btn solid" href="mailto:chocolate@mojomav.com?subject=Chocolate%20order%3A%20Ceremonial%20Cacao%2C%20First%20Pour%20%288%20oz%29" data-ship-gate="Ceremonial Cacao, First Pour (8 oz)" data-checkout="https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08" data-price="42" data-min-qty="1" data-shipping="8">Order Ceremonial Cacao, First Pour</a>
+      <a class="pickup" href="https://buy.stripe.com/dRmcMYfgJcEncX36ZdeME09" data-item="Ceremonial Cacao, First Pour (8 oz), pickup" data-price="42">Local pickup, St. Augustine</a>
     </div>
 
     <h3>Couverture</h3>
     <p>50% cacao and 50% cacao butter. $45 per lb. 2 lb minimum. $12 ground shipping. Local pickup in St. Augustine.</p>
+    <p class="ship-note">Ships within Florida</p>
     <div class="cta-row">
-      <a class="btn solid" href="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05">Order couverture</a>
-      <a class="pickup" href="https://buy.stripe.com/dRm28kc4x8o71elabpeME06">Local pickup, St. Augustine</a>
+      <a class="btn solid" href="mailto:chocolate@mojomav.com?subject=Chocolate%20order%3A%20Couverture" data-ship-gate="Couverture" data-checkout="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-price="45" data-min-qty="2" data-shipping="12">Order couverture</a>
+      <a class="pickup" href="https://buy.stripe.com/dRm28kc4x8o71elabpeME06" data-item="Couverture, pickup" data-price="45">Local pickup, St. Augustine</a>
     </div>
 
     <h3>Ceremonial cacao</h3>
     <p>100% cacao. $60 per lb. 5 lb minimum. Free shipping. Local pickup in St. Augustine.</p>
+    <p class="ship-note">Ships within Florida</p>
     <div class="cta-row">
-      <a class="btn solid" href="https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04">Order ceremonial cacao</a>
-      <a class="pickup" href="https://buy.stripe.com/00w3co2tX9sbcX3fvJeME07">Local pickup, St. Augustine</a>
+      <a class="btn solid" href="mailto:chocolate@mojomav.com?subject=Chocolate%20order%3A%20Ceremonial%20cacao" data-ship-gate="Ceremonial cacao" data-checkout="https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04" data-price="60" data-min-qty="5" data-shipping="0">Order ceremonial cacao</a>
+      <a class="pickup" href="https://buy.stripe.com/00w3co2tX9sbcX3fvJeME07" data-item="Ceremonial cacao, pickup" data-price="60">Local pickup, St. Augustine</a>
     </div>
 
     <h2>Design</h2>
@@ -172,7 +178,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <footer>
   <div class="wrap footer-grid">
     <div class="footer-brand">
-    <img class="wordmark" src="../assets/lockups/mojomav-boxmm_lockup-horizontal_on-dark.svg" alt="MojoMav" width="672" height="260">
+    <img class="wordmark" src="../assets/lockups/mojomav-parent_mm-ring_lockup-horizontal_on-dark_v1.svg" alt="MojoMav" width="707" height="307">
     <p><a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Newsletter</a></p>
     <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>
     </div>
@@ -190,5 +196,8 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   </div>
 </footer>
 <script src="../assets/config.js"></script>
+<script src="../assets/waitlist-config.js"></script>
+<script src="../assets/cottage-gate.js"></script>
+<script src="../assets/utm.js"></script>
 </body>
 </html>
