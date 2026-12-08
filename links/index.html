@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-30BYKY39JC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-30BYKY39JC');
+document.addEventListener('click', function (event) {
+  var link = event.target.closest ? event.target.closest('a') : null;
+  if (!link || !link.href) return;
+  var host;
+  try { host = new URL(link.href).hostname; } catch (e) { return; }
+  if (host === 'etsy.com' || host.slice(-9) === '.etsy.com') {
+    gtag('event', 'etsy_click', { link_url: link.href, transport_type: 'beacon' });
+  }
+});
+</script>
+<title>MojoMav | Links</title>
+<meta name="description" content="MojoMav: bean-to-bar chocolate in St. Augustine, Florida, and packaging design. Chocolate, couverture, design, the newsletter, Etsy and Instagram.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://mojomav.com/links/">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/links.css">
+</head>
+<body class="site links-page">
+
+<main class="links">
+  <div class="links-wrap">
+    <a class="links-mark" href="../" aria-label="MojoMav home"><img src="../assets/lockups/mojomav-boxmm_lockup-horizontal_on-dark.svg" alt="MojoMav" width="672" height="260"></a>
+    <p class="links-tag">Bean-to-bar chocolate and packaging design. St. Augustine, Florida.</p>
+
+    <nav aria-label="MojoMav links">
+      <ul class="link-list">
+        <li><a class="link-btn" href="../chocolate/" data-utm="links">
+          <span class="link-title">Chocolate <small>(Florida)</small></span>
+          <span class="link-sub">Ceremonial cacao and First Pour. Ships within Florida.</span>
+        </a></li>
+        <li><a class="link-btn" href="../chocolate/#request" data-utm="links">
+          <span class="link-title">Couverture</span>
+          <span class="link-sub">50% cacao, 50% cacao butter, for chocolatiers and bakers.</span>
+        </a></li>
+        <li><a class="link-btn" href="../design/" data-utm="links">
+          <span class="link-title">Design</span>
+          <span class="link-sub">Custom packaging for artisan makers.</span>
+        </a></li>
+        <li><a class="link-btn" href="https://mojomav.substack.com" target="_blank" rel="noopener" data-utm="links">
+          <span class="link-title">Substack</span>
+          <span class="link-sub">MojoMav letters.</span>
+        </a></li>
+        <li><a class="link-btn" href="https://mojomavdesign.etsy.com" target="_blank" rel="noopener">
+          <span class="link-title">Etsy</span>
+          <span class="link-sub">Templates and 3D renders from MojoMav Design.</span>
+        </a></li>
+        <li><a class="link-btn" href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener" data-utm="links">
+          <span class="link-title">Instagram</span>
+          <span class="link-sub">@mojomavchocolate</span>
+        </a></li>
+        <!-- Merch: hidden until the samples pass and Mojo approves. Remove the hidden attribute to show it. -->
+        <li hidden><a class="link-btn" href="../merch/" data-utm="links">
+          <span class="link-title">Merch</span>
+          <span class="link-sub">Coming soon.</span>
+        </a></li>
+      </ul>
+    </nav>
+
+    <p class="links-foot"><a href="mailto:hello@mojomav.com">hello@mojomav.com</a></p>
+  </div>
+</main>
+
+<script src="../assets/utm.js"></script>
+<script>
+/* Carries the visit's UTMs on to internal pages (and Substack/Instagram), so the session keeps them.
+   If the visitor arrived without UTMs, the defaults below say the click came from the link-in-bio page.
+   Etsy links never get UTMs. Change the defaults here if you prefer. */
+(function () {
+  var DEFAULTS = { utm_source: "linkinbio", utm_medium: "bio", utm_campaign: "links_page" };
+  var KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+  function apply() {
+    var u = (window.MMUTM && window.MMUTM.utm()) || {};
+    var has = KEYS.some(function (k) { return u[k]; });
+    var use = has ? u : DEFAULTS;
+    document.querySelectorAll("a[data-utm]").forEach(function (a) {
+      var x = new URL(a.href, location.href);
+      KEYS.forEach(function (k) { if (use[k] && !x.searchParams.has(k)) x.searchParams.set(k, use[k]); });
+      a.href = x.toString();
+    });
+  }
+  apply();
+})();
+</script>
+</body>
+</html>

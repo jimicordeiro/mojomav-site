@@ -1,0 +1,80 @@
+/* Florida shipping gate (cottage food). Uses the site tokens from site.css only. */
+
+.ship-note{
+  display:flex;align-items:center;gap:10px;margin-top:14px;
+  font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);
+}
+.ship-note::before{content:"";width:22px;height:1px;background:var(--brass-deep);flex-shrink:0}
+.ship-strip{
+  margin:0 0 28px;padding:16px 22px;border:1px solid var(--line);background:var(--panel);
+  font-family:var(--sans);font-size:14px;letter-spacing:.04em;color:var(--cream-dim);line-height:1.6;
+}
+.ship-strip strong{color:var(--brass);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:12px;margin-right:10px}
+.facts .ship-note{margin-top:10px}
+
+/* Gate dialog */
+.gate-open{overflow:hidden}
+.gate-backdrop{
+  position:fixed;inset:0;z-index:100;background:rgba(34,33,32,.86);
+  display:flex;align-items:center;justify-content:center;padding:20px;overflow-y:auto;
+  opacity:0;transition:opacity .2s ease;
+}
+.gate-backdrop.is-in{opacity:1}
+.gate-backdrop[hidden]{display:none}
+.gate-panel{
+  position:relative;width:100%;max-width:520px;margin:auto;
+  background:var(--panel);border:1px solid var(--line);
+  padding:44px 44px 40px;color:var(--cream);
+  font-family:var(--sans);font-size:16px;line-height:1.6;
+}
+.gate-panel::before{content:"";position:absolute;left:0;top:0;width:64px;height:2px;background:var(--brass)}
+.gate-close{
+  position:absolute;right:10px;top:10px;width:44px;height:44px;background:none;border:0;cursor:pointer;
+  color:var(--cream-dim);font-size:26px;line-height:1;font-family:var(--sans);
+}
+.gate-close:hover{color:var(--brass)}
+.gate-eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass);font-weight:700}
+.gate-panel h2{font-family:var(--serif);font-weight:350;font-size:clamp(28px,4vw,36px);line-height:1.12;letter-spacing:-.01em;margin:12px 0 0}
+.gate-product{margin-top:14px;font-size:14px;letter-spacing:.04em;color:var(--cream-dim)}
+.gate-lead{margin-top:16px;font-size:16px;color:var(--cream-dim);max-width:34em}
+.gate-field{display:flex;flex-direction:column;gap:8px;margin-top:22px}
+.gate-field label{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass);font-weight:700}
+.gate-field input,.gate-field select{
+  width:100%;background:var(--charcoal-deep);border:1px solid var(--line);color:var(--cream);
+  padding:14px 16px;font-family:var(--sans);font-size:16px;font-weight:400;border-radius:0;outline:none;
+  -webkit-appearance:none;appearance:none;
+}
+.gate-field select{
+  padding-right:44px;cursor:pointer;
+  background-image:linear-gradient(45deg,transparent 50%,var(--brass) 50%),linear-gradient(135deg,var(--brass) 50%,transparent 50%);
+  background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;
+}
+.gate-field select.is-empty{color:var(--cream-dim)}
+.gate-field select option{color:var(--cream);background:var(--charcoal-deep)}
+.gate-field input:focus,.gate-field select:focus{border-color:var(--brass)}
+.gate-field input[readonly]{color:var(--cream-dim);cursor:default}
+.gate-panel .gate-btn{
+  display:block;width:100%;margin-top:28px;cursor:pointer;
+  background:var(--brass);color:var(--charcoal);border:1px solid var(--brass);
+  font-family:var(--sans);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:16px 28px;text-align:center;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.gate-panel .gate-btn:hover{background:var(--cream);border-color:var(--cream);color:var(--charcoal)}
+.gate-back{
+  display:inline-block;margin-top:22px;background:none;border:0;border-bottom:1px solid var(--brass-deep);padding:0 0 3px;cursor:pointer;
+  font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brass);
+}
+.gate-back:hover{color:var(--cream);border-color:var(--cream)}
+.gate-fine{margin-top:18px;font-size:13px;letter-spacing:.03em;color:var(--cream-dim);line-height:1.55}
+.gate-fine a{color:var(--cream);text-decoration:none;border-bottom:1px solid var(--line)}
+.gate-error{margin-top:14px;font-size:14px;color:#e6a88a}
+.gate-hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.gate-step[hidden]{display:none}
+.gate-ok{font-family:var(--serif);color:var(--brass);font-size:20px;margin-top:18px}
+
+@media (max-width:600px){
+  .gate-backdrop{padding:0;align-items:flex-end}
+  .gate-panel{max-width:none;margin:0;padding:40px 24px 32px;border-left:0;border-right:0;border-bottom:0}
+  .ship-strip{font-size:13px;padding:14px 16px}
+}
+@media (prefers-reduced-motion:reduce){.gate-backdrop{transition:none}}
