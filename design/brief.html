@@ -123,6 +123,12 @@ body.brief-sent .brief-done{display:block}
   .site header.top .navs .brand-nav{width:100%;margin-left:0}
   .site header.top .navs ul{width:100%;justify-content:space-between;gap:0}
 }
+/* Design footer logo v2 (707x307 canvas, same as the home lockup -> 68px img, emblem and
+   MojoMav match the home footer). Copyright/links line sits to the right of the logo,
+   vertically centred, and wraps instead of overflowing on phones. */
+footer .footer-grid .footer-brand img{height:68px;width:auto}
+footer .footer-grid .footer-brand p:not(.footer-meta){flex:1 1 200px;min-width:0;white-space:normal}
+@media (max-width:600px){footer .footer-grid .footer-brand p:not(.footer-meta){flex-basis:140px;white-space:normal}}
 </style>
 </head>
 <body class="site">
@@ -247,7 +253,7 @@ body.brief-sent .brief-done{display:block}
 <footer>
   <div class="wrap footer-grid">
     <div class="footer-brand">
-    <img class="wordmark" src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark.svg" alt="MojoMav Design" width="672" height="260">
+    <img class="wordmark" src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v2.svg" alt="MojoMav Design" width="707" height="307">
     <p>&copy; 2026 Mojo Mav Design &middot; <a href="https://mojomavdesign.etsy.com">Etsy shop</a> &middot; <a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Newsletter</a></p>
     <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>
     </div>
