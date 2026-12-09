@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40.000mm" height="40.000mm" viewBox="0 0 112.000 112.000" overflow="visible">
+<rect x="0" y="0" width="112.000" height="112.000" fill="#2B2A28"/>
+<g transform="translate(6 6)"><path d="M 3.000,50.000 a 47.000,47.000 0 1,0 94.000,0 a 47.000,47.000 0 1,0 -94.000,0 M 7.000,50.000 a 43.000,43.000 0 1,0 86.000,0 a 43.000,43.000 0 1,0 -86.000,0" fill="#F5EFE6" fill-rule="evenodd"/>
+<g id="mm" transform="translate(50 50) scale(1.010753) translate(-50 -50)">
+<polygon points="17.150,32.000 22.750,32.000 36.600,68.000 31.400,68.000" fill="#F5EFE6" />
+<polygon points="35.350,68.000 37.450,68.000 50.850,32.000 48.550,32.000" fill="#F5EFE6" />
+<polygon points="49.150,32.000 54.750,32.000 68.600,68.000 63.400,68.000" fill="#F5EFE6" />
+<polygon points="67.350,68.000 69.450,68.000 82.850,32.000 80.550,32.000" fill="#F5EFE6" />
+<rect x="17.150" y="32" width="1.700" height="36" fill="#F5EFE6"/>
+<rect x="49.023" y="32" width="1.955" height="36" fill="#C9A66B"/>
+<rect x="81.150" y="32" width="1.700" height="36" fill="#F5EFE6"/>
+<rect x="14.000" y="30.5" width="8" height="1.5" fill="#F5EFE6"/>
+<rect x="14.000" y="68" width="8" height="1.5" fill="#F5EFE6"/>
+<rect x="46.000" y="30.5" width="8" height="1.5" fill="#F5EFE6"/>
+<rect x="46.000" y="68" width="8" height="1.5" fill="#F5EFE6"/>
+<rect x="78.000" y="30.5" width="8" height="1.5" fill="#F5EFE6"/>
+<rect x="78.000" y="68" width="8" height="1.5" fill="#F5EFE6"/>
+</g>
+</g>
+</svg>
