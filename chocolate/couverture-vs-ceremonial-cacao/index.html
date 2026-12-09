@@ -20,6 +20,7 @@ document.addEventListener('click', function (event) {
     return;
   }
   if (host === 'buy.stripe.com') {
+    if (link.hasAttribute('data-ship-gate')) return;
     var text = (link.textContent || '').replace(/\s+/g, ' ').trim();
     var named = text.match(/^Order\s+(.+)$/i);
     var item = named ? named[1] : '';
@@ -177,18 +178,18 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2>Couverture</h2>
     <p>50% cacao and 50% cacao butter. $45 per lb, with a 2 lb minimum and $12 ground shipping. Local pickup in St. Augustine is free.</p>
     <div class="cta-row">
-      <a class="btn solid" href="mailto:chocolate@mojomav.com?subject=Chocolate%20order%3A%20Couverture" data-ship-gate="Couverture" data-checkout="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-price="45" data-min-qty="2" data-shipping="12">Order couverture</a>
+      <a class="btn solid" href="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-ship-gate="Couverture" data-checkout="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-price="45" data-min-qty="2" data-shipping="12">Order couverture</a>
       <a class="pickup" href="https://buy.stripe.com/dRm28kc4x8o71elabpeME06" data-item="Couverture, pickup" data-price="45">Local pickup, St. Augustine</a>
     </div>
 
     <h2>Ceremonial cacao</h2>
     <p>100% cacao, made for drinking. $60 per lb, with a 5 lb minimum and free shipping. Local pickup in St. Augustine is free. First Pour is eight ounces of 100% cacao, crafted in St. Augustine, at $42, with $8 USPS Ground or free local pickup — the smaller amount, without a pound minimum.</p>
     <div class="cta-row">
-      <a class="btn solid" href="mailto:chocolate@mojomav.com?subject=Chocolate%20order%3A%20Ceremonial%20cacao" data-ship-gate="Ceremonial cacao" data-checkout="https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04" data-price="60" data-min-qty="5" data-shipping="0">Order ceremonial cacao</a>
+      <a class="btn solid" href="https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04" data-ship-gate="Ceremonial cacao" data-checkout="https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04" data-price="60" data-min-qty="5" data-shipping="0">Order ceremonial cacao</a>
       <a class="pickup" href="https://buy.stripe.com/00w3co2tX9sbcX3fvJeME07" data-item="Ceremonial cacao, pickup" data-price="60">Local pickup, St. Augustine</a>
     </div>
     <div class="cta-row">
-      <a class="btn" href="mailto:chocolate@mojomav.com?subject=Chocolate%20order%3A%20Ceremonial%20Cacao%2C%20First%20Pour%20%288%20oz%29" data-ship-gate="Ceremonial Cacao, First Pour (8 oz)" data-checkout="https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08" data-price="42" data-min-qty="1" data-shipping="8">Order Ceremonial Cacao, First Pour</a>
+      <a class="btn" href="https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08" data-ship-gate="Ceremonial Cacao, First Pour (8 oz)" data-checkout="https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08" data-price="42" data-min-qty="1" data-shipping="8">Order Ceremonial Cacao, First Pour</a>
       <a class="pickup" href="https://buy.stripe.com/dRmcMYfgJcEncX36ZdeME09" data-item="Ceremonial Cacao, First Pour (8 oz), pickup" data-price="42">Local pickup, St. Augustine</a>
     </div>
 

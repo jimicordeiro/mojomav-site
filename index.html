@@ -20,6 +20,7 @@ document.addEventListener('click', function (event) {
     return;
   }
   if (host === 'buy.stripe.com') {
+    if (link.hasAttribute('data-ship-gate')) return;
     var text = (link.textContent || '').replace(/\s+/g, ' ').trim();
     var named = text.match(/^Order\s+(.+)$/i);
     var item = named ? named[1] : '';
