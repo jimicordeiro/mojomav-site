@@ -233,6 +233,20 @@ footer a{text-decoration:none;border-bottom:1px solid var(--line)}
 footer .footer-grid .footer-brand img{height:68px;width:auto}
 footer .footer-grid .footer-brand p:not(.footer-meta){flex:1 1 200px;min-width:0;white-space:normal}
 @media (max-width:600px){footer .footer-grid .footer-brand p:not(.footer-meta){flex-basis:140px;white-space:normal}}
+/* Design logo v5c4 (Option C, badge sized to the chocolate leaf): the canvas is the chocolate
+   lockup's (viewBox 62.5 14.31 707 403.38, 403.38 vs 307 units) with the ring centred. Scale the
+   logo img by 403.38/307 so the ring and MM render at the same size as before (64px img -> 84.09px,
+   48px -> 63.07px; footer 68px -> 89.35px). */
+header.top .logo img{height:84.09px}
+@media (max-width:600px){header.top .logo img{height:63.07px}}
+footer .footer-grid .footer-brand img{height:89.35px}
+/* Keep the header and footer layout as before: the taller canvas adds (84.09-64)=20.09px in the
+   desktop header, (63.07-48)=15.07px on mobile and (89.35-68)=21.35px in the footer. Equal negative
+   vertical margins on the logo link / footer img take that extra out of the layout, so the header,
+   nav, buttons and footer keep their size and position and the ring stays centred where it was. */
+header.top .logo{margin-top:-10.045px;margin-bottom:-10.045px}
+@media (max-width:600px){header.top .logo{margin-top:-7.535px;margin-bottom:-7.535px}}
+footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
 </style>
 <link rel="stylesheet" href="../assets/site.css">
 <script type="application/ld+json">
@@ -251,7 +265,7 @@ footer .footer-grid .footer-brand p:not(.footer-meta){flex:1 1 200px;min-width:0
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="./" aria-label="MoJoMav Design"><img src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v3.svg" alt="MoJoMav Design" width="707" height="307"></a>
+    <a class="logo" href="./" aria-label="MoJoMav Design"><img src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v5c4.svg" alt="MoJoMav Design" width="707" height="403.38"></a>
     <div class="navs">
       <nav class="brand-nav" aria-label="Site">
         <ul>
@@ -310,7 +324,7 @@ footer .footer-grid .footer-brand p:not(.footer-meta){flex:1 1 200px;min-width:0
 <footer>
   <div class="wrap footer-grid">
     <div class="footer-brand">
-    <img src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v3.svg" alt="MoJoMav Design" width="707" height="307">
+    <img src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v5c4.svg" alt="MoJoMav Design" width="707" height="403.38">
     <p>&copy; 2026 MoJoMav Design &middot; <a href="https://mojomavdesign.etsy.com">Etsy shop</a> &middot; <a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Newsletter</a></p>
     <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>
     </div>
