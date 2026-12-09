@@ -66,6 +66,11 @@ document.addEventListener('submit', function (event) {
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 .ordered{padding:28px 0 0}
 .ordered p{color:var(--brass);font-size:18px}
+/* Chocolate header logo v2: the canvas is taller than the home lockup's (403.38 vs 307 units)
+   so the R2-E leaf fits, with the seal circle centred. Scale the img by 403.38/307 so the
+   seal circle renders at the same size as the homepage MM ring (64px img -> 84.09px, 48px -> 63.07px). */
+.site header.top .logo img{height:84.09px}
+@media (max-width:600px){.site header.top .logo img{height:63.07px}}
 </style>
 <script type="application/ld+json">
 {
@@ -202,7 +207,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="./" aria-label="MojoMav Chocolate"><img src="../assets/lockups/mojomav-chocolate_R2-E_lockup-horizontal_on-dark_v1.svg" alt="MojoMav Chocolate" width="672" height="260"></a>
+    <a class="logo" href="./" aria-label="MojoMav Chocolate"><img src="../assets/lockups/mojomav-chocolate_R2-E_lockup-horizontal_on-dark_v2.svg" alt="MojoMav Chocolate" width="707" height="403.38"></a>
     <nav class="brand-nav" aria-label="Site">
       <ul>
         <li><a href="../">Home</a></li>
