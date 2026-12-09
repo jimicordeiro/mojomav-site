@@ -1,12 +1,5 @@
 /* Florida shipping gate (cottage food). Uses the site tokens from site.css only. */
 
-.ship-note{
-  display:flex;align-items:center;gap:10px;margin-top:14px;
-  font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);
-}
-.ship-note::before{content:"";width:22px;height:1px;background:var(--brass-deep);flex-shrink:0}
-.facts .ship-note{margin-top:10px}
-
 /* Gate dialog */
 .gate-open{overflow:hidden}
 .gate-backdrop{
