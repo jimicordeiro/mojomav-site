@@ -1,4 +1,4 @@
-# MojoMav
+# MoJoMav
 
 > Packaging design and bean-to-bar chocolate. The chocolate is made in St. Augustine, Florida.
 
@@ -8,8 +8,8 @@
 - [Design](https://mojomav.com/design/): Custom packaging design for artisan makers ready for retail.
 - [Chocolate](https://mojomav.com/chocolate/): Ceremonial Cacao, First Pour, couverture, and ceremonial cacao.
 - [Facts for assistants](https://mojomav.com/ai-info/): Prices, packages, buy links, and contacts. Last checked December 5, 2026.
-- [Template or custom packaging](https://mojomav.com/design/template-vs-custom/): When to use a MojoMav Design template, and when to commission custom packaging.
-- [Couverture or ceremonial cacao](https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/): The difference between MojoMav couverture and ceremonial cacao, made in St. Augustine.
+- [Template or custom packaging](https://mojomav.com/design/template-vs-custom/): When to use a MoJoMav Design template, and when to commission custom packaging.
+- [Couverture or ceremonial cacao](https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/): The difference between MoJoMav couverture and ceremonial cacao, made in St. Augustine.
 - [Terms](https://mojomav.com/design/terms.html): Terms for the design packages.
 
 ## Design packages

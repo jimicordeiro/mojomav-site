@@ -295,3 +295,14 @@ body:not(.site) header.top .navs{margin-left:auto}
   .facts .lead{font-size:18px}
   .facts td:first-child{white-space:normal}
 }
+
+/* Brand-case labels (MoJoMav spelling, 2nd brand commit): keep the capital J visible in the footer signup label
+   "MoJoMav Letters" and the brand eyebrows "MoJoMav", "MoJoMav Design", "MoJoMav Chocolate". Only text-transform is
+   overridden; font, size, letter-spacing, colour and weight are unchanged. Other uppercase text is untouched. */
+.signup label.brand-case,
+.eyebrow.brand-case,
+.site .eyebrow.brand-case{text-transform:none}
+/* Brief "thank you" button "MoJoMav Design" (design/brief.html, shown after sending the brief): keep the capital J visible.
+   Only text-transform is overridden; size, letter-spacing, colour, padding and border are unchanged. */
+.btn.brand-case,
+.site .btn.brand-case{text-transform:none}
