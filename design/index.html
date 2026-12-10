@@ -260,6 +260,34 @@ footer .footer-grid .footer-brand img{height:89.35px}
 header.top .logo{margin-top:-10.045px;margin-bottom:-10.045px}
 @media (max-width:600px){header.top .logo{margin-top:-7.535px;margin-bottom:-7.535px}}
 footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
+
+
+.repl{margin-top:72px;padding-top:56px;border-top:1px solid var(--line)}
+.repl h2{font-size:36px;margin-top:12px}
+.repl .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+.repl .card .price{font-size:48px;margin-bottom:28px}
+.repl .card .scope{min-height:0}
+.designpath{margin-top:36px;border:1px solid var(--line);padding:36px 40px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.designpath h3{font-size:28px}
+.designpath p{color:var(--cream-dim);margin-top:12px;font-size:16px;line-height:1.55}
+.designpath .btn{text-align:center}
+@media (max-width:860px){.repl .cards3,.designpath{grid-template-columns:1fr}.repl{margin-top:48px;padding-top:40px}}
+
+/* Die and press system */
+.diesys{background:var(--charcoal-deep);padding:104px 0;border-top:1px solid var(--line)}
+.diesys .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
+.diesys h2{margin-top:12px}
+.diesys .lede{margin-top:18px}
+.diesys .press-note{margin-top:22px;color:var(--cream-dim);font-size:15.5px;line-height:1.55}
+.diesys .press-note a{color:var(--brass);text-decoration:none;border-bottom:1px solid var(--brass-deep)}
+.diesys .card{border-color:var(--brass)}
+.diesys .card .scope{min-height:0}
+@media (max-width:860px){.diesys .grid{grid-template-columns:1fr;gap:40px}.diesys{padding:72px 0}}
+
+.designpath .eyebrow{margin-bottom:10px}
+.design-links{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:18px}
+.design-links a{color:var(--brass);text-decoration:none;border-bottom:1px solid var(--brass-deep);font-size:15px}
+.etsy .lede a{color:var(--brass);text-decoration:none;border-bottom:1px solid var(--brass-deep)}
 </style>
 <link rel="stylesheet" href="../assets/site.css">
 <script type="application/ld+json">
@@ -353,6 +381,7 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
         <ul>
           <li><a href="#story">Story</a></li>
           <li><a href="#packages">Packages</a></li>
+          <li><a href="#die-system">Die system</a></li>
           <li><a href="#etsy">Templates</a></li>
         </ul>
       </nav>
@@ -472,12 +501,83 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
   </div>
 </section>
 
+<section class="diesys" id="die-system">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="eyebrow">Die and press system</div>
+        <h2>Print and die cut your own packaging.</h2>
+        <p class="lede">Custom professional packaging, printed and die cut on demand at your own desk, for any quantity you need. The recommended press is the Vevor leather cutting machine with the 14.2 x 10.2 in plate.</p>
+        <p class="press-note">The press isn't included. You can buy the <a href="https://www.vevor.com/leather-cutting-machine-c_11164/vevor-leather-cutting-machine-14-2-x-10-2-in-embossing-plate-manual-die-cutter-0-47-in-pressure-stroke-leather-embossing-machine-dual-guide-shafts-die-cut-machine-for-various-of-materials-p_010657524226" target="_blank" rel="noopener">Vevor 14.2 x 10.2 in press</a> directly from Vevor.</p>
+        <p class="press-note">Available for local pickup and delivery in St. Augustine.</p>
+      </div>
+      <article class="card">
+        <div class="tier">MoJoMav Die and Press System</div>
+        <h3>Five-part system</h3>
+        <div class="scope">Plate, base, matrix, die and register</div>
+        <div class="price">$805</div>
+        <ul>
+          <li>Plate: clear acrylic, 10.5 x 13 x ⅛ in</li>
+          <li>Base: silicone cutting mat</li>
+          <li>Matrix: 24pt folding board</li>
+          <li>Die: custom die, made for your design</li>
+          <li>Register: register with border, made for your design</li>
+        </ul>
+        <a class="btn solid" href="https://buy.stripe.com/9B66oA4C5bAjg9f0APeME0y">Order the system</a>
+      </article>
+    </div>
+
+    <div class="designpath" id="die-design">
+      <div>
+        <div class="eyebrow">Your design</div>
+        <h3>Die and register, made for your design</h3>
+        <p>The die and register are crafted by our partner, Dienamics, or ordered separately. Start with a template in the MoJoMav Design Etsy shop, or with a custom design from the packages on this page.</p>
+        <div class="design-links">
+          <a href="https://mojomavdesign.etsy.com/listing/4629816674/chocolate-bar-wrapper-template-classic" target="_blank" rel="noopener">Chocolate bar wrapper</a>
+          <a href="https://mojomavdesign.etsy.com/listing/4627924133/6-piece-truffle-box-template-printable" target="_blank" rel="noopener">6-piece truffle box</a>
+          <a href="https://mojomavdesign.etsy.com/listing/4627936302/4-oz-bar-soap-box-with-window-template" target="_blank" rel="noopener">4 oz soap box</a>
+        </div>
+      </div>
+      <a class="btn solid" href="#packages">Order a custom design</a>
+    </div>
+
+    <div class="repl" id="replacement-parts">
+      <div class="eyebrow">Replacement parts</div>
+      <h2>Replace the plate, base, or matrix.</h2>
+      <div class="cards3">
+        <article class="card">
+          <div class="tier">Replacement</div>
+          <h3>Plate</h3>
+          <div class="scope">Clear acrylic, 10.5 x 13 x ⅛ in</div>
+          <div class="price">$195</div>
+          <a class="btn solid" href="https://buy.stripe.com/cNi14gd8B9sbcX32IXeME0z">Order the plate</a>
+        </article>
+        <article class="card">
+          <div class="tier">Replacement</div>
+          <h3>Base</h3>
+          <div class="scope">Silicone cutting mat</div>
+          <div class="price">$25</div>
+          <a class="btn solid" href="https://buy.stripe.com/cNi14gfgJfQz7CJ3N1eME0A">Order the base</a>
+        </article>
+        <article class="card">
+          <div class="tier">Replacement</div>
+          <h3>Matrix</h3>
+          <div class="scope">24pt folding board</div>
+          <div class="price">$95</div>
+          <a class="btn solid" href="https://buy.stripe.com/7sY14gc4x8o79KRerFeME0B">Order the matrix</a>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="etsy" id="etsy">
   <div class="wrap">
     <div>
       <div class="eyebrow">Templates and renders</div>
       <h2>Smaller projects live on Etsy.</h2>
-      <p class="lede">The MoJoMav Design Etsy shop is where the ready-made templates and the 3D render services are sold.</p>
+      <p class="lede">The MoJoMav Design Etsy shop is where the ready-made templates and the 3D render services are sold. A template here is the design the die and register are made from.</p>
+      <p class="lede"><a href="#die-system">See the die system</a></p>
       <div class="cols">
         <div>
           <h3>Ready-made templates</h3>
@@ -492,8 +592,8 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
     </div>
     <figure>
       <div class="pics">
-        <a href="https://mojomavdesign.etsy.com" target="_blank" rel="noopener"><img src="assets/truffle-box-6-template.jpg" alt="Flat dieline and folded box for the six-piece truffle box template" width="1600" height="1600" loading="lazy"></a>
-        <a href="https://mojomavdesign.etsy.com" target="_blank" rel="noopener"><img src="assets/soap-box-template.jpg" alt="Flat dieline and folded box for the soap box template" width="1600" height="1600" loading="lazy"></a>
+        <a href="https://mojomavdesign.etsy.com/listing/4627924133/6-piece-truffle-box-template-printable" target="_blank" rel="noopener"><img src="assets/truffle-box-6-template.jpg" alt="Flat dieline and folded box for the six-piece truffle box template" width="1600" height="1600" loading="lazy"></a>
+        <a href="https://mojomavdesign.etsy.com/listing/4627936302/4-oz-bar-soap-box-with-window-template" target="_blank" rel="noopener"><img src="assets/soap-box-template.jpg" alt="Flat dieline and folded box for the soap box template" width="1600" height="1600" loading="lazy"></a>
       </div>
       <figcaption><a href="https://mojomavdesign.etsy.com" target="_blank" rel="noopener">Shop templates</a></figcaption>
     </figure>
