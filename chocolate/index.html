@@ -62,6 +62,7 @@ document.addEventListener('submit', function (event) {
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/cottage-gate.css">
+<link rel="preload" href="../assets/fonts/OldStandardTT-Regular_v1.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -76,6 +77,10 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
    Scale the footer img by 403.38/307 so the seal circle renders at the same size as the
    homepage MM ring in the footer (68px img -> 89.35px). */
 .site footer .footer-brand img.wordmark{height:89.35px}
+/* Chocolate hero h1 in the logo wordmark font, Old Standard TT Regular (preview).
+   Self-hosted woff2 converted from OldStandardTT-Regular.ttf (SIL OFL 1.1). Scoped to this h1 only. */
+@font-face{font-family:"Old Standard TT";src:url("../assets/fonts/OldStandardTT-Regular_v1.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+.choc-hero h1{font-family:"Old Standard TT",Georgia,"Times New Roman",serif;font-weight:400}
 </style>
 <script type="application/ld+json">
 {
