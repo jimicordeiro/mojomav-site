@@ -37,9 +37,9 @@ St. Augustine, Florida. chocolate@mojomav.com
 Ships within Florida only.
 Food items can't be returned once delivered. If your order arrives damaged or isn't right, contact us within 48 hours for a replacement or refund.
 
-- Ceremonial Cacao, First Pour: eight ounces of 100% whole cacao beans, crafted in St. Augustine. $42. $8 USPS Ground. Free St. Augustine pickup. Order: https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08
-- Couverture: 100% cacao, made of 50% whole cacao beans and 50% cacao butter. $45 per lb. 2 lb minimum. $12 ground shipping. Local pickup in St. Augustine. Order: https://buy.stripe.com/14A4gs6KdbAj1elerFeME05
-- Ceremonial cacao: 100% whole cacao beans. $60 per lb. 5 lb minimum. Free shipping. Local pickup in St. Augustine. Order: https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04
+- Ceremonial Cacao, First Pour: eight ounces of 100% whole cacao beans, crafted in St. Augustine. $42. Shipping calculated at checkout. Free St. Augustine pickup. Order: https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08
+- Couverture: 100% cacao, made of 50% whole cacao beans and 50% cacao butter. $45 per lb. 2 lb minimum. Shipping calculated at checkout. Local pickup in St. Augustine. Order: https://buy.stripe.com/14A4gs6KdbAj1elerFeME05
+- Ceremonial cacao: 100% whole cacao beans. $60 per lb. 5 lb minimum. Shipping calculated at checkout. Local pickup in St. Augustine. Order: https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04
 
 ## Elsewhere
 
