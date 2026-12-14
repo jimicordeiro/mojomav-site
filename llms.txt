@@ -7,7 +7,7 @@
 - [Home](https://mojomav.com/): Design and chocolate. Order design or order chocolate. hello@mojomav.com
 - [Design](https://mojomav.com/design/): Custom packaging design for artisan makers ready for retail.
 - [Chocolate](https://mojomav.com/chocolate/): Ceremonial Cacao, First Pour, couverture, and ceremonial cacao.
-- [Facts for assistants](https://mojomav.com/ai-info/): Prices, packages, buy links, and contacts. Last checked December 5, 2026.
+- [Facts for assistants](https://mojomav.com/ai-info/): Prices, packages, buy links, and contacts. Last checked December 14, 2026.
 - [Template or custom packaging](https://mojomav.com/design/template-vs-custom/): When to use a MoJoMav Design template, and when to commission custom packaging.
 - [Couverture or ceremonial cacao](https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/): The difference between MoJoMav couverture and ceremonial cacao, made in St. Augustine.
 - [Terms](https://mojomav.com/design/terms.html): Terms for the design packages.
@@ -22,16 +22,29 @@ Custom design for artisan makers, from a maker of bean-to-bar chocolate, from ca
 
 An extra SKU is $850. An extra 3D still set is $595. Questions: designs@mojomav.com
 
+## Die and press system
+
+The press isn't included. Available for local pickup and delivery in St. Augustine.
+
+- MoJoMav Die and Press System, $805. Five-part system: plate, base, matrix, die and register. Plate: clear acrylic, 10.5 x 13 x ⅛ in. Base: silicone cutting mat. Matrix: 24pt folding board. Die: custom die, made for your design. Register: register with border, made for your design. Order: https://buy.stripe.com/9B66oA4C5bAjg9f0APeME0y
+- Plate, $195. Replacement. Clear acrylic, 10.5 x 13 x ⅛ in. Order: https://buy.stripe.com/cNi14gd8B9sbcX32IXeME0z
+- Base, $25. Replacement. Silicone cutting mat. Order: https://buy.stripe.com/cNi14gfgJfQz7CJ3N1eME0A
+- Matrix, $95. Replacement. 24pt folding board. Order: https://buy.stripe.com/7sY14gc4x8o79KRerFeME0B
+
 ## Chocolate
 
 St. Augustine, Florida. chocolate@mojomav.com
+Ships within Florida only.
+Food items can't be returned once delivered. If your order arrives damaged or isn't right, contact us within 48 hours for a replacement or refund.
 
-- Ceremonial Cacao, First Pour: eight ounces of 100% cacao, crafted in St. Augustine. $42. $8 USPS Ground. Free St. Augustine pickup.
-- Couverture: 50% cacao and 50% cacao butter. $45 per lb. 2 lb minimum. $12 ground shipping. Local pickup in St. Augustine.
-- Ceremonial cacao: 100% cacao. $60 per lb. 5 lb minimum. Free shipping. Local pickup in St. Augustine.
+- Ceremonial Cacao, First Pour: eight ounces of 100% cacao, crafted in St. Augustine. $42. $8 USPS Ground. Free St. Augustine pickup. Order: https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08
+- Couverture: 100% cacao, made of 50% whole cacao beans and 50% cacao butter. $45 per lb. 2 lb minimum. $12 ground shipping. Local pickup in St. Augustine. Order: https://buy.stripe.com/14A4gs6KdbAj1elerFeME05
+- Ceremonial cacao: 100% cacao beans (whole bean, no added cacao butter). $60 per lb. 5 lb minimum. Free shipping. Local pickup in St. Augustine. Order: https://buy.stripe.com/14AbIU1pT7k37CJdnBeME04
 
 ## Elsewhere
 
 - Instagram: https://www.instagram.com/mojomavchocolate/
 - Newsletter: https://mojomav.substack.com
 - Etsy templates and 3D renders: https://mojomavdesign.etsy.com
+- Etsy shop: https://www.etsy.com/shop/MoJoMavDesign
+- Google Business Profile: https://g.page/r/CetXQ12gDBJxEBM/review
