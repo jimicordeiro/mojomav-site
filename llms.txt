@@ -6,10 +6,10 @@
 
 - [Home](https://mojomav.com/): Design and chocolate. Order design or order chocolate. hello@mojomav.com
 - [Design](https://mojomav.com/design/): Custom packaging design for artisan makers ready for retail.
-- [Chocolate](https://mojomav.com/chocolate/): Ceremonial Cacao, First Pour, couverture, and ceremonial cacao.
+- [Chocolate](https://mojomav.com/chocolate/): Ceremonial Cacao, First Pour, couverture, and Ceremonial.
 - [Facts for assistants](https://mojomav.com/ai-info/): Prices, packages, buy links, and contacts. Last checked December 16, 2026.
 - [Template or custom packaging](https://mojomav.com/design/template-vs-custom/): When to use a MoJoMav Design template, and when to commission custom packaging.
-- [Couverture or ceremonial cacao](https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/): The difference between MoJoMav couverture and ceremonial cacao, made in St. Augustine.
+- [Couverture or Ceremonial](https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/): The difference between MoJoMav couverture and ceremonial cacao, made in St. Augustine.
 - [Terms](https://mojomav.com/design/terms.html): Terms for the design packages.
 
 ## Design packages
@@ -37,9 +37,9 @@ St. Augustine, Florida. chocolate@mojomav.com
 Ships within Florida only.
 Food items can't be returned once delivered. If your order arrives damaged or isn't right, contact us within 48 hours for a replacement or refund.
 
-- Ceremonial Cacao, First Pour: an eight ounce solid block of 100% cacao, ground from whole cacao beans and nothing else, crafted in St. Augustine. $42. Order: https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08
+- Ceremonial Cacao, First Pour: an eight ounce solid block of 100% cacao, ground from whole cacao beans, crafted in St. Augustine. $42. Order: https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08
 - Couverture: Solid blocks of 100% cacao, ground from 50% whole cacao beans and 50% cacao butter. $45 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/14A4gs6KdbAj1elerFeME05
-- Ceremonial cacao: Solid blocks of 100% cacao, ground from whole cacao beans and nothing else. $63 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y
+- Ceremonial: Solid blocks of 100% cacao, ground from whole cacao beans. $63 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y
 
 ## Elsewhere
 
