@@ -268,7 +268,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     {
       "@type": "Product",
       "name": "MoJoMav Blanc",
-      "description": "White Couverture. Solid blocks of white couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin. $54 per lb. Local pickup in St. Augustine. Food items can't be returned once delivered. If your order arrives damaged or isn't right, contact us within 48 hours for a replacement or refund.",
+      "description": "White Couverture. Solid blocks of white couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin. $54 per lb. Eight ounce starter block, $36. Local pickup in St. Augustine. Food items can't be returned once delivered. If your order arrives damaged or isn't right, contact us within 48 hours for a replacement or refund.",
       "image": "https://mojomav.com/chocolate/assets/mojomav-blanc-pouch-v7.jpg",
       "brand": {"@type": "Brand", "name": "MoJoMav"},
       "areaServed": {"@type": "City", "name": "St. Augustine, FL", "address": {"@type": "PostalAddress", "addressLocality": "St. Augustine", "addressRegion": "FL", "addressCountry": "US"}},
@@ -305,6 +305,27 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
             "priceCurrency": "USD",
             "referenceQuantity": {"@type": "QuantitativeValue", "value": "1", "unitCode": "LBR"}
           }
+        },
+        {
+          "@type": "Offer",
+          "name": "8 oz starter, shipped",
+          "price": "36",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://buy.stripe.com/14A4gs4C5fQzaOV4R5eME1i",
+          "eligibleRegion": "US-FL",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "US", "addressRegion": "FL"}
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "8 oz starter, St. Augustine pickup",
+          "price": "36",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://buy.stripe.com/14A7sEgkNdIr1el2IXeME1j"
         }
       ],
       "hasMerchantReturnPolicy": {
@@ -344,7 +365,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <section class="choc-hero">
   <div class="wrap">
     <h1>MoJoMav Chocolate</h1>
-    <p class="place">Bean-to-bar chocolate, made in small batches in St. Augustine, FL.<br>Couverture and Blanc for chocolatiers and bakers, and ceremonial cacao for drinking.</p>
+    <p class="place">Bean-to-bar chocolate, made in small batches in St. Augustine, FL.<br>Couverture for chocolatiers and bakers, and ceremonial cacao for drinking.</p>
   </div>
 </section>
 
@@ -402,6 +423,12 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
           <div class="price">$54 <small>/ lb</small></div>
           <a class="btn solid" href="https://buy.stripe.com/4gMbIU6KdgUD7CJerFeME1d" data-ship-gate="MoJoMav Blanc" data-checkout="https://buy.stripe.com/4gMbIU6KdgUD7CJerFeME1d" data-price="54" data-item="MoJoMav Blanc">Order Blanc</a>
           <a class="pickup" href="https://buy.stripe.com/28E14g0lP7k32ip4R5eME1e" data-item="MoJoMav Blanc, pickup" data-price="54">Local pickup, St. Augustine</a>
+          <div class="starter">
+            <div class="eyebrow">8 oz starter block</div>
+            <div class="price">$36</div>
+            <a class="btn" href="https://buy.stripe.com/14A4gs4C5fQzaOV4R5eME1i" data-ship-gate="MoJoMav Blanc, 8 oz starter" data-checkout="https://buy.stripe.com/14A4gs4C5fQzaOV4R5eME1i" data-price="36" data-item="MoJoMav Blanc, 8 oz starter">Order 8 oz starter</a>
+            <a class="pickup" href="https://buy.stripe.com/14A7sEgkNdIr1el2IXeME1j" data-item="MoJoMav Blanc, 8 oz starter, pickup" data-price="36">Local pickup, St. Augustine</a>
+          </div>
           <p class="wholesale"><a href="https://buy.stripe.com/7sY3co6KddIrcX3dnBeME1f" data-ship-gate="MoJoMav Blanc, wholesale" data-checkout="https://buy.stripe.com/7sY3co6KddIrcX3dnBeME1f" data-item="MoJoMav Blanc, wholesale" data-min-qty="10">Wholesale order</a></p>
         </div>
       </article>
