@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-30BYKY39JC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-30BYKY39JC');
+document.addEventListener('click', function (event) {
+  var link = event.target.closest ? event.target.closest('a') : null;
+  if (!link || !link.href) return;
+  var host;
+  try { host = new URL(link.href).hostname; } catch (e) { return; }
+  if (host === 'etsy.com' || host.slice(-9) === '.etsy.com') {
+    gtag('event', 'etsy_click', { link_url: link.href, transport_type: 'beacon' });
+    return;
+  }
+  if (host === 'buy.stripe.com') {
+    if (link.hasAttribute('data-ship-gate')) return;
+    var text = (link.textContent || '').replace(/\s+/g, ' ').trim();
+    var named = text.match(/^Order\s+(.+)$/i);
+    var item = named ? named[1] : '';
+    if (!item) {
+      var card = link.closest && link.closest('article');
+      var heading = card && card.querySelector('h3');
+      if (heading) item = heading.textContent.replace(/\s+/g, ' ').trim();
+    }
+    var params = { link_url: link.href, transport_type: 'beacon' };
+    if (item) params.item_name = item;
+    gtag('event', 'begin_checkout', params);
+  }
+});
+document.addEventListener('submit', function (event) {
+  var form = event.target;
+  if (!form || form.id !== 'brief-form') return;
+  gtag('event', 'generate_lead', { transport_type: 'beacon' });
+}, true);
+</script>
+<title>MoJoMav Merch | Design tees, hats, totes, and notebooks</title>
+<meta name="description" content="MoJoMav Design merch. Design Tee, Design Tee – Women's, Design Dad Hat, Design Dieline Tote, and Design Hardcover Notebook. Made to order.">
+<link rel="canonical" href="https://mojomav.com/merch/">
+<meta property="og:title" content="MoJoMav Merch | Design tees, hats, totes, and notebooks">
+<meta property="og:description" content="MoJoMav Design merch. Design Tee, Design Tee – Women's, Design Dad Hat, Design Dieline Tote, and Design Hardcover Notebook. Made to order.">
+<meta property="og:url" content="https://mojomav.com/merch/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mojomav.com/merch/assets/merch-mmd-tee-1-cacao-web-v4.jpg">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MoJoMav Merch | Design tees, hats, totes, and notebooks">
+<meta name="twitter:description" content="MoJoMav Design merch. Design Tee, Design Tee – Women's, Design Dad Hat, Design Dieline Tote, and Design Hardcover Notebook. Made to order.">
+<meta name="twitter:image" content="https://mojomav.com/merch/assets/merch-mmd-tee-1-cacao-web-v4.jpg">
+<link rel="icon" href="../assets/favicon-mm-ring_v2.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-mm-ring_v2_32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/favicon-mm-ring_v2_96.png" type="image/png" sizes="96x96">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+/* Merch header logo: same taller canvas as Design and Chocolate (403.38 vs 307),
+   so the MM ring renders at the same size as the homepage lockup. */
+.site header.top .logo img{height:84.09px}
+@media (max-width:600px){.site header.top .logo img{height:63.07px}}
+.site header.top .logo{margin-top:-10.045px;margin-bottom:-10.045px}
+@media (max-width:600px){.site header.top .logo{margin-top:-7.535px;margin-bottom:-7.535px}}
+.site footer .footer-brand img.wordmark{height:89.35px}
+.site footer .footer-brand img.wordmark{margin-top:-10.675px;margin-bottom:-10.675px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mojomav.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Merch", "item": "https://mojomav.com/merch/"}
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "Design Tee",
+      "sku": "MMD-TEE",
+      "description": "The MoJoMav DESIGN lockup, set like the label on my own bar.",
+      "image": "https://mojomav.com/merch/assets/merch-mmd-tee-1-cacao-web-v4.jpg",
+      "brand": {"@type": "Brand", "name": "MoJoMav Design"},
+      "offers": {
+        "@type": "Offer",
+        "price": "36",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://buy.stripe.com/8x2fZa7Oh47R9KR4R5eME0Q"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Design Tee – Women's",
+      "sku": "MMD-TEE-WOMENS",
+      "description": "The Design Tee in a women's cut. 100% cotton, the MoJoMav DESIGN lockup set like the label on my own bar.",
+      "image": "https://mojomav.com/merch/assets/merch-mmd-tee-womens-1-cacao-web-v5.jpg",
+      "brand": {"@type": "Brand", "name": "MoJoMav Design"},
+      "offers": {
+        "@type": "Offer",
+        "price": "36",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://buy.stripe.com/9B69AMd8B9sbg9f6ZdeME0R"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Design Dad Hat",
+      "sku": "MMD-HAT",
+      "description": "The box mark alone, stitched small.",
+      "image": "https://mojomav.com/merch/assets/merch-mmd-hat-1-cacao-web-v4.jpg",
+      "brand": {"@type": "Brand", "name": "MoJoMav Design"},
+      "offers": {
+        "@type": "Offer",
+        "price": "36",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://buy.stripe.com/14AaEQfgJbAjf5b6ZdeME0V"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Design Dieline Tote",
+      "sku": "MMD-TOTE-DIELINE",
+      "description": "The flat dieline of my chocolate wrapper, cut lines and all.",
+      "image": "https://mojomav.com/merch/assets/merch-mmd-tote-dieline-1-cacao-web-v5.jpg",
+      "brand": {"@type": "Brand", "name": "MoJoMav Design"},
+      "offers": {
+        "@type": "Offer",
+        "price": "45",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://buy.stripe.com/4gMeV6d8B47RcX30APeME0T"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Design Hardcover Notebook",
+      "sku": "MMD-NOTEBOOK",
+      "description": "Cream speckled carton art and the dark label band. 80 lined pages.",
+      "image": "https://mojomav.com/merch/assets/merch-mmd-notebook-1-cacao-web-v4.jpg",
+      "brand": {"@type": "Brand", "name": "MoJoMav Design"},
+      "offers": {
+        "@type": "Offer",
+        "price": "27",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://buy.stripe.com/7sY6oA7Oh5bV0ah1ETeME0X"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body class="site">
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="MoJoMav Merch"><img src="../assets/lockups/mojomav-merch_mm-ring_lockup-horizontal_on-dark_v1.svg" alt="MoJoMav Merch" width="707" height="403.38"></a>
+    <nav class="brand-nav" aria-label="Site">
+      <ul>
+        <li><a href="../">Home</a></li>
+        <li><a href="../design/">Design</a></li>
+        <li><a href="../chocolate/">Chocolate</a></li>
+        <li><a href="./" aria-current="page">Merch</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#design">Order merch</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="merch-hero">
+  <div class="wrap">
+    <div class="eyebrow">Made to order</div>
+    <h1>MoJoMav Merch</h1>
+    <p class="place">Design pieces from the packaging I made for my own chocolate. Tees, a dad hat, a dieline tote, and a hardcover notebook.</p>
+  </div>
+</section>
+
+<section class="merch-offer" id="design">
+  <div class="wrap">
+    <div class="merch-head">
+      <div class="eyebrow brand-case">MoJoMav Design</div>
+      <h2>The Design collection.</h2>
+    </div>
+    <div class="cards">
+      <article class="card" data-sku="MMD-TEE">
+        <figure class="shot">
+          <img src="assets/merch-mmd-tee-1-cacao-web-v4.jpg" alt="Design Tee in Cacao Bean" width="1000" height="1000">
+        </figure>
+        <div class="body">
+          <h3>Tee</h3>
+          <p class="use">The MoJoMav DESIGN lockup, set like the label on my own bar.</p>
+          <div class="price">$36 <small>S–2XL</small></div>
+          <div class="color-switch" role="group" aria-label="Tee color">
+            <button type="button" class="color-opt" aria-pressed="true" data-src="assets/merch-mmd-tee-1-cacao-web-v4.jpg" data-alt="Design Tee in Cacao Bean">
+              <img src="assets/merch-mmd-tee-1-cacao-web-v4.jpg" alt="" width="1000" height="1000">
+              <span>Cacao Bean</span>
+            </button>
+            <button type="button" class="color-opt" aria-pressed="false" data-src="assets/merch-mmd-tee-2-cacao-web-v4.jpg" data-alt="Design Tee in Cacao Butter">
+              <img src="assets/merch-mmd-tee-2-cacao-web-v4.jpg" alt="" width="1000" height="1000">
+              <span>Cacao Butter</span>
+            </button>
+          </div>
+          <a class="btn solid" href="https://buy.stripe.com/8x2fZa7Oh47R9KR4R5eME0Q" data-item="Design Tee" data-price="36">Order Design Tee</a>
+        </div>
+      </article>
+
+      <article class="card" data-sku="MMD-TEE-WOMENS">
+        <figure class="shot">
+          <img src="assets/merch-mmd-tee-womens-1-cacao-web-v5.jpg" alt="Design Tee – Women's in Cacao Bean" width="1000" height="1000">
+        </figure>
+        <div class="body">
+          <h3>Tee – Women's</h3>
+          <p class="use">The Design Tee in a women's cut. 100% cotton, the MoJoMav DESIGN lockup set like the label on my own bar.</p>
+          <div class="price">$36 <small>S–2XL</small></div>
+          <div class="color-switch" role="group" aria-label="Tee – Women's color">
+            <button type="button" class="color-opt" aria-pressed="true" data-src="assets/merch-mmd-tee-womens-1-cacao-web-v5.jpg" data-alt="Design Tee – Women's in Cacao Bean">
+              <img src="assets/merch-mmd-tee-womens-1-cacao-web-v5.jpg" alt="" width="1000" height="1000">
+              <span>Cacao Bean</span>
+            </button>
+            <button type="button" class="color-opt" aria-pressed="false" data-src="assets/merch-mmd-tee-womens-2-cacao-web-v5.jpg" data-alt="Design Tee – Women's in Cacao Butter">
+              <img src="assets/merch-mmd-tee-womens-2-cacao-web-v5.jpg" alt="" width="1000" height="1000">
+              <span>Cacao Butter</span>
+            </button>
+          </div>
+          <a class="btn solid" href="https://buy.stripe.com/9B69AMd8B9sbg9f6ZdeME0R" data-item="Design Tee – Women's" data-price="36">Order Design Tee – Women's</a>
+        </div>
+      </article>
+
+      <article class="card" data-sku="MMD-HAT">
+        <figure class="shot">
+          <img src="assets/merch-mmd-hat-1-cacao-web-v4.jpg" alt="Design Dad Hat in Cacao Bean" width="1000" height="1000">
+        </figure>
+        <div class="body">
+          <h3>Dad Hat</h3>
+          <p class="use">The box mark alone, stitched small.</p>
+          <div class="price">$36</div>
+          <div class="color-switch" role="group" aria-label="Dad Hat color">
+            <button type="button" class="color-opt" aria-pressed="true" data-src="assets/merch-mmd-hat-1-cacao-web-v4.jpg" data-alt="Design Dad Hat in Cacao Bean">
+              <img src="assets/merch-mmd-hat-1-cacao-web-v4.jpg" alt="" width="1000" height="1000">
+              <span>Cacao Bean</span>
+            </button>
+            <button type="button" class="color-opt" aria-pressed="false" data-src="assets/merch-mmd-hat-2-cacao-web-v6.jpg" data-alt="Design Dad Hat in Cacao Butter">
+              <img src="assets/merch-mmd-hat-2-cacao-web-v6.jpg" alt="" width="1000" height="1000">
+              <span>Cacao Butter</span>
+            </button>
+          </div>
+          <a class="btn solid" href="https://buy.stripe.com/14AaEQfgJbAjf5b6ZdeME0V" data-item="Design Dad Hat" data-price="36">Order Design Dad Hat</a>
+        </div>
+      </article>
+
+      <article class="card" data-sku="MMD-TOTE-DIELINE">
+        <figure class="shot">
+          <img src="assets/merch-mmd-tote-dieline-1-cacao-web-v5.jpg" alt="Design Dieline Tote in Cacao Bean" width="1000" height="1000">
+        </figure>
+        <div class="body">
+          <h3>Dieline Tote</h3>
+          <p class="use">The flat dieline of my chocolate wrapper, cut lines and all.</p>
+          <div class="price">$45</div>
+          <div class="color-switch" role="group" aria-label="Dieline Tote color">
+            <button type="button" class="color-opt" aria-pressed="true" data-src="assets/merch-mmd-tote-dieline-1-cacao-web-v5.jpg" data-alt="Design Dieline Tote in Cacao Bean">
+              <img src="assets/merch-mmd-tote-dieline-1-cacao-web-v5.jpg" alt="" width="1000" height="1000">
+              <span>Cacao Bean</span>
+            </button>
+            <button type="button" class="color-opt" aria-pressed="false" data-src="assets/merch-mmd-tote-dieline-2-cacao-web-v4.jpg" data-alt="Design Dieline Tote in Cacao Butter">
+              <img src="assets/merch-mmd-tote-dieline-2-cacao-web-v4.jpg" alt="" width="1000" height="1000">
+              <span>Cacao Butter</span>
+            </button>
+          </div>
+          <a class="btn solid" href="https://buy.stripe.com/4gMeV6d8B47RcX30APeME0T" data-item="Design Dieline Tote" data-price="45">Order Design Dieline Tote</a>
+        </div>
+      </article>
+
+      <article class="card" data-sku="MMD-NOTEBOOK">
+        <figure class="shot">
+          <img src="assets/merch-mmd-notebook-1-cacao-web-v4.jpg" alt="Design Hardcover Notebook" width="1000" height="1000">
+        </figure>
+        <div class="body">
+          <h3>Hardcover Notebook</h3>
+          <p class="use">Cream speckled carton art and the dark label band. 80 lined pages.</p>
+          <div class="price">$27</div>
+          <a class="btn solid" href="https://buy.stripe.com/7sY6oA7Oh5bV0ah1ETeME0X" data-item="Design Hardcover Notebook" data-price="27">Order Design Hardcover Notebook</a>
+        </div>
+      </article>
+    </div>
+    <p class="made-note">Each piece is made to order, usually in 5 to 9 business days. Because it's made for you, we can't accept returns for size.</p>
+  </div>
+</section>
+
+<section class="merch-soon" id="chocolate-merch">
+  <div class="wrap">
+    <div class="eyebrow brand-case">MoJoMav Chocolate</div>
+    <p>Coming soon.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+    <img class="wordmark" src="../assets/lockups/mojomav-merch_mm-ring_lockup-horizontal_on-dark_v1.svg" alt="MoJoMav Merch" width="707" height="403.38">
+    <p><a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Substack</a></p>
+    <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+    </div>
+    <div class="footer-contact">
+      <span>Contact</span>
+      <a href="mailto:hello@mojomav.com">hello@mojomav.com</a>
+    </div>
+    <form class="signup" action="https://mojomav.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+      <label for="signup-email" class="brand-case">MoJoMav Substack</label>
+      <div class="signup-row">
+        <input type="email" id="signup-email" name="email" required autocomplete="email" spellcheck="false">
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</footer>
+<script src="../assets/config.js"></script>
+<script>
+(function () {
+  document.querySelectorAll(".color-switch").forEach(function (group) {
+    var card = group.closest("article");
+    var shot = card && card.querySelector(".shot img");
+    if (!shot) return;
+    group.addEventListener("click", function (event) {
+      var btn = event.target.closest(".color-opt");
+      if (!btn || !group.contains(btn)) return;
+      group.querySelectorAll(".color-opt").forEach(function (opt) {
+        opt.setAttribute("aria-pressed", opt === btn ? "true" : "false");
+      });
+      shot.src = btn.getAttribute("data-src");
+      shot.alt = btn.getAttribute("data-alt") || shot.alt;
+    });
+  });
+})();
+</script>
+<script src="../assets/utm.js"></script>
+</body>
+</html>
