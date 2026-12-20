@@ -278,8 +278,11 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
 .diesys .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
 .diesys h2{margin-top:12px}
 .diesys .lede{margin-top:18px}
-.diesys .press-note{margin-top:22px;color:var(--cream-dim);font-size:15.5px;line-height:1.55}
+.diesys .press-note{margin-top:18px;color:var(--cream-dim);font-size:15.5px;line-height:1.55;list-style:none}
+.diesys .press-note li{position:relative;padding-left:24px}
+.diesys .press-note li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:1px;background:var(--brass);box-shadow:0 0 0 .5px var(--brass)}
 .diesys .press-note a{color:var(--brass);text-decoration:none;border-bottom:1px solid var(--brass-deep)}
+.diesys .press-note a:hover{color:var(--cream)}
 .diesys .card{border-color:var(--brass)}
 .diesys .card .scope{min-height:0}
 @media (max-width:860px){.diesys .grid{grid-template-columns:1fr;gap:40px}.diesys{padding:72px 0}}
@@ -484,7 +487,6 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
   <div class="wrap">
     <div class="head">
       <div class="eyebrow">Packages</div>
-      <h2>Three packages.</h2>
       <p class="lede">Choose by how much of your line you want designed.</p>
     </div>
 
@@ -558,9 +560,10 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
     <div class="grid">
       <div>
         <div class="eyebrow">Die and press system</div>
-        <h2>Print and die cut your own packaging.</h2>
-        <p class="lede">Custom professional packaging, printed and die cut on demand at your own desk, for any quantity you need. The recommended press is the <a href="https://www.vevor.com/leather-cutting-machine-c_11164/vevor-leather-cutting-machine-14-2-x-10-2-in-embossing-plate-manual-die-cutter-0-47-in-pressure-stroke-leather-embossing-machine-dual-guide-shafts-die-cut-machine-for-various-of-materials-p_010657524226" target="_blank" rel="noopener">Vevor leather cutting machine with the 14.2 x 10.2 in plate</a>, ordered separately from Vevor.</p>
-        <p class="press-note">Available for local pickup and delivery in St. Augustine.</p>
+        <p class="lede">Custom professional packaging, printed and die cut on demand at your own desk, for any quantity you need.</p>
+        <ul class="press-note">
+          <li>Die press ordered separately from <a href="https://www.vevor.com/leather-cutting-machine-c_11164/vevor-leather-cutting-machine-14-2-x-10-2-in-embossing-plate-manual-die-cutter-0-47-in-pressure-stroke-leather-embossing-machine-dual-guide-shafts-die-cut-machine-for-various-of-materials-p_010657524226" target="_blank" rel="noopener noreferrer">Vevor</a></li>
+        </ul>
       </div>
       <article class="card">
         <div class="tier">MoJoMav Die and Press System</div>
