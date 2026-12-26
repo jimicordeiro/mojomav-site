@@ -134,15 +134,9 @@ footer .footer-grid .footer-brand p:not(.footer-meta){flex:1 1 200px;min-width:0
    lockup's (viewBox 62.5 14.31 707 403.38, 403.38 vs 307 units) with the ring centred. Scale the
    logo img by 403.38/307 so the ring and MM render at the same size as before (64px img -> 84.09px,
    48px -> 63.07px; footer 68px -> 89.35px). */
-.site header.top .logo img{height:84.09px}
-@media (max-width:600px){.site header.top .logo img{height:63.07px}}
+.site header.top .logo-division .logo-mark img{height:84.09px}
+@media (max-width:600px){.site header.top .logo-division .logo-mark img{height:63.07px}}
 .site footer .footer-brand img{height:89.35px}
-/* Keep the header and footer layout as before: the taller canvas adds (84.09-64)=20.09px in the
-   desktop header, (63.07-48)=15.07px on mobile and (89.35-68)=21.35px in the footer. Equal negative
-   vertical margins on the logo link / footer img take that extra out of the layout, so the header,
-   nav, buttons and footer keep their size and position and the ring stays centred where it was. */
-.site header.top .logo{margin-top:-10.045px;margin-bottom:-10.045px}
-@media (max-width:600px){.site header.top .logo{margin-top:-7.535px;margin-bottom:-7.535px}}
 .site footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
 </style>
 </head>
@@ -150,7 +144,7 @@ footer .footer-grid .footer-brand p:not(.footer-meta){flex:1 1 200px;min-width:0
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="./" aria-label="MoJoMav Design"><img src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v5c5.svg" alt="MoJoMav Design" width="707" height="403.38"></a>
+    <a class="logo logo-division" href="./" aria-label="Design"><span class="logo-mark"><img src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v5c5.svg" alt="" width="707" height="403.38"></span><span class="logo-division-name">Design</span></a>
     <div class="navs">
       <nav class="brand-nav" aria-label="Site">
         <ul>
