@@ -311,9 +311,11 @@ footer .footer-contact a:hover{color:var(--brass)}
 @media (max-width:800px){.footer-contact{flex:1 0 100%}}
 @media (max-width:600px){footer .footer-contact a{font-size:20px;padding:6px 0;align-self:flex-start}footer .footer-brand p{white-space:normal}}
 
-/* Header call to action (design + chocolate) */
+/* Header call to action (design + chocolate + merch) */
 html{scroll-padding-top:120px}
 header.top .header-cta{display:inline-block;flex-shrink:0;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;white-space:nowrap;padding:13px 20px;background:var(--brass);color:var(--charcoal);border:1px solid var(--brass);transition:background .2s,border-color .2s}
+header.top .header-cta[hidden]{display:none}
+header.top button.header-cta{cursor:pointer}
 header.top .header-cta:hover{background:var(--cream);border-color:var(--cream);color:var(--charcoal)}
 .site header.top .brand-nav{margin-left:auto}
 .site header.top .header-cta{margin-left:34px}
@@ -382,6 +384,7 @@ body:not(.site) header.top .navs{margin-left:auto}
 .merch-ordered{padding:28px 0 0}
 .merch-ordered p{color:var(--brass);font-size:18px}
 .bag-btn{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid var(--brass);color:var(--cream);font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:12px 16px;cursor:pointer}
+.bag-btn[hidden]{display:none}
 .bag-btn:hover{background:var(--brass);color:var(--charcoal)}
 .bag-count{display:inline-flex;min-width:1.4em;justify-content:center;color:var(--charcoal)}
 .bag-btn:hover .bag-count{color:var(--charcoal)}
