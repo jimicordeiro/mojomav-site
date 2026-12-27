@@ -151,6 +151,10 @@
   function renderBagCount() {
     var n = bag().reduce(function (sum, row) { return sum + (row.qty || 1); }, 0);
     $all("[data-bag-count]").forEach(function (el) { el.textContent = String(n); });
+    var orderCta = $("[data-merch-order]");
+    var bagBtn = $("[data-open-bag]");
+    if (orderCta) orderCta.hidden = n > 0;
+    if (bagBtn) bagBtn.hidden = n === 0;
   }
 
   function cardHtml(item) {
