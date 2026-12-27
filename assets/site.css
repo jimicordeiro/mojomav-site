@@ -27,13 +27,17 @@ header.top .logo{flex-shrink:0;display:flex;align-items:center;gap:12px;text-dec
 header.top .logo img{max-width:none}
 
 /* Header marks: keep the existing MM circle artwork, crop the baked-in wordmark,
-   and set the new HTML name beside it. SVG files themselves are unchanged. */
+   and set the new HTML name beside it. SVG files themselves are unchanged.
+   Division lockups use a 403.38-tall canvas so the ring stays the same size as
+   the parent mark when the image is scaled to 84.09px / 63.07px. The crop box
+   must match that full scaled height and be wide enough for the Design box and
+   Chocolate leaf, while staying left of the baked-in "MoJo Mav" wordmark. */
 header.top .logo-mark{display:block;overflow:hidden;flex-shrink:0;position:relative}
 header.top .logo-mark img{display:block;max-width:none}
 header.top .logo-parent .logo-mark{width:64px;height:64px}
 header.top .logo-parent .logo-mark img{height:64px;width:auto}
-header.top .logo-division .logo-mark{width:64px;height:64px}
-header.top .logo-division .logo-mark img{height:84.09px;width:auto;position:absolute;left:0;top:50%;transform:translateY(-50%)}
+header.top .logo-division .logo-mark{width:70px;height:84.09px}
+header.top .logo-division .logo-mark img{height:84.09px;width:auto;position:absolute;left:0;top:0;transform:none}
 header.top .logo-method{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;color:var(--cream);line-height:1}
 header.top .logo-method span{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;padding-left:.34em}
 header.top .logo-method svg{width:8px;height:8px;margin:3px 0;color:var(--brass);display:block}
@@ -42,8 +46,8 @@ header.top .logo-division-name{font-family:var(--serif);font-size:28px;font-weig
   header.top .logo{gap:10px}
   header.top .logo-parent .logo-mark{width:48px;height:48px}
   header.top .logo-parent .logo-mark img{height:48px}
-  header.top .logo-division .logo-mark{width:48px;height:48px}
-  header.top .logo-division .logo-mark img{height:63.07px}
+  header.top .logo-division .logo-mark{width:53px;height:63.07px}
+  header.top .logo-division .logo-mark img{height:63.07px;top:0;transform:none}
   header.top .logo-method span{font-size:10px;letter-spacing:.28em;padding-left:.28em}
   header.top .logo-method svg{width:7px;height:7px;margin:2px 0}
   header.top .logo-division-name{font-size:22px}
@@ -56,8 +60,8 @@ footer .logo img{display:block;max-width:none}
 footer .logo-mark{display:block;overflow:hidden;flex-shrink:0;position:relative}
 footer .logo-parent .logo-mark{width:64px;height:64px}
 footer .logo-parent .logo-mark img{height:64px;width:auto}
-footer .logo-division .logo-mark{width:64px;height:64px}
-footer .logo-division .logo-mark img{height:84.09px;width:auto;position:absolute;left:0;top:50%;transform:translateY(-50%)}
+footer .logo-division .logo-mark{width:70px;height:84.09px}
+footer .logo-division .logo-mark img{height:84.09px;width:auto;position:absolute;left:0;top:0;transform:none}
 footer .logo-method{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;color:var(--cream);line-height:1}
 footer .logo-method span{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;padding-left:.34em}
 footer .logo-method svg{width:8px;height:8px;margin:3px 0;color:var(--brass);display:block}
@@ -67,8 +71,8 @@ footer .logo:hover{color:var(--cream)}
   footer .logo{gap:10px}
   footer .logo-parent .logo-mark{width:48px;height:48px}
   footer .logo-parent .logo-mark img{height:48px}
-  footer .logo-division .logo-mark{width:48px;height:48px}
-  footer .logo-division .logo-mark img{height:63.07px}
+  footer .logo-division .logo-mark{width:53px;height:63.07px}
+  footer .logo-division .logo-mark img{height:63.07px;top:0;transform:none}
   footer .logo-method span{font-size:10px;letter-spacing:.28em;padding-left:.28em}
   footer .logo-method svg{width:7px;height:7px;margin:2px 0}
   footer .logo-division-name{font-size:22px}
@@ -165,7 +169,7 @@ footer .signup{margin-left:auto;flex-shrink:0}
 .site .btn.solid:hover{background:var(--cream);border-color:var(--cream)}
 
 .site header.top{position:sticky;top:0;z-index:20;background:var(--charcoal);border-bottom:1px solid var(--line)}
-.site header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:92px}
+.site header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:auto;min-height:92px;padding-top:8px;padding-bottom:8px}
 .site header.top .logo img{height:64px;width:auto}
 .site header.top .logo-parent .logo-mark img{height:64px;width:auto}
 .site header.top .logo-division .logo-mark img{height:84.09px;width:auto}
@@ -250,11 +254,11 @@ footer .signup{margin-left:auto;flex-shrink:0}
 @media (max-width:600px){
   .site{font-size:16px}
   .site .wrap{padding:0 22px}
-  .site header.top .wrap{height:auto;min-height:72px;flex-wrap:wrap;gap:2px 20px;padding-top:8px;padding-bottom:8px}
+  .site header.top .wrap{height:auto;min-height:72px;flex-wrap:wrap;gap:12px 20px;padding-top:10px;padding-bottom:10px}
   .site header.top .logo img{height:48px;width:auto;max-width:none}
   .site header.top .logo-parent .logo-mark img{height:48px}
   .site header.top .logo-division .logo-mark img{height:63.07px}
-  .site header.top nav{flex:1 1 100%}
+  .site header.top nav{flex:1 1 100%;min-width:0}
   .site header.top nav ul{width:100%;justify-content:space-between;gap:0}
   .home{padding:40px 0 56px}
   .home p{font-size:17px}
@@ -289,9 +293,10 @@ body:not(.site) header.top .page-nav ul{gap:28px}
 @media (max-width:600px){
   body:not(.site) header.top .wrap{
     min-height:72px;
-    padding-top:8px;
-    padding-bottom:8px;
+    padding-top:10px;
+    padding-bottom:10px;
     flex-wrap:wrap;
+    gap:12px 20px;
   }
   body:not(.site) header.top .brand-nav{flex:1 1 100%;margin-left:0}
   body:not(.site) header.top .brand-nav ul{width:100%;justify-content:space-between;gap:0}
@@ -307,7 +312,7 @@ footer .footer-contact a:hover{color:var(--brass)}
 @media (max-width:600px){footer .footer-contact a{font-size:20px;padding:6px 0;align-self:flex-start}footer .footer-brand p{white-space:normal}}
 
 /* Header call to action (design + chocolate) */
-html{scroll-padding-top:110px}
+html{scroll-padding-top:120px}
 header.top .header-cta{display:inline-block;flex-shrink:0;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;white-space:nowrap;padding:13px 20px;background:var(--brass);color:var(--charcoal);border:1px solid var(--brass);transition:background .2s,border-color .2s}
 header.top .header-cta:hover{background:var(--cream);border-color:var(--cream);color:var(--charcoal)}
 .site header.top .brand-nav{margin-left:auto}
@@ -318,7 +323,7 @@ body:not(.site) header.top .navs{margin-left:auto}
   body:not(.site) header.top .page-nav{order:2}
 }
 @media (max-width:600px){
-  html{scroll-padding-top:130px}
+  html{scroll-padding-top:150px}
   header.top .header-cta{order:1;margin-left:auto;padding:10px 14px;font-size:11px;letter-spacing:.14em}
   .site header.top nav,body:not(.site) header.top .brand-nav{order:2}
   .site header.top .header-cta{margin-left:auto}
