@@ -68,14 +68,8 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 /* Chocolate header logo v2: the canvas is taller than the home lockup's (403.38 vs 307 units)
    so the R2-E leaf fits, with the seal circle centred. Scale the img by 403.38/307 so the
    seal circle renders at the same size as the homepage MM ring (64px img -> 84.09px, 48px -> 63.07px). */
-.site header.top .logo img{height:84.09px}
-@media (max-width:600px){.site header.top .logo img{height:63.07px}}
-/* Chocolate header logo alignment: same negative vertical margins as the design page header logo.
-   The taller canvas adds (84.09-64)=20.09px on desktop and (63.07-48)=15.07px on mobile; equal negative
-   top/bottom margins take that extra out of the layout so the seal circle sits at the same height as on
-   home and design (on mobile the header is top-aligned, so without this the chocolate logo sits lower). */
-.site header.top .logo{margin-top:-10.045px;margin-bottom:-10.045px}
-@media (max-width:600px){.site header.top .logo{margin-top:-7.535px;margin-bottom:-7.535px}}
+.site header.top .logo-chocolate .logo-mark img{height:64px;width:64px}
+@media (max-width:600px){.site header.top .logo-chocolate .logo-mark img{height:48px;width:48px}}
 /* Chocolate footer logo v2: same canvas as the header v2 (403.38 vs 307 units, seal circle centred).
    Scale the footer img by 403.38/307 so the seal circle renders at the same size as the
    homepage MM ring in the footer (68px img -> 89.35px). */
@@ -111,7 +105,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="../" aria-label="MoJoMav Chocolate"><img src="../../assets/lockups/mojomav-chocolate_R2-E_lockup-horizontal_on-dark_v3.svg" alt="MoJoMav Chocolate" width="707" height="403.38"></a>
+    <a class="logo logo-division logo-chocolate" href="../" aria-label="Chocolate"><span class="logo-mark"><img src="../../assets/lockups/mojomav-chocolate_R2-E_emblem_on-dark_v1.svg" alt="" width="616" height="616"></span><span class="logo-division-name">Chocolate</span></a>
     <nav class="brand-nav" aria-label="Site">
       <ul>
         <li><a href="../../">Home</a></li>

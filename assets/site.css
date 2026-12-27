@@ -23,8 +23,35 @@ header.top .navs{display:flex;align-items:center;gap:34px;flex-wrap:wrap;justify
 header.top .brand-nav ul,
 header.top .page-nav ul{display:flex;gap:34px;list-style:none}
 header.top .brand-nav a[aria-current="page"]{color:var(--cream)}
-header.top .logo{flex-shrink:0}
+header.top .logo{flex-shrink:0;display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream)}
 header.top .logo img{max-width:none}
+
+/* Header marks: keep the existing MM circle artwork, crop the baked-in wordmark,
+   and set the new HTML name beside it. SVG files themselves are unchanged. */
+header.top .logo-mark{display:block;overflow:hidden;flex-shrink:0;position:relative}
+header.top .logo-mark img{display:block;max-width:none}
+header.top .logo-parent .logo-mark{width:64px;height:64px}
+header.top .logo-parent .logo-mark img{height:64px;width:auto}
+header.top .logo-division .logo-mark{width:64px;height:64px}
+header.top .logo-division .logo-mark img{height:84.09px;width:auto;position:absolute;left:0;top:50%;transform:translateY(-50%)}
+header.top .logo-chocolate .logo-mark{width:64px;height:64px}
+header.top .logo-chocolate .logo-mark img{height:64px;width:64px;position:static;transform:none}
+header.top .logo-method{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;color:var(--cream);line-height:1}
+header.top .logo-method span{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;padding-left:.34em}
+header.top .logo-method svg{width:8px;height:8px;margin:3px 0;color:var(--brass);display:block}
+header.top .logo-division-name{font-family:var(--serif);font-size:28px;font-weight:400;letter-spacing:-.01em;color:var(--cream);line-height:1}
+@media (max-width:600px){
+  header.top .logo{gap:10px}
+  header.top .logo-parent .logo-mark{width:48px;height:48px}
+  header.top .logo-parent .logo-mark img{height:48px}
+  header.top .logo-division .logo-mark{width:48px;height:48px}
+  header.top .logo-division .logo-mark img{height:63.07px}
+  header.top .logo-chocolate .logo-mark{width:48px;height:48px}
+  header.top .logo-chocolate .logo-mark img{height:48px;width:48px}
+  header.top .logo-method span{font-size:10px;letter-spacing:.28em;padding-left:.28em}
+  header.top .logo-method svg{width:7px;height:7px;margin:2px 0}
+  header.top .logo-division-name{font-size:22px}
+}
 
 /* Footer signup */
 .footer-grid{display:flex;justify-content:space-between;align-items:center;gap:28px 40px;flex-wrap:wrap}
@@ -119,6 +146,9 @@ footer .signup{margin-left:auto;flex-shrink:0}
 .site header.top{position:sticky;top:0;z-index:20;background:var(--charcoal);border-bottom:1px solid var(--line)}
 .site header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:92px}
 .site header.top .logo img{height:64px;width:auto}
+.site header.top .logo-parent .logo-mark img{height:64px;width:auto}
+.site header.top .logo-division .logo-mark img{height:84.09px;width:auto}
+.site header.top .logo-chocolate .logo-mark img{height:64px;width:64px}
 .site header.top nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0}
 .site header.top nav a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--cream-dim);font-weight:700}
 .site header.top nav a:hover{color:var(--brass)}
@@ -149,8 +179,9 @@ footer .signup{margin-left:auto;flex-shrink:0}
 /* Chocolate */
 .choc-hero{padding:72px 0 28px}
 .choc-hero .wrap{display:block}
-.choc-hero h1{font-size:clamp(40px,5.6vw,72px);margin-top:0;font-weight:350}
+.choc-hero h1{font-size:clamp(40px,5.6vw,72px);margin-top:16px;font-weight:350;color:var(--cream)}
 .choc-hero .place{color:var(--cream-dim);font-size:19px;line-height:1.65;max-width:38em;margin-top:20px}
+.choc-hero h1 em,.merch-hero h1 em{font-style:italic;color:var(--brass)}
 
 .choc-offer{background:var(--charcoal-deep);padding:28px 0 104px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .choc-offer .cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:0}
@@ -199,6 +230,9 @@ footer .signup{margin-left:auto;flex-shrink:0}
   .site .wrap{padding:0 22px}
   .site header.top .wrap{height:auto;min-height:72px;flex-wrap:wrap;gap:2px 20px;padding-top:8px;padding-bottom:8px}
   .site header.top .logo img{height:48px;width:auto;max-width:none}
+  .site header.top .logo-parent .logo-mark img{height:48px}
+  .site header.top .logo-division .logo-mark img{height:63.07px}
+  .site header.top .logo-chocolate .logo-mark img{height:48px;width:48px}
   .site header.top nav{flex:1 1 100%}
   .site header.top nav ul{width:100%;justify-content:space-between;gap:0}
   .home{padding:40px 0 56px}
@@ -249,7 +283,7 @@ body:not(.site) header.top .page-nav ul{gap:28px}
 footer .footer-contact a{font-family:var(--serif);font-size:22px;color:var(--cream);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
 footer .footer-contact a:hover{color:var(--brass)}
 @media (max-width:800px){.footer-contact{flex:1 0 100%}}
-@media (max-width:600px){footer .footer-contact a{font-size:20px;padding:6px 0;align-self:flex-start}footer .footer-brand p{white-space:nowrap}}
+@media (max-width:600px){footer .footer-contact a{font-size:20px;padding:6px 0;align-self:flex-start}footer .footer-brand p{white-space:normal}}
 
 /* Header call to action (design + chocolate) */
 html{scroll-padding-top:110px}
@@ -301,31 +335,53 @@ body:not(.site) header.top .navs{margin-left:auto}
 
 /* Merch */
 .merch-hero{padding:72px 0 28px}
-.merch-hero h1{font-size:clamp(40px,5.6vw,72px);margin-top:16px;font-weight:350}
+.merch-hero h1{font-size:clamp(40px,5.6vw,72px);margin-top:16px;font-weight:350;color:var(--cream)}
 .merch-hero .place{color:var(--cream-dim);font-size:19px;line-height:1.65;max-width:38em;margin-top:20px}
 .merch-offer{background:var(--charcoal-deep);padding:56px 0 88px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.merch-offer + .merch-offer{border-top:0;padding-top:24px}
 .merch-offer .merch-head{margin-bottom:36px}
-.merch-offer .merch-head h2{margin-top:12px}
-.merch-offer .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:stretch}
-.merch-offer .card{background:var(--panel);border:1px solid var(--line);padding:0 0 32px;display:flex;flex-direction:column;overflow:hidden}
-.merch-offer .card .shot{background:#fff}
-.merch-offer .card .shot img{width:100%;border:0;border-bottom:1px solid var(--line);aspect-ratio:1/1;object-fit:contain;background:#fff}
-.merch-offer .card .body{padding:24px 28px 0;display:flex;flex-direction:column;flex:1}
-.merch-offer .card h3{font-size:28px;margin-top:0}
-.merch-offer .card .use{color:var(--cream-dim);line-height:1.55;margin-top:12px;flex:1}
-.merch-offer .price{font-family:var(--serif);font-size:48px;font-weight:350;margin-top:22px;line-height:1}
-.merch-offer .price small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream-dim);margin-top:10px;font-weight:600}
-.merch-offer .card .btn{margin-top:auto;align-self:stretch;width:100%}
-.merch-offer .card .body{gap:0}
-.merch-offer .color-switch{margin-bottom:24px}
+.merch-offer .merch-head h2{margin-top:12px;color:var(--cream)}
+.merch-offer .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;align-items:start}
+.merch-offer .card{background:transparent;border:0;padding:0;display:flex;flex-direction:column;overflow:visible}
+.merch-offer .card .shot{display:block;background:#fff;border:1px solid var(--line);padding:0;cursor:pointer;width:100%}
+.merch-offer .card .shot img{width:100%;border:0;aspect-ratio:1/1;object-fit:contain;background:#fff}
+.merch-offer .card .body{padding:16px 0 0;display:flex;flex-direction:column;gap:8px}
+.merch-offer .card h3{font-size:22px;margin:0;color:var(--cream);cursor:pointer}
+.merch-offer .price{font-family:var(--serif);font-size:22px;font-weight:350;margin:0;line-height:1;color:var(--cream)}
 .merch-offer .made-note{margin-top:36px;color:var(--cream-dim);font-size:15px;line-height:1.6;max-width:42em}
-.color-switch{display:flex;gap:10px;margin-top:20px}
-.color-opt{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 8px 10px;background:transparent;border:1px solid var(--line);color:var(--cream-dim);cursor:pointer;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-.color-opt img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border:1px solid var(--line)}
-.color-opt[aria-pressed="true"]{border-color:var(--brass);color:var(--cream)}
-.color-opt:hover{border-color:var(--brass);color:var(--cream)}
-.merch-soon{padding:56px 0 72px;text-align:center}
-.merch-soon p{margin-top:12px;font-family:var(--serif);font-size:clamp(22px,3vw,32px);color:var(--cream-dim)}
+.swatches{display:flex;gap:10px;margin-top:4px;align-items:center}
+.swatch{width:18px;height:18px;border-radius:50%;border:1px solid rgba(245,239,230,.45);padding:0;cursor:pointer;background:var(--swatch,#888);box-shadow:inset 0 0 0 1px rgba(43,42,40,.18)}
+.swatch[aria-pressed="true"]{outline:1px solid var(--brass);outline-offset:3px;border-color:var(--brass)}
+.swatch:hover,.swatch:focus-visible{outline:1px solid var(--cream);outline-offset:3px}
+.merch-ordered{padding:28px 0 0}
+.merch-ordered p{color:var(--brass);font-size:18px}
+.bag-btn{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid var(--brass);color:var(--cream);font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:12px 16px;cursor:pointer}
+.bag-btn:hover{background:var(--brass);color:var(--charcoal)}
+.bag-count{display:inline-flex;min-width:1.4em;justify-content:center;color:var(--charcoal)}
+.bag-btn:hover .bag-count{color:var(--charcoal)}
+.drawer-backdrop{position:fixed;inset:0;background:rgba(18,17,16,.62);z-index:40}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--charcoal);border-left:1px solid var(--line);z-index:50;display:flex;flex-direction:column;padding:28px 24px 24px;overflow:auto}
+.drawer[hidden],.drawer-backdrop[hidden]{display:none}
+.drawer h2{font-size:28px;margin:8px 0 0;color:var(--cream)}
+.drawer .drawer-price{font-family:var(--serif);font-size:28px;margin-top:10px;color:var(--cream)}
+.drawer .drawer-shot{margin-top:18px;background:#fff;border:1px solid var(--line)}
+.drawer .drawer-shot img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff}
+.drawer-label{margin-top:22px;font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:700}
+.drawer .swatches{margin-top:10px}
+.drawer .swatch{width:22px;height:22px}
+.size-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.size-opt{min-width:48px;padding:10px 12px;background:transparent;border:1px solid var(--line);color:var(--cream);font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.08em;cursor:pointer}
+.size-opt[aria-pressed="true"]{border-color:var(--brass);color:var(--brass)}
+.drawer .btn{margin-top:24px;width:100%;cursor:pointer;background:var(--brass);color:var(--charcoal)}
+.drawer-close{align-self:flex-end;background:transparent;border:0;color:var(--cream);font-size:28px;line-height:1;cursor:pointer}
+.bag-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:16px}
+.bag-list li{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px}
+.bag-list img{width:72px;height:72px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+.bag-list h3{font-size:18px;margin:0}
+.bag-list p{color:var(--cream-dim);font-size:14px;margin-top:4px}
+.bag-remove{background:transparent;border:0;color:var(--brass);cursor:pointer;font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.bag-empty{color:var(--cream-dim);margin-top:18px}
+.bag-note{color:var(--cream-dim);font-size:14px;margin-top:16px;line-height:1.5}
 @media (max-width:1100px){
   .merch-offer .cards{grid-template-columns:1fr 1fr}
 }
@@ -338,9 +394,8 @@ body:not(.site) header.top .navs{margin-left:auto}
 @media (max-width:600px){
   .merch-hero{padding:48px 0 16px}
   .merch-offer{padding:28px 0 64px}
-  .merch-offer .card .body{padding:22px 22px 0}
-  .merch-offer .price{font-size:42px}
-  .merch-soon{padding:40px 0 56px}
+  .merch-offer .card h3,.merch-offer .price{font-size:20px}
+  .drawer{padding:22px 18px}
 }
 
 /* Brand-case labels (MoJoMav spelling, 2nd brand commit): keep the capital J visible in the footer signup label

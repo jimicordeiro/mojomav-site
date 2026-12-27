@@ -62,7 +62,6 @@ document.addEventListener('submit', function (event) {
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/cottage-gate.css">
-<link rel="preload" href="../assets/fonts/OldStandardTT-Regular_v1.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -71,22 +70,15 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 /* Chocolate header logo v2: the canvas is taller than the home lockup's (403.38 vs 307 units)
    so the R2-E leaf fits, with the seal circle centred. Scale the img by 403.38/307 so the
    seal circle renders at the same size as the homepage MM ring (64px img -> 84.09px, 48px -> 63.07px). */
-.site header.top .logo img{height:84.09px}
-@media (max-width:600px){.site header.top .logo img{height:63.07px}}
-/* Chocolate header logo alignment: same negative vertical margins as the design page header logo.
-   The taller canvas adds (84.09-64)=20.09px on desktop and (63.07-48)=15.07px on mobile; equal negative
-   top/bottom margins take that extra out of the layout so the seal circle sits at the same height as on
-   home and design (on mobile the header is top-aligned, so without this the chocolate logo sits lower). */
-.site header.top .logo{margin-top:-10.045px;margin-bottom:-10.045px}
-@media (max-width:600px){.site header.top .logo{margin-top:-7.535px;margin-bottom:-7.535px}}
+.site header.top .logo-chocolate .logo-mark img{height:64px;width:64px}
+@media (max-width:600px){.site header.top .logo-chocolate .logo-mark img{height:48px;width:48px}}
 /* Chocolate footer logo v2: same canvas as the header v2 (403.38 vs 307 units, seal circle centred).
    Scale the footer img by 403.38/307 so the seal circle renders at the same size as the
    homepage MM ring in the footer (68px img -> 89.35px). */
 .site footer .footer-brand img.wordmark{height:89.35px}
-/* Chocolate hero h1 in the logo wordmark font, Old Standard TT Regular (preview).
-   Self-hosted woff2 converted from OldStandardTT-Regular.ttf (SIL OFL 1.1). Scoped to this h1 only. */
-@font-face{font-family:"Old Standard TT";src:url("../assets/fonts/OldStandardTT-Regular_v1.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
-.choc-hero h1{font-family:"Old Standard TT",Georgia,"Times New Roman",serif;font-weight:400}
+.choc-hero h1{font-family:var(--serif);font-weight:350;color:var(--cream)}
+.choc-offer .card h3{color:var(--cream)}
+.choc-offer .price{color:var(--cream)}
 /* Three SKU cards: Couverture, Ceremonial, Blanc */
 .choc-offer .wrap{max-width:1280px}
 .choc-offer .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:stretch}
@@ -342,7 +334,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="./" aria-label="MoJoMav Chocolate"><img src="../assets/lockups/mojomav-chocolate_R2-E_lockup-horizontal_on-dark_v3.svg" alt="MoJoMav Chocolate" width="707" height="403.38"></a>
+    <a class="logo logo-division logo-chocolate" href="./" aria-label="Chocolate"><span class="logo-mark"><img src="../assets/lockups/mojomav-chocolate_R2-E_emblem_on-dark_v1.svg" alt="" width="616" height="616"></span><span class="logo-division-name">Chocolate</span></a>
     <nav class="brand-nav" aria-label="Site">
       <ul>
         <li><a href="../">Home</a></li>
@@ -365,6 +357,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
 <section class="choc-hero">
   <div class="wrap">
+    <div class="eyebrow">Bean-to-bar chocolate</div>
     <h1>MoJoMav Chocolate</h1>
     <p class="place">Bean-to-bar chocolate, made in small batches in St. Augustine, FL.<br>Couverture for chocolatiers and bakers, and ceremonial cacao for drinking.</p>
   </div>
