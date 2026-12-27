@@ -65,15 +65,6 @@ document.addEventListener('submit', function (event) {
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-/* Chocolate header logo v2: the canvas is taller than the home lockup's (403.38 vs 307 units)
-   so the R2-E leaf fits, with the seal circle centred. Scale the img by 403.38/307 so the
-   seal circle renders at the same size as the homepage MM ring (64px img -> 84.09px, 48px -> 63.07px). */
-.site header.top .logo-chocolate .logo-mark img{height:64px;width:64px}
-@media (max-width:600px){.site header.top .logo-chocolate .logo-mark img{height:48px;width:48px}}
-/* Chocolate footer logo v2: same canvas as the header v2 (403.38 vs 307 units, seal circle centred).
-   Scale the footer img by 403.38/307 so the seal circle renders at the same size as the
-   homepage MM ring in the footer (68px img -> 89.35px). */
-.site footer .footer-brand img.wordmark{height:89.35px}
 </style>
 <script type="application/ld+json">
 {
@@ -105,7 +96,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
 <header class="top">
   <div class="wrap">
-    <a class="logo logo-division logo-chocolate" href="../" aria-label="Chocolate"><span class="logo-mark"><img src="../../assets/lockups/mojomav-chocolate_R2-E_emblem_on-dark_v1.svg" alt="" width="616" height="616"></span><span class="logo-division-name">Chocolate</span></a>
+    <a class="logo logo-division" href="../" aria-label="Chocolate"><span class="logo-mark"><img src="../../assets/lockups/mojomav-chocolate_R2-E_lockup-horizontal_on-dark_v3.svg" alt="" width="707" height="403.38"></span><span class="logo-division-name">Chocolate</span></a>
     <nav class="brand-nav" aria-label="Site">
       <ul>
         <li><a href="../../">Home</a></li>
@@ -194,7 +185,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <footer>
   <div class="wrap footer-grid">
     <div class="footer-brand">
-    <img class="wordmark" src="../../assets/lockups/mojomav-chocolate_R2-E_lockup-horizontal_on-dark_v3.svg" alt="MoJoMav Chocolate" width="707" height="403.38">
+    <a class="logo logo-division" href="../" aria-label="Chocolate"><span class="logo-mark"><img src="../../assets/lockups/mojomav-chocolate_R2-E_lockup-horizontal_on-dark_v3.svg" alt="" width="707" height="403.38"></span><span class="logo-division-name">Chocolate</span></a>
     <p><a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Substack</a></p>
     <p>Packaging designed in-house by <a href="/design/">MoJoMav Design</a></p>
     <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>

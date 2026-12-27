@@ -240,20 +240,15 @@ footer a{text-decoration:none;border-bottom:1px solid var(--line)}
   .hero .cta .btn{width:100%;text-align:center}
   footer .wrap{flex-direction:column;align-items:flex-start}
 }
-/* Design footer logo v2 (707x307 canvas, same as the home lockup -> 68px img, emblem and
-   MojoMav match the home footer). Copyright/links line sits to the right of the logo,
-   vertically centred, and wraps instead of overflowing on phones. */
-footer .footer-grid .footer-brand img{height:68px;width:auto}
+/* Design footer copy sits to the right of the cropped MM mark and wraps on phones. */
 footer .footer-grid .footer-brand p:not(.footer-meta){flex:1 1 200px;min-width:0;white-space:normal}
 @media (max-width:600px){footer .footer-grid .footer-brand p:not(.footer-meta){flex-basis:140px;white-space:normal}}
 /* Design logo v5c4 (Option C, badge sized to the chocolate leaf): the canvas is the chocolate
    lockup's (viewBox 62.5 14.31 707 403.38, 403.38 vs 307 units) with the ring centred. Scale the
    logo img by 403.38/307 so the ring and MM render at the same size as before (64px img -> 84.09px,
-   48px -> 63.07px; footer 68px -> 89.35px). */
+   48px -> 63.07px). */
 header.top .logo-division .logo-mark img{height:84.09px}
 @media (max-width:600px){header.top .logo-division .logo-mark img{height:63.07px}}
-footer .footer-grid .footer-brand img{height:89.35px}
-footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
 
 
 .repl{margin-top:72px;padding-top:56px;border-top:1px solid var(--line)}
@@ -663,7 +658,7 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
 <footer>
   <div class="wrap footer-grid">
     <div class="footer-brand">
-    <img src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v5c5.svg" alt="MoJoMav Design" width="707" height="403.38">
+    <a class="logo logo-division" href="./" aria-label="Design"><span class="logo-mark"><img src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v5c5.svg" alt="" width="707" height="403.38"></span><span class="logo-division-name">Design</span></a>
     <p>&copy; 2026 MoJoMav Design &middot; <a href="https://mojomavdesign.etsy.com">Etsy shop</a> &middot; <a href="../merch/">Merch</a> &middot; <a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Substack</a></p>
     <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>
     </div>
