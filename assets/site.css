@@ -427,8 +427,8 @@ body:not(.site) header.top .navs{margin-left:auto}
   .drawer{padding:22px 18px}
 }
 
-/* Brand-case labels (MoJoMav spelling, 2nd brand commit): keep the capital J visible in the footer signup label
-   "MoJoMav Substack" and the brand eyebrows "MoJoMav", "MoJoMav Design", "MoJoMav Chocolate". Only text-transform is
+/* Brand-case labels: keep the footer signup label "Method & Mastery" and the brand eyebrows
+   "MoJoMav", "MoJoMav Design", "MoJoMav Chocolate" in the written casing. Only text-transform is
    overridden; font, size, letter-spacing, colour and weight are unchanged. Other uppercase text is untouched. */
 .signup label.brand-case,
 .eyebrow.brand-case,
