@@ -240,20 +240,15 @@ footer a{text-decoration:none;border-bottom:1px solid var(--line)}
   .hero .cta .btn{width:100%;text-align:center}
   footer .wrap{flex-direction:column;align-items:flex-start}
 }
-/* Design footer logo v2 (707x307 canvas, same as the home lockup -> 68px img, emblem and
-   MojoMav match the home footer). Copyright/links line sits to the right of the logo,
-   vertically centred, and wraps instead of overflowing on phones. */
-footer .footer-grid .footer-brand img{height:68px;width:auto}
+/* Design footer copy sits to the right of the cropped MM mark and wraps on phones. */
 footer .footer-grid .footer-brand p:not(.footer-meta){flex:1 1 200px;min-width:0;white-space:normal}
 @media (max-width:600px){footer .footer-grid .footer-brand p:not(.footer-meta){flex-basis:140px;white-space:normal}}
 /* Design logo v5c4 (Option C, badge sized to the chocolate leaf): the canvas is the chocolate
    lockup's (viewBox 62.5 14.31 707 403.38, 403.38 vs 307 units) with the ring centred. Scale the
    logo img by 403.38/307 so the ring and MM render at the same size as before (64px img -> 84.09px,
-   48px -> 63.07px; footer 68px -> 89.35px). */
+   48px -> 63.07px). */
 header.top .logo-division .logo-mark img{height:84.09px}
 @media (max-width:600px){header.top .logo-division .logo-mark img{height:63.07px}}
-footer .footer-grid .footer-brand img{height:89.35px}
-footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
 
 
 .repl{margin-top:72px;padding-top:56px;border-top:1px solid var(--line)}
@@ -302,7 +297,7 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
     },
     {
       "@type": "Service",
-      "name": "Custom packaging design",
+      "name": "MM Design",
       "serviceType": "Custom packaging design",
       "url": "https://mojomav.com/design/",
       "provider": {
@@ -327,7 +322,7 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
           }
         }
       },
-      "description": "Custom design for artisan makers ready for retail, from a maker who packages his own chocolate. Bean-to-bar chocolate, from cacao to finished bar.",
+      "description": "MM Design. Custom design for artisan makers ready for retail, from a maker who packages his own chocolate. Bean-to-bar chocolate, from cacao to finished bar. Starter about 1 week, Signature about 2 weeks, Launch about 3 weeks, from payment and a complete brief.",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Three packages",
@@ -338,6 +333,7 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
             "description": "1 SKU of custom packaging for one product: box, wrapper, label or sleeve. Custom dieline and artwork, print-ready PDF and source Illustrator file, and 3D still renders. About 1 week from payment and a complete brief. 2 rounds of revisions.",
             "price": "3500",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
             "url": "https://buy.stripe.com/9B63co8Sl7k33mt2IXeME00"
           },
           {
@@ -346,6 +342,7 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
             "description": "3 SKUs of custom packaging, plus a video. Three products designed together as one packaging line, with dielines, artwork, print-ready PDFs, source Illustrator files, and 3D still renders. About 2 weeks from payment and a complete brief. 2 rounds of revisions.",
             "price": "7200",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
             "url": "https://buy.stripe.com/6oU6oA6Kd0VF8GN5V9eME01"
           },
           {
@@ -354,6 +351,7 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
             "description": "Everything in Signature, plus a landing page. About 3 weeks from payment and a complete brief. 2 rounds of revisions, plus 1 on the landing page.",
             "price": "9800",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
             "url": "https://buy.stripe.com/00w4gs8SlfQz6yF83heME02"
           }
         ]
@@ -362,6 +360,7 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
     {
       "@type": "Product",
       "name": "MoJoMav Die and Press System",
+      "url": "https://mojomav.com/design/",
       "description": "Five-part system: plate, base, matrix, die and register. Plate: clear acrylic, 10.5 x 13 x ⅛ in. Base: silicone cutting mat. Matrix: 24pt folding board. Die: custom die, made for your design. Register: register with border, made for your design. The recommended press is the Vevor leather cutting machine with the 14.2 x 10.2 in plate, ordered separately from Vevor (https://www.vevor.com/leather-cutting-machine-c_11164/vevor-leather-cutting-machine-14-2-x-10-2-in-embossing-plate-manual-die-cutter-0-47-in-pressure-stroke-leather-embossing-machine-dual-guide-shafts-die-cut-machine-for-various-of-materials-p_010657524226). Available for local pickup and delivery in St. Augustine.",
       "brand": {"@type": "Brand", "name": "MoJoMav"},
       "offers": {
@@ -374,7 +373,8 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
     },
     {
       "@type": "Product",
-      "name": "Plate",
+      "name": "MoJoMav Die and Press Plate",
+      "url": "https://mojomav.com/design/",
       "description": "Replacement. Clear acrylic, 10.5 x 13 x ⅛ in.",
       "brand": {"@type": "Brand", "name": "MoJoMav"},
       "offers": {
@@ -387,7 +387,8 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
     },
     {
       "@type": "Product",
-      "name": "Base",
+      "name": "MoJoMav Die and Press Base",
+      "url": "https://mojomav.com/design/",
       "description": "Replacement. Silicone cutting mat.",
       "brand": {"@type": "Brand", "name": "MoJoMav"},
       "offers": {
@@ -400,7 +401,8 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
     },
     {
       "@type": "Product",
-      "name": "Matrix",
+      "name": "MoJoMav Die and Press Matrix",
+      "url": "https://mojomav.com/design/",
       "description": "Replacement. 24pt folding board.",
       "brand": {"@type": "Brand", "name": "MoJoMav"},
       "offers": {
@@ -656,7 +658,7 @@ footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
 <footer>
   <div class="wrap footer-grid">
     <div class="footer-brand">
-    <img src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v5c5.svg" alt="MoJoMav Design" width="707" height="403.38">
+    <a class="logo logo-division" href="./" aria-label="Design"><span class="logo-mark"><img src="../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v5c5.svg" alt="" width="707" height="403.38"></span><span class="logo-division-name">Design</span></a>
     <p>&copy; 2026 MoJoMav Design &middot; <a href="https://mojomavdesign.etsy.com">Etsy shop</a> &middot; <a href="../merch/">Merch</a> &middot; <a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Substack</a></p>
     <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>
     </div>

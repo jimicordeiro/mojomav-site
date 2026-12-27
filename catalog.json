@@ -1,0 +1,403 @@
+{
+  "name": "MoJoMav retail catalog",
+  "url": "https://mojomav.com/catalog.json",
+  "site": "https://mojomav.com/",
+  "updated": "2026-12-26",
+  "currency": "USD",
+  "checkout": {
+    "provider": "Stripe",
+    "stripeLinkOneClick": true,
+    "note": "Stripe Link one-click checkout is enabled on checkout links."
+  },
+  "fulfillment": {
+    "chocolate": {
+      "shipping": "Florida shipping only",
+      "pickup": "Local pickup in St. Augustine, Florida"
+    },
+    "designPackages": {
+      "delivery": "Digital design files. Printing, shipping, and prototypes are not included."
+    },
+    "dieAndPress": {
+      "fulfillment": "Local pickup and delivery in St. Augustine, Florida"
+    },
+    "merch": {
+      "fulfillment": "Made to order, usually in 5 to 9 business days. Returns for size are not accepted."
+    }
+  },
+  "collections": [
+    {
+      "id": "chocolate",
+      "name": "MoJoMav Chocolate",
+      "url": "https://mojomav.com/chocolate/",
+      "email": "chocolate@mojomav.com",
+      "products": [
+        {
+          "id": "couverture",
+          "name": "Couverture",
+          "description": "Solid blocks of 100% cacao, ground from 50% whole cacao beans and 50% cacao butter.",
+          "offers": [
+            {
+              "name": "1 lb, shipped",
+              "price": 45,
+              "unit": "lb",
+              "fulfillment": "ship-florida",
+              "checkout": "https://buy.stripe.com/14A4gs6KdbAj1elerFeME05"
+            },
+            {
+              "name": "1 lb, St. Augustine pickup",
+              "price": 45,
+              "unit": "lb",
+              "fulfillment": "pickup-st-augustine",
+              "checkout": "https://buy.stripe.com/dRm28kc4x8o71elabpeME06"
+            },
+            {
+              "name": "8 oz starter, shipped",
+              "price": 27,
+              "unit": "8 oz",
+              "fulfillment": "ship-florida",
+              "checkout": "https://buy.stripe.com/bJe28k4C5gUD4qx4R5eME1g"
+            },
+            {
+              "name": "8 oz starter, St. Augustine pickup",
+              "price": 27,
+              "unit": "8 oz",
+              "fulfillment": "pickup-st-augustine",
+              "checkout": "https://buy.stripe.com/3cIcMYfgJdIr4qxgzNeME1h"
+            }
+          ]
+        },
+        {
+          "id": "ceremonial",
+          "name": "MoJoMav Ceremonial",
+          "description": "Solid blocks of 100% cacao, ground from whole cacao beans.",
+          "offers": [
+            {
+              "name": "1 lb, shipped",
+              "price": 63,
+              "unit": "lb",
+              "fulfillment": "ship-florida",
+              "checkout": "https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y"
+            },
+            {
+              "name": "1 lb, St. Augustine pickup",
+              "price": 63,
+              "unit": "lb",
+              "fulfillment": "pickup-st-augustine",
+              "checkout": "https://buy.stripe.com/4gM28k6Kd5bVcX31ETeME0Z"
+            }
+          ]
+        },
+        {
+          "id": "first-pour",
+          "name": "First Pour",
+          "description": "Eight ounce solid block of 100% cacao, ground from whole cacao beans, crafted in St. Augustine.",
+          "offers": [
+            {
+              "name": "8 oz, shipped",
+              "price": 45,
+              "unit": "8 oz",
+              "fulfillment": "ship-florida",
+              "checkout": "https://buy.stripe.com/00w28k8Sl8o7e1797leME1p"
+            },
+            {
+              "name": "8 oz, St. Augustine pickup",
+              "price": 45,
+              "unit": "8 oz",
+              "fulfillment": "pickup-st-augustine",
+              "checkout": "https://buy.stripe.com/bJe28k8SldIr9KRfvJeME1q"
+            }
+          ]
+        },
+        {
+          "id": "blanc-couverture",
+          "name": "Blanc Couverture",
+          "description": "Solid blocks of Blanc Couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin.",
+          "offers": [
+            {
+              "name": "1 lb, shipped",
+              "price": 54,
+              "unit": "lb",
+              "fulfillment": "ship-florida",
+              "checkout": "https://buy.stripe.com/4gMbIU6KdgUD7CJerFeME1d"
+            },
+            {
+              "name": "1 lb, St. Augustine pickup",
+              "price": 54,
+              "unit": "lb",
+              "fulfillment": "pickup-st-augustine",
+              "checkout": "https://buy.stripe.com/28E14g0lP7k32ip4R5eME1e"
+            },
+            {
+              "name": "8 oz starter, shipped",
+              "price": 36,
+              "unit": "8 oz",
+              "fulfillment": "ship-florida",
+              "checkout": "https://buy.stripe.com/14A4gs4C5fQzaOV4R5eME1i"
+            },
+            {
+              "name": "8 oz starter, St. Augustine pickup",
+              "price": 36,
+              "unit": "8 oz",
+              "fulfillment": "pickup-st-augustine",
+              "checkout": "https://buy.stripe.com/14A7sEgkNdIr1el2IXeME1j"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "name": "MM Design",
+      "url": "https://mojomav.com/design/",
+      "email": "designs@mojomav.com",
+      "products": [
+        {
+          "id": "starter",
+          "name": "Starter",
+          "description": "1 SKU of custom packaging for one product: a box, wrapper, label, or sleeve. Custom dieline and artwork, a print-ready PDF and source Illustrator file, and 3D still renders. About 1 week from payment and a complete brief. 2 revision rounds.",
+          "offers": [
+            {
+              "name": "Starter",
+              "price": 3500,
+              "checkout": "https://buy.stripe.com/9B63co8Sl7k33mt2IXeME00"
+            }
+          ]
+        },
+        {
+          "id": "signature",
+          "name": "Signature",
+          "description": "3 SKUs designed as one line, plus a product video. About 2 weeks from payment and a complete brief. 2 revision rounds.",
+          "offers": [
+            {
+              "name": "Signature",
+              "price": 7200,
+              "checkout": "https://buy.stripe.com/6oU6oA6Kd0VF8GN5V9eME01"
+            }
+          ]
+        },
+        {
+          "id": "launch",
+          "name": "Launch",
+          "description": "Everything in Signature, plus a landing page. About 3 weeks from payment and a complete brief. 2 revision rounds, plus 1 on the landing page.",
+          "offers": [
+            {
+              "name": "Launch",
+              "price": 9800,
+              "checkout": "https://buy.stripe.com/00w4gs8SlfQz6yF83heME02"
+            }
+          ]
+        },
+        {
+          "id": "die-and-press-system",
+          "name": "MoJoMav Die and Press System",
+          "description": "Five-part system: plate, base, matrix, die and register. Available for local pickup and delivery in St. Augustine. The recommended press is ordered separately from Vevor.",
+          "offers": [
+            {
+              "name": "MoJoMav Die and Press System",
+              "price": 805,
+              "fulfillment": "pickup-or-delivery-st-augustine",
+              "checkout": "https://buy.stripe.com/9B66oA4C5bAjg9f0APeME0y"
+            }
+          ]
+        },
+        {
+          "id": "die-plate",
+          "name": "Plate",
+          "description": "Replacement. Clear acrylic, 10.5 x 13 x 1/8 in.",
+          "offers": [
+            {
+              "name": "Plate",
+              "price": 195,
+              "fulfillment": "pickup-or-delivery-st-augustine",
+              "checkout": "https://buy.stripe.com/cNi14gd8B9sbcX32IXeME0z"
+            }
+          ]
+        },
+        {
+          "id": "die-base",
+          "name": "Base",
+          "description": "Replacement. Silicone cutting mat.",
+          "offers": [
+            {
+              "name": "Base",
+              "price": 25,
+              "fulfillment": "pickup-or-delivery-st-augustine",
+              "checkout": "https://buy.stripe.com/cNi14gfgJfQz7CJ3N1eME0A"
+            }
+          ]
+        },
+        {
+          "id": "die-matrix",
+          "name": "Matrix",
+          "description": "Replacement. 24pt folding board.",
+          "offers": [
+            {
+              "name": "Matrix",
+              "price": 95,
+              "fulfillment": "pickup-or-delivery-st-augustine",
+              "checkout": "https://buy.stripe.com/7sY14gc4x8o79KRerFeME0B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "merch",
+      "name": "Merch",
+      "url": "https://mojomav.com/merch/",
+      "email": "hello@mojomav.com",
+      "products": [
+        {
+          "id": "design-tee",
+          "sku": "MMD-TEE",
+          "name": "MoJoMav Design Tee",
+          "line": "MoJoMav Design",
+          "colors": ["Cacao Bean", "Cacao Butter"],
+          "sizes": ["S", "M", "L", "XL", "2XL"],
+          "offers": [
+            {
+              "name": "MoJoMav Design Tee",
+              "price": 36,
+              "checkout": "https://buy.stripe.com/8x2fZa7Oh47R9KR4R5eME0Q"
+            }
+          ]
+        },
+        {
+          "id": "design-tee-womens",
+          "sku": "MMD-TEE-WOMENS",
+          "name": "MoJoMav Design Tee – Women's",
+          "line": "MoJoMav Design",
+          "colors": ["Cacao Bean", "Cacao Butter"],
+          "sizes": ["S", "M", "L", "XL", "2XL"],
+          "offers": [
+            {
+              "name": "MoJoMav Design Tee – Women's",
+              "price": 36,
+              "checkout": "https://buy.stripe.com/9B69AMd8B9sbg9f6ZdeME0R"
+            }
+          ]
+        },
+        {
+          "id": "design-hat",
+          "sku": "MMD-HAT",
+          "name": "MoJoMav Design Hat",
+          "line": "MoJoMav Design",
+          "colors": ["Cacao Bean", "Cacao Butter"],
+          "sizes": ["OS"],
+          "offers": [
+            {
+              "name": "MoJoMav Design Hat",
+              "price": 36,
+              "checkout": "https://buy.stripe.com/14AaEQfgJbAjf5b6ZdeME0V"
+            }
+          ]
+        },
+        {
+          "id": "design-dieline-tote",
+          "sku": "MMD-TOTE-DIELINE",
+          "name": "MoJoMav Design Dieline Tote",
+          "line": "MoJoMav Design",
+          "colors": ["Cacao Bean", "Cacao Butter"],
+          "sizes": ["OS"],
+          "offers": [
+            {
+              "name": "MoJoMav Design Dieline Tote",
+              "price": 45,
+              "checkout": "https://buy.stripe.com/4gMeV6d8B47RcX30APeME0T"
+            }
+          ]
+        },
+        {
+          "id": "design-spiral-dotted-notebook",
+          "sku": "MMD-NOTEBOOK",
+          "name": "MoJoMav Design Spiral Dotted Notebook",
+          "line": "MoJoMav Design",
+          "colors": ["Cacao Bean"],
+          "sizes": ["OS"],
+          "offers": [
+            {
+              "name": "MoJoMav Design Spiral Dotted Notebook",
+              "price": 27,
+              "checkout": "https://buy.stripe.com/7sY6oA7Oh5bV0ah1ETeME0X"
+            }
+          ]
+        },
+        {
+          "id": "bean-to-bar-tee",
+          "sku": "MM-TEE-BEAN-TO-BAR",
+          "name": "Bean to Bar Tee",
+          "line": "MoJoMav Chocolate",
+          "colors": ["Cacao Bean", "Cacao Butter"],
+          "sizes": ["S", "M", "L", "XL", "2XL"],
+          "offers": [
+            {
+              "name": "Bean to Bar Tee",
+              "price": 36,
+              "checkout": "https://buy.stripe.com/5kQ5kwc4xdIr4qx0APeME1k"
+            }
+          ]
+        },
+        {
+          "id": "bean-to-bar-tee-womens",
+          "sku": "MM-TEE-W-BEAN-TO-BAR",
+          "name": "Bean to Bar Tee – Women's",
+          "line": "MoJoMav Chocolate",
+          "colors": ["Cacao Bean", "Cacao Butter"],
+          "sizes": ["S", "M", "L", "XL", "2XL"],
+          "offers": [
+            {
+              "name": "Bean to Bar Tee – Women's",
+              "price": 36,
+              "checkout": "https://buy.stripe.com/7sYfZa2tXdIrf5b97leME1l"
+            }
+          ]
+        },
+        {
+          "id": "map-tee",
+          "sku": "MM-TEE-ORIGIN",
+          "name": "Map Tee",
+          "line": "MoJoMav Chocolate",
+          "colors": ["Cacao Bean", "Cacao Butter"],
+          "sizes": ["S", "M", "L", "XL", "2XL"],
+          "offers": [
+            {
+              "name": "Map Tee",
+              "price": 36,
+              "checkout": "https://buy.stripe.com/4gM4gs3y10VF2ip2IXeME1m"
+            }
+          ]
+        },
+        {
+          "id": "map-tee-womens",
+          "sku": "MM-TEE-ORIGIN-WOMENS",
+          "name": "Map Tee – Women's",
+          "line": "MoJoMav Chocolate",
+          "colors": ["Cacao Bean", "Cacao Butter"],
+          "sizes": ["S", "M", "L", "XL", "2XL"],
+          "offers": [
+            {
+              "name": "Map Tee – Women's",
+              "price": 36,
+              "checkout": "https://buy.stripe.com/6oU00c5G97k3cX3fvJeME1n"
+            }
+          ]
+        },
+        {
+          "id": "chocolate-hoodie",
+          "sku": "MM-HOODIE",
+          "name": "Chocolate Hoodie",
+          "line": "MoJoMav Chocolate",
+          "colors": ["Cacao Butter"],
+          "sizes": ["S", "M", "L", "XL", "2XL"],
+          "offers": [
+            {
+              "name": "Chocolate Hoodie",
+              "price": 81,
+              "checkout": "https://buy.stripe.com/bJe7sE6Kd7k3e175V9eME1r"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

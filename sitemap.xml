@@ -22,7 +22,15 @@
   </url>
   <url>
     <loc>https://mojomav.com/ai-info/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://mojomav.com/catalog.json</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://mojomav.com/llms.txt</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://mojomav.com/design/template-vs-custom/</loc>

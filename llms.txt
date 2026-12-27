@@ -1,25 +1,28 @@
 # MoJoMav
 
-> Packaging design and bean-to-bar chocolate. The chocolate is made in St. Augustine, Florida.
+> Packaging design, bean-to-bar chocolate, and merch. The chocolate is made in St. Augustine, Florida.
 
 ## Pages
 
-- [Home](https://mojomav.com/): Design and chocolate. Order design or order chocolate. hello@mojomav.com
-- [Design](https://mojomav.com/design/): Custom packaging design for artisan makers ready for retail.
-- [Chocolate](https://mojomav.com/chocolate/): Ceremonial, First Pour, couverture, and Ceremonial.
+- [Home](https://mojomav.com/): Design, chocolate, and merch. Order design, order chocolate, or order merch. hello@mojomav.com
+- [Design](https://mojomav.com/design/): MM Design. Custom packaging design for artisan makers ready for retail. Starter about 1 week, Signature about 2 weeks, Launch about 3 weeks, from payment and a complete brief.
+- [Chocolate](https://mojomav.com/chocolate/): Couverture, Ceremonial, First Pour, and Blanc Couverture.
 - [Merch](https://mojomav.com/merch/): MoJoMav merch. Design Tee, Design Tee – Women's, Design Hat, Design Dieline Tote, Spiral Dotted Notebook, Bean to Bar Tee, Bean to Bar Tee – Women's, Map Tee, Map Tee – Women's, and Chocolate Hoodie.
-- [Facts for assistants](https://mojomav.com/ai-info/): Prices, packages, buy links, and contacts. Last checked December 16, 2026.
+- [Catalog](https://mojomav.com/catalog.json): Machine-readable retail product catalog with live prices and Stripe checkout URLs.
+- [Facts for assistants](https://mojomav.com/ai-info/): Prices, packages, buy links, and contacts. Last checked December 26, 2026.
 - [Template or custom packaging](https://mojomav.com/design/template-vs-custom/): When to use a MoJoMav Design template, and when to commission custom packaging.
-- [Couverture or Ceremonial](https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/): The difference between MoJoMav couverture and ceremonial cacao, made in St. Augustine.
+- [Couverture or Ceremonial](https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/): The difference between MoJoMav couverture and Ceremonial, made in St. Augustine.
 - [Terms](https://mojomav.com/design/terms.html): Terms for the design packages.
+
+Stripe Link one-click checkout is enabled on checkout links.
 
 ## Design packages
 
-Custom design for artisan makers, from a maker of bean-to-bar chocolate, from cacao to finished bar.
+MM Design. Custom design for artisan makers, from a maker of bean-to-bar chocolate, from cacao to finished bar.
 
-- Starter, $3,500. 1 SKU: a box, wrapper, label, or sleeve. Custom dieline and artwork, a print-ready PDF and source Illustrator file, and 3D still renders. About 1 week from payment and a complete brief. 2 revision rounds.
-- Signature, $7,200. 3 SKUs designed as one line, plus a product video. About 2 weeks from payment and a complete brief. 2 revision rounds.
-- Launch, $9,800. Everything in Signature, plus a landing page. About 3 weeks from payment and a complete brief. 2 revision rounds, plus 1 on the landing page.
+- Starter, $3,500. 1 SKU: a box, wrapper, label, or sleeve. Custom dieline and artwork, a print-ready PDF and source Illustrator file, and 3D still renders. About 1 week from payment and a complete brief. 2 revision rounds. Order: https://buy.stripe.com/9B63co8Sl7k33mt2IXeME00
+- Signature, $7,200. 3 SKUs designed as one line, plus a product video. About 2 weeks from payment and a complete brief. 2 revision rounds. Order: https://buy.stripe.com/6oU6oA6Kd0VF8GN5V9eME01
+- Launch, $9,800. Everything in Signature, plus a landing page. About 3 weeks from payment and a complete brief. 2 revision rounds, plus 1 on the landing page. Order: https://buy.stripe.com/00w4gs8SlfQz6yF83heME02
 
 An extra SKU is $850. An extra 3D still set is $595. Questions: designs@mojomav.com
 
@@ -35,12 +38,30 @@ The recommended press is the [Vevor leather cutting machine with the 14.2 x 10.2
 ## Chocolate
 
 St. Augustine, Florida. chocolate@mojomav.com
-Ships within Florida only.
+Ships within Florida only. Local pickup in St. Augustine.
 Food items can't be returned once delivered. If your order arrives damaged or isn't right, contact us within 48 hours for a replacement or refund.
 
-- Ceremonial, First Pour: an eight ounce solid block of 100% cacao, ground from whole cacao beans, crafted in St. Augustine. $42. Order: https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08
-- Couverture: Solid blocks of 100% cacao, ground from 50% whole cacao beans and 50% cacao butter. $45 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/14A4gs6KdbAj1elerFeME05
-- Ceremonial: Solid blocks of 100% cacao, ground from whole cacao beans. $63 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y
+- Couverture: Solid blocks of 100% cacao, ground from 50% whole cacao beans and 50% cacao butter. $45 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/14A4gs6KdbAj1elerFeME05 Pickup: https://buy.stripe.com/dRm28kc4x8o71elabpeME06
+- Couverture, 8 oz starter: eight ounce starter block. $27. Order: https://buy.stripe.com/bJe28k4C5gUD4qx4R5eME1g Pickup: https://buy.stripe.com/3cIcMYfgJdIr4qxgzNeME1h
+- MoJoMav Ceremonial: Solid blocks of 100% cacao, ground from whole cacao beans. $63 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y Pickup: https://buy.stripe.com/4gM28k6Kd5bVcX31ETeME0Z
+- First Pour: an eight ounce solid block of 100% cacao, ground from whole cacao beans, crafted in St. Augustine. $45. Order: https://buy.stripe.com/00w28k8Sl8o7e1797leME1p Pickup: https://buy.stripe.com/bJe28k8SldIr9KRfvJeME1q
+- Blanc Couverture: Solid blocks of Blanc Couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin. $54 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/4gMbIU6KdgUD7CJerFeME1d Pickup: https://buy.stripe.com/28E14g0lP7k32ip4R5eME1e
+- Blanc Couverture, 8 oz starter: eight ounce starter block. $36. Order: https://buy.stripe.com/14A4gs4C5fQzaOV4R5eME1i Pickup: https://buy.stripe.com/14A7sEgkNdIr1el2IXeME1j
+
+## Merch
+
+Made to order, usually in 5 to 9 business days. Because each piece is made for you, returns for size are not accepted. Order from https://mojomav.com/merch/. Questions: hello@mojomav.com
+
+- MoJoMav Design Tee, $36. Order: https://buy.stripe.com/8x2fZa7Oh47R9KR4R5eME0Q
+- MoJoMav Design Tee – Women's, $36. Order: https://buy.stripe.com/9B69AMd8B9sbg9f6ZdeME0R
+- MoJoMav Design Hat, $36. Order: https://buy.stripe.com/14AaEQfgJbAjf5b6ZdeME0V
+- MoJoMav Design Dieline Tote, $45. Order: https://buy.stripe.com/4gMeV6d8B47RcX30APeME0T
+- MoJoMav Design Spiral Dotted Notebook, $27. Order: https://buy.stripe.com/7sY6oA7Oh5bV0ah1ETeME0X
+- Bean to Bar Tee, $36. Order: https://buy.stripe.com/5kQ5kwc4xdIr4qx0APeME1k
+- Bean to Bar Tee – Women's, $36. Order: https://buy.stripe.com/7sYfZa2tXdIrf5b97leME1l
+- Map Tee, $36. Order: https://buy.stripe.com/4gM4gs3y10VF2ip2IXeME1m
+- Map Tee – Women's, $36. Order: https://buy.stripe.com/6oU00c5G97k3cX3fvJeME1n
+- Chocolate Hoodie, $81. Order: https://buy.stripe.com/bJe7sE6Kd7k3e175V9eME1r
 
 ## Elsewhere
 
