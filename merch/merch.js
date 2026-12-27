@@ -112,9 +112,9 @@
     },
     {
       slug: "chocolate-hoodie", sku: "MM-HOODIE", line: "chocolate",
-      title: "Chocolate Hoodie", price: 86,
+      title: "Chocolate Hoodie", price: 81,
       stripe_price_id: "price_1UocyR3Dnw7CtjD87ilgLohD",
-      checkout: "https://buy.stripe.com/4gMeV66KdcEnaOV6ZdeME1o",
+      checkout: "https://buy.stripe.com/bJe7sE6Kd7k3e175V9eME1r",
       external_id_template: "MM-HOODIE-CHARCOALSOLID-{size}",
       sizes: ["S", "M", "L", "XL", "2XL"],
       colors: [

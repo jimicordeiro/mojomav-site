@@ -44,7 +44,7 @@ Food items can't be returned once delivered. If your order arrives damaged or is
 - Couverture: Solid blocks of 100% cacao, ground from 50% whole cacao beans and 50% cacao butter. $45 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/14A4gs6KdbAj1elerFeME05 Pickup: https://buy.stripe.com/dRm28kc4x8o71elabpeME06
 - Couverture, 8 oz starter: eight ounce starter block. $27. Order: https://buy.stripe.com/bJe28k4C5gUD4qx4R5eME1g Pickup: https://buy.stripe.com/3cIcMYfgJdIr4qxgzNeME1h
 - MoJoMav Ceremonial: Solid blocks of 100% cacao, ground from whole cacao beans. $63 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y Pickup: https://buy.stripe.com/4gM28k6Kd5bVcX31ETeME0Z
-- First Pour: an eight ounce solid block of 100% cacao, ground from whole cacao beans, crafted in St. Augustine. $42. Order: https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08 Pickup: https://buy.stripe.com/dRmcMYfgJcEncX36ZdeME09
+- First Pour: an eight ounce solid block of 100% cacao, ground from whole cacao beans, crafted in St. Augustine. $45. Order: https://buy.stripe.com/00w28k8Sl8o7e1797leME1p Pickup: https://buy.stripe.com/bJe28k8SldIr9KRfvJeME1q
 - Blanc Couverture: Solid blocks of Blanc Couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin. $54 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/4gMbIU6KdgUD7CJerFeME1d Pickup: https://buy.stripe.com/28E14g0lP7k32ip4R5eME1e
 - Blanc Couverture, 8 oz starter: eight ounce starter block. $36. Order: https://buy.stripe.com/14A4gs4C5fQzaOV4R5eME1i Pickup: https://buy.stripe.com/14A7sEgkNdIr1el2IXeME1j
 
@@ -61,7 +61,7 @@ Made to order, usually in 5 to 9 business days. Because each piece is made for y
 - Bean to Bar Tee – Women's, $36. Order: https://buy.stripe.com/7sYfZa2tXdIrf5b97leME1l
 - Map Tee, $36. Order: https://buy.stripe.com/4gM4gs3y10VF2ip2IXeME1m
 - Map Tee – Women's, $36. Order: https://buy.stripe.com/6oU00c5G97k3cX3fvJeME1n
-- Chocolate Hoodie, $86. Order: https://buy.stripe.com/4gMeV66KdcEnaOV6ZdeME1o
+- Chocolate Hoodie, $81. Order: https://buy.stripe.com/bJe7sE6Kd7k3e175V9eME1r
 
 ## Elsewhere
 

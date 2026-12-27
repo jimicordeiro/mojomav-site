@@ -94,17 +94,17 @@
           "offers": [
             {
               "name": "8 oz, shipped",
-              "price": 42,
+              "price": 45,
               "unit": "8 oz",
               "fulfillment": "ship-florida",
-              "checkout": "https://buy.stripe.com/9B6bIU5G947R3mt3N1eME08"
+              "checkout": "https://buy.stripe.com/00w28k8Sl8o7e1797leME1p"
             },
             {
               "name": "8 oz, St. Augustine pickup",
-              "price": 42,
+              "price": 45,
               "unit": "8 oz",
               "fulfillment": "pickup-st-augustine",
-              "checkout": "https://buy.stripe.com/dRmcMYfgJcEncX36ZdeME09"
+              "checkout": "https://buy.stripe.com/bJe28k8SldIr9KRfvJeME1q"
             }
           ]
         },
@@ -392,8 +392,8 @@
           "offers": [
             {
               "name": "Chocolate Hoodie",
-              "price": 86,
-              "checkout": "https://buy.stripe.com/4gMeV66KdcEnaOV6ZdeME1o"
+              "price": 81,
+              "checkout": "https://buy.stripe.com/bJe7sE6Kd7k3e175V9eME1r"
             }
           ]
         }
