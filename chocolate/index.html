@@ -98,6 +98,16 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   .choc-offer .price{font-size:48px}
   .choc-offer .starter .price{font-size:36px}
 }
+/* Chocolate wordmark is wider than Design, so the one-row header collides
+   above the shared 600px stack. Keep /design/'s stacked header (logo + ORDER
+   on the first row, brand nav on the second) through narrow-tablet widths. */
+@media (min-width:601px) and (max-width:860px){
+  html{scroll-padding-top:180px}
+  .site header.top .wrap{flex-wrap:wrap;gap:12px 20px;padding-top:10px;padding-bottom:10px}
+  .site header.top .brand-nav{flex:1 1 100%;min-width:0;margin-left:0;order:2}
+  .site header.top .brand-nav ul{width:100%;justify-content:space-between;gap:0}
+  .site header.top .header-cta{order:1;margin-left:auto}
+}
 </style>
 <script type="application/ld+json">
 {
