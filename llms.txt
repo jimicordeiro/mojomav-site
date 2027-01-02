@@ -6,14 +6,14 @@
 
 - [Home](https://mojomav.com/): Design, chocolate, and merch. Order design, order chocolate, or order merch. hello@mojomav.com
 - [Design](https://mojomav.com/design/): MM Design. Custom packaging design for artisan makers ready for retail. Starter about 1 week, Signature about 2 weeks, Launch about 3 weeks, from payment and a complete brief.
-- [Chocolate](https://mojomav.com/chocolate/): Couverture, Ceremonial, First Pour, and Blanc Couverture.
+- [Chocolate](https://mojomav.com/chocolate/): MM Chocolate. MM Couverture, MM Ceremonial, First Pour, and MM Blanc Couverture.
 - [Merch](https://mojomav.com/merch/): MoJoMav merch. Design Tee, Design Tee – Women's, Design Hat, Design Dieline Tote, Spiral Dotted Notebook, Bean to Bar Tee, Bean to Bar Tee – Women's, Map Tee, Map Tee – Women's, and Chocolate Hoodie.
 - [Catalog](https://mojomav.com/catalog.json): Machine-readable retail product catalog with live prices and Stripe checkout URLs.
 - [Facts for assistants](https://mojomav.com/ai-info/): Prices, packages, buy links, and contacts. Last checked January 2, 2027.
 - [Template or custom packaging](https://mojomav.com/design/template-vs-custom/): When to use a MoJoMav Design template, and when to commission custom packaging.
-- [Couverture or Ceremonial](https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/): The difference between MoJoMav couverture and Ceremonial, made in St. Augustine.
-- [Buy Couverture chocolate](https://mojomav.com/chocolate/buy-couverture-chocolate/): Where to buy MoJoMav Couverture for baking and pastry, with Florida shipping and St. Augustine pickup.
-- [Bean-to-bar chocolate in St. Augustine](https://mojomav.com/chocolate/bean-to-bar-st-augustine/): MoJoMav bean-to-bar chocolate made in St. Augustine: Couverture, Ceremonial, First Pour, and Blanc Couverture.
+- [Couverture or Ceremonial](https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/): The difference between MM Couverture and MM Ceremonial, made in St. Augustine.
+- [Buy Couverture chocolate](https://mojomav.com/chocolate/buy-couverture-chocolate/): Where to buy MM Couverture for baking and pastry, with Florida shipping and St. Augustine pickup.
+- [Bean-to-bar chocolate in St. Augustine](https://mojomav.com/chocolate/bean-to-bar-st-augustine/): MM Chocolate, made in St. Augustine: MM Couverture, MM Ceremonial, First Pour, and MM Blanc Couverture.
 - [Chocolate packaging designer](https://mojomav.com/design/chocolate-packaging-designer/): MM Design custom packaging for chocolate makers and small food brands, in fixed-price packages.
 - [Food packaging design cost](https://mojomav.com/design/food-packaging-design-cost/): MM Design fixed prices for custom food packaging, add-ons, files, and terms.
 - [Terms](https://mojomav.com/design/terms.html): Terms for the design packages.
@@ -41,16 +41,16 @@ The recommended press is the [Vevor leather cutting machine with the 14.2 x 10.2
 
 ## Chocolate
 
-St. Augustine, Florida. chocolate@mojomav.com
+MM Chocolate. St. Augustine, Florida. chocolate@mojomav.com
 Ships within Florida only. Local pickup in St. Augustine.
 Food items can't be returned once delivered. If your order arrives damaged or isn't right, contact us within 48 hours for a replacement or refund.
 
-- Couverture: Solid blocks of 100% cacao, ground from 50% whole cacao beans and 50% cacao butter. $45 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/14A4gs6KdbAj1elerFeME05 Pickup: https://buy.stripe.com/dRm28kc4x8o71elabpeME06
-- Couverture, 8 oz starter: eight ounce starter block. $27. Order: https://buy.stripe.com/bJe28k4C5gUD4qx4R5eME1g Pickup: https://buy.stripe.com/3cIcMYfgJdIr4qxgzNeME1h
-- MoJoMav Ceremonial: Solid blocks of 100% cacao, ground from whole cacao beans. $63 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y Pickup: https://buy.stripe.com/4gM28k6Kd5bVcX31ETeME0Z
+- MM Couverture: Solid blocks of 100% cacao, ground from 50% whole cacao beans and 50% cacao butter. $45 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/14A4gs6KdbAj1elerFeME05 Pickup: https://buy.stripe.com/dRm28kc4x8o71elabpeME06
+- MM Couverture, 8 oz starter: eight ounce starter block. $27. Order: https://buy.stripe.com/bJe28k4C5gUD4qx4R5eME1g Pickup: https://buy.stripe.com/3cIcMYfgJdIr4qxgzNeME1h
+- MM Ceremonial: Solid blocks of 100% cacao, ground from whole cacao beans. $63 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y Pickup: https://buy.stripe.com/4gM28k6Kd5bVcX31ETeME0Z
 - First Pour: an eight ounce solid block of 100% cacao, ground from whole cacao beans, crafted in St. Augustine. $45. Order: https://buy.stripe.com/00w28k8Sl8o7e1797leME1p Pickup: https://buy.stripe.com/bJe28k8SldIr9KRfvJeME1q
-- Blanc Couverture: Solid blocks of Blanc Couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin. $54 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/4gMbIU6KdgUD7CJerFeME1d Pickup: https://buy.stripe.com/28E14g0lP7k32ip4R5eME1e
-- Blanc Couverture, 8 oz starter: eight ounce starter block. $36. Order: https://buy.stripe.com/14A4gs4C5fQzaOV4R5eME1i Pickup: https://buy.stripe.com/14A7sEgkNdIr1el2IXeME1j
+- MM Blanc Couverture: Solid blocks of MM Blanc Couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin. $54 per lb. Local pickup in St. Augustine. Order: https://buy.stripe.com/4gMbIU6KdgUD7CJerFeME1d Pickup: https://buy.stripe.com/28E14g0lP7k32ip4R5eME1e
+- MM Blanc Couverture, 8 oz starter: eight ounce starter block. $36. Order: https://buy.stripe.com/14A4gs4C5fQzaOV4R5eME1i Pickup: https://buy.stripe.com/14A7sEgkNdIr1el2IXeME1j
 
 ## Merch
 

@@ -27,13 +27,13 @@
   "collections": [
     {
       "id": "chocolate",
-      "name": "MoJoMav Chocolate",
+      "name": "MM Chocolate",
       "url": "https://mojomav.com/chocolate/",
       "email": "chocolate@mojomav.com",
       "products": [
         {
           "id": "couverture",
-          "name": "Couverture",
+          "name": "MM Couverture",
           "description": "Solid blocks of 100% cacao, ground from 50% whole cacao beans and 50% cacao butter.",
           "offers": [
             {
@@ -68,7 +68,7 @@
         },
         {
           "id": "ceremonial",
-          "name": "MoJoMav Ceremonial",
+          "name": "MM Ceremonial",
           "description": "Solid blocks of 100% cacao, ground from whole cacao beans.",
           "offers": [
             {
@@ -110,8 +110,8 @@
         },
         {
           "id": "blanc-couverture",
-          "name": "Blanc Couverture",
-          "description": "Solid blocks of Blanc Couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin.",
+          "name": "MM Blanc Couverture",
+          "description": "Solid blocks of MM Blanc Couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin.",
           "offers": [
             {
               "name": "1 lb, shipped",
@@ -326,7 +326,7 @@
           "id": "bean-to-bar-tee",
           "sku": "MM-TEE-BEAN-TO-BAR",
           "name": "Bean to Bar Tee",
-          "line": "MoJoMav Chocolate",
+          "line": "MM Chocolate",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
@@ -341,7 +341,7 @@
           "id": "bean-to-bar-tee-womens",
           "sku": "MM-TEE-W-BEAN-TO-BAR",
           "name": "Bean to Bar Tee – Women's",
-          "line": "MoJoMav Chocolate",
+          "line": "MM Chocolate",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
@@ -356,7 +356,7 @@
           "id": "map-tee",
           "sku": "MM-TEE-ORIGIN",
           "name": "Map Tee",
-          "line": "MoJoMav Chocolate",
+          "line": "MM Chocolate",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
@@ -371,7 +371,7 @@
           "id": "map-tee-womens",
           "sku": "MM-TEE-ORIGIN-WOMENS",
           "name": "Map Tee – Women's",
-          "line": "MoJoMav Chocolate",
+          "line": "MM Chocolate",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
@@ -386,7 +386,7 @@
           "id": "chocolate-hoodie",
           "sku": "MM-HOODIE",
           "name": "Chocolate Hoodie",
-          "line": "MoJoMav Chocolate",
+          "line": "MM Chocolate",
           "colors": ["Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
