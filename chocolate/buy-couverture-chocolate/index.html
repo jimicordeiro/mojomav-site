@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-30BYKY39JC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-30BYKY39JC');
+document.addEventListener('click', function (event) {
+  var link = event.target.closest ? event.target.closest('a') : null;
+  if (!link || !link.href) return;
+  var host;
+  try { host = new URL(link.href).hostname; } catch (e) { return; }
+  if (host === 'etsy.com' || host.slice(-9) === '.etsy.com') {
+    gtag('event', 'etsy_click', { link_url: link.href, transport_type: 'beacon' });
+    return;
+  }
+  if (host === 'buy.stripe.com') {
+    if (link.hasAttribute('data-ship-gate')) return;
+    var text = (link.textContent || '').replace(/\s+/g, ' ').trim();
+    var named = text.match(/^Order\s+(.+)$/i);
+    var item = named ? named[1] : '';
+    if (!item) {
+      var card = link.closest && link.closest('article');
+      var heading = card && card.querySelector('h3');
+      if (heading) item = heading.textContent.replace(/\s+/g, ' ').trim();
+    }
+    var params = { link_url: link.href, transport_type: 'beacon' };
+    if (item) params.item_name = item;
+    gtag('event', 'begin_checkout', params);
+  }
+});
+document.addEventListener('submit', function (event) {
+  var form = event.target;
+  if (!form || form.id !== 'brief-form') return;
+  gtag('event', 'generate_lead', { transport_type: 'beacon' });
+}, true);
+</script>
+<title>Buy Couverture Chocolate for Baking and Pastry | Method &amp; Mastery Chocolate, St. Augustine</title>
+<meta name="description" content="Method &amp; Mastery Chocolate makes bean-to-bar Couverture in St. Augustine, Florida, for chocolatiers and bakers. Couverture is $45 per lb, and an 8 oz starter block is $27. Ships within Florida; local pickup in St. Augustine.">
+<link rel="canonical" href="https://mojomav.com/chocolate/buy-couverture-chocolate/">
+<meta property="og:title" content="Buy Couverture Chocolate for Baking and Pastry | Method &amp; Mastery Chocolate, St. Augustine">
+<meta property="og:description" content="Method &amp; Mastery Chocolate makes bean-to-bar Couverture in St. Augustine, Florida, for chocolatiers and bakers. Couverture is $45 per lb, and an 8 oz starter block is $27. Ships within Florida; local pickup in St. Augustine.">
+<meta property="og:url" content="https://mojomav.com/chocolate/buy-couverture-chocolate/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://mojomav.com/chocolate/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Buy Couverture Chocolate for Baking and Pastry | Method &amp; Mastery Chocolate, St. Augustine">
+<meta name="twitter:description" content="Method &amp; Mastery Chocolate makes bean-to-bar Couverture in St. Augustine, Florida, for chocolatiers and bakers. Couverture is $45 per lb, and an 8 oz starter block is $27. Ships within Florida; local pickup in St. Augustine.">
+<meta name="twitter:image" content="https://mojomav.com/chocolate/assets/og.jpg">
+<link rel="icon" href="../../assets/favicon-mm-ring_v2.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon-mm-ring_v2_32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../../assets/favicon-mm-ring_v2_96.png" type="image/png" sizes="96x96">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/cottage-gate.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mojomav.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Chocolate", "item": "https://mojomav.com/chocolate/"},
+        {"@type": "ListItem", "position": 3, "name": "Buy Couverture Chocolate", "item": "https://mojomav.com/chocolate/buy-couverture-chocolate/"}
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Where to buy couverture chocolate in Florida",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "author": {"@type": "Person", "name": "James Cordeiro"},
+      "publisher": {"@type": "Organization", "name": "Method & Mastery Chocolate", "url": "https://mojomav.com/"},
+      "mainEntityOfPage": "https://mojomav.com/chocolate/buy-couverture-chocolate/",
+      "description": "Method & Mastery Chocolate makes bean-to-bar Couverture in St. Augustine, Florida, for chocolatiers and bakers. Couverture is $45 per lb, and an 8 oz starter block is $27. Ships within Florida; local pickup in St. Augustine."
+    }
+  ]
+}
+</script>
+</head>
+<body class="site">
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo logo-division" href="../" aria-label="Chocolate"><span class="logo-mark"><img src="../../assets/lockups/mojomav-chocolate_R2-E_lockup-horizontal_on-dark_v3.svg" alt="" width="707" height="403.38"></span><span class="logo-division-name">Chocolate</span></a>
+    <nav class="brand-nav" aria-label="Site">
+      <ul>
+        <li><a href="../../">Home</a></li>
+        <li><a href="../" aria-current="page">Chocolate</a></li>
+        <li><a href="../../design/">Design</a></li>
+        <li><a href="../../merch/">Merch</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="../#request">Order</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="facts">
+  <div class="wrap">
+    <div class="eyebrow brand-case">Method &amp; Mastery Chocolate</div>
+    <h1>Where to buy couverture chocolate in Florida</h1>
+    <p class="byline">Method &amp; Mastery &middot; January 2, 2027</p>
+    <p class="lead">Method &amp; Mastery Chocolate makes bean-to-bar Couverture in St. Augustine, Florida, for chocolatiers and bakers. Couverture is $45 per lb, and an 8 oz starter block is $27. Ships within Florida; local pickup in St. Augustine.</p>
+    <div class="cta-row">
+      <a class="btn solid" href="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-ship-gate="Couverture" data-checkout="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-price="45" data-item="Couverture">Order Couverture</a>
+      <a class="pickup" href="https://buy.stripe.com/dRm28kc4x8o71elabpeME06" data-item="Couverture, pickup" data-price="45">Local pickup, St. Augustine</a>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="https://buy.stripe.com/bJe28k4C5gUD4qx4R5eME1g" data-ship-gate="Couverture, 8 oz starter" data-checkout="https://buy.stripe.com/bJe28k4C5gUD4qx4R5eME1g" data-price="27" data-item="Couverture, 8 oz starter">Order 8 oz starter</a>
+      <a class="pickup" href="https://buy.stripe.com/3cIcMYfgJdIr4qxgzNeME1h" data-item="Couverture, 8 oz starter, pickup" data-price="27">Local pickup, St. Augustine</a>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="https://buy.stripe.com/4gMbIU6KdgUD7CJerFeME1d" data-ship-gate="Blanc Couverture" data-checkout="https://buy.stripe.com/4gMbIU6KdgUD7CJerFeME1d" data-price="54" data-item="Blanc Couverture">Order Blanc</a>
+      <a class="pickup" href="https://buy.stripe.com/28E14g0lP7k32ip4R5eME1e" data-item="Blanc Couverture, pickup" data-price="54">Local pickup, St. Augustine</a>
+    </div>
+
+    <div class="answer-shots">
+      <img src="../assets/mojomav-couverture-pouch-logo-v5.jpg" alt="Pouch of Couverture beside broken pieces of dark and white couverture" width="2000" height="2500" loading="lazy">
+      <img src="../assets/mojomav-blanc-pouch-v7.jpg" alt="Pouch of Blanc Couverture beside broken pieces of pale cacao butter couverture" width="2000" height="2500" loading="lazy">
+    </div>
+
+    <h2>How it is made</h2>
+    <p>James Cordeiro makes this chocolate in St. Augustine. He roasts the cacao, cracks the whole roasted beans, and stone-grinds them slowly in a stone melanger. The cacao is sourced directly and made by hand in small batches.</p>
+
+    <h2>Couverture</h2>
+    <p>Solid blocks of 100% cacao, ground from 50% whole cacao beans and 50% cacao butter. Built for the pastry bar: glossy temper, clean snap, silky ganache. $45 per lb. The 8 oz starter block is $27 for a first bake.</p>
+
+    <h2>Blanc Couverture</h2>
+    <p>Solid blocks of Blanc Couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin. A pale couverture for finishing, molding, and pastry, with a clean melt and a quiet cacao-butter sweetness. $54 per lb. The 8 oz starter block is $36.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th>Couverture</th>
+          <th>Blanc Couverture</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Price per lb</td>
+          <td>$45</td>
+          <td>$54</td>
+        </tr>
+        <tr>
+          <td>8 oz starter</td>
+          <td>$27</td>
+          <td>$36</td>
+        </tr>
+        <tr>
+          <td>Made for</td>
+          <td>Chocolatiers and bakers</td>
+          <td>Finishing, molding, and pastry</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Shipping and returns</h2>
+    <p>Ships within Florida only. Local pickup in St. Augustine. Food items can't be returned once delivered. If your order arrives damaged or isn't right, contact us within 48 hours for a replacement or refund.</p>
+    <p>Bakeries, pastry kitchens, and chocolatiers can order Couverture from this page or from <a href="../">Method &amp; Mastery Chocolate</a>. Compare Couverture with Ceremonial on <a href="../couverture-vs-ceremonial-cacao/">Couverture or Ceremonial</a>. Questions: <a href="mailto:chocolate@mojomav.com">chocolate@mojomav.com</a>.</p>
+
+    <div class="cta-row">
+      <a class="btn solid" href="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-ship-gate="Couverture" data-checkout="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-price="45" data-item="Couverture">Order Couverture</a>
+      <a class="pickup" href="https://buy.stripe.com/dRm28kc4x8o71elabpeME06" data-item="Couverture, pickup" data-price="45">Local pickup, St. Augustine</a>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="https://buy.stripe.com/bJe28k4C5gUD4qx4R5eME1g" data-ship-gate="Couverture, 8 oz starter" data-checkout="https://buy.stripe.com/bJe28k4C5gUD4qx4R5eME1g" data-price="27" data-item="Couverture, 8 oz starter">Order 8 oz starter</a>
+      <a class="btn" href="https://buy.stripe.com/4gMbIU6KdgUD7CJerFeME1d" data-ship-gate="Blanc Couverture" data-checkout="https://buy.stripe.com/4gMbIU6KdgUD7CJerFeME1d" data-price="54" data-item="Blanc Couverture">Order Blanc</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+    <a class="logo logo-division" href="../" aria-label="Chocolate"><span class="logo-mark"><img src="../../assets/lockups/mojomav-chocolate_R2-E_lockup-horizontal_on-dark_v3.svg" alt="" width="707" height="403.38"></span><span class="logo-division-name">Chocolate</span></a>
+    <p><a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Substack</a></p>
+    <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+    <p>Packaging designed in-house by <a href="/design/">Method &amp; Mastery Design</a> &middot; <a href="../../merch/">Merch</a></p>
+    </div>
+    <div class="footer-contact">
+      <span>Contact</span>
+      <a href="mailto:chocolate@mojomav.com">chocolate@mojomav.com</a>
+    </div>
+    <form class="signup" action="https://mojomav.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+      <label for="signup-email" class="brand-case">Method &amp; Mastery</label>
+      <div class="signup-row">
+        <input type="email" id="signup-email" name="email" required autocomplete="email" spellcheck="false">
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</footer>
+<script src="../../assets/config.js"></script>
+<script src="../../assets/waitlist-config.js"></script>
+<script src="../../assets/cottage-gate.js"></script>
+<script src="../../assets/utm.js"></script>
+</body>
+</html>

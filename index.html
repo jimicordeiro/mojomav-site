@@ -40,19 +40,19 @@ document.addEventListener('submit', function (event) {
   gtag('event', 'generate_lead', { transport_type: 'beacon' });
 }, true);
 </script>
-<title>MoJoMav | Bean-to-bar chocolate and packaging design, St Augustine FL</title>
-<meta name="description" content="MoJoMav. Design and chocolate. Order design or order chocolate, or write to hello@mojomav.com.">
+<title>Method &amp; Mastery | Bean-to-bar chocolate and packaging design, St Augustine FL</title>
+<meta name="description" content="Method &amp; Mastery. Design and chocolate. Order design or order chocolate, or write to hello@mojomav.com.">
 <link rel="canonical" href="https://mojomav.com/">
-<meta property="og:title" content="MoJoMav | Bean-to-bar chocolate and packaging design, St Augustine FL">
-<meta property="og:description" content="MoJoMav. Design and chocolate. Order design or order chocolate, or write to hello@mojomav.com.">
+<meta property="og:title" content="Method &amp; Mastery | Bean-to-bar chocolate and packaging design, St Augustine FL">
+<meta property="og:description" content="Method &amp; Mastery. Design and chocolate. Order design or order chocolate, or write to hello@mojomav.com.">
 <meta property="og:url" content="https://mojomav.com/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://mojomav.com/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MoJoMav | Bean-to-bar chocolate and packaging design, St Augustine FL">
-<meta name="twitter:description" content="MoJoMav. Design and chocolate. Order design or order chocolate, or write to hello@mojomav.com.">
+<meta name="twitter:title" content="Method &amp; Mastery | Bean-to-bar chocolate and packaging design, St Augustine FL">
+<meta name="twitter:description" content="Method &amp; Mastery. Design and chocolate. Order design or order chocolate, or write to hello@mojomav.com.">
 <meta name="twitter:image" content="https://mojomav.com/assets/og.jpg">
 <link rel="icon" href="assets/favicon-mm-ring_v2.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-mm-ring_v2_32.png" type="image/png" sizes="32x32">
@@ -64,6 +64,13 @@ document.addEventListener('submit', function (event) {
 <style>
 .home .entry-col{display:flex;flex-direction:column;gap:14px}
 .home .entry-order{display:block;width:100%}
+.home .home-facts{margin-top:56px;padding-top:40px;border-top:1px solid var(--line);max-width:42em}
+.home .home-facts h2{font-size:clamp(26px,3vw,36px);font-weight:350}
+.home .home-facts p{margin-top:14px;font-size:17px}
+.home .home-facts .home-facts-links{margin-top:8px}
+.home .home-facts a{color:var(--brass);text-decoration:none;border-bottom:1px solid var(--brass-deep)}
+.home .home-facts a:hover{color:var(--cream)}
+@media (max-width:600px){.home .home-facts{margin-top:36px;padding-top:28px}}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 </style>
@@ -73,7 +80,11 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   "@graph": [
     {
       "@type": "Organization",
-      "name": "MoJoMav",
+      "name": "Method & Mastery",
+      "alternateName": ["MoJoMav", "Method & Mastery Chocolate", "Method & Mastery Design", "Method & Mastery Merch", "MOJO MAV LLC"],
+      "legalName": "MOJO MAV LLC",
+      "description": "Method & Mastery is a bean-to-bar chocolate maker and packaging design studio in St. Augustine, Florida, founded by James Cordeiro.",
+      "founder": {"@type": "Person", "name": "James Cordeiro"},
       "url": "https://mojomav.com/",
       "logo": "https://mojomav.com/assets/lockups/mojomav-parent_mm-ring_lockup-horizontal_on-dark_v2.svg",
       "email": "hello@mojomav.com",
@@ -102,16 +113,16 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     },
     {
       "@type": "WebSite",
-      "name": "MoJoMav",
+      "name": "Method & Mastery",
       "url": "https://mojomav.com/",
-      "description": "Bean-to-bar chocolate, packaging design, and merch from MoJoMav in St. Augustine, Florida.",
-      "publisher": {"@type": "Organization", "name": "MoJoMav", "url": "https://mojomav.com/"}
+      "description": "Bean-to-bar chocolate, packaging design, and merch from Method & Mastery in St. Augustine, Florida.",
+      "publisher": {"@type": "Organization", "name": "Method & Mastery", "url": "https://mojomav.com/"}
     },
     {
       "@type": "DataCatalog",
-      "name": "MoJoMav retail catalog",
+      "name": "Method & Mastery retail catalog",
       "url": "https://mojomav.com/catalog.json",
-      "description": "Machine-readable retail catalog for MoJoMav Chocolate, MM Design, and Merch."
+      "description": "Machine-readable retail catalog for Method & Mastery Chocolate, Method & Mastery Design, and Method & Mastery Merch."
     }
   ]
 }
@@ -145,7 +156,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
       <div class="entries">
         <div class="entry-col">
           <a class="entry" href="chocolate/">
-            <img src="assets/entry-chocolate-v2.jpg" alt="3D render of a MoJoMav couverture pouch and a ceremonial pouch of solid 100% cacao, ground from whole cacao beans, with broken cacao" width="1400" height="1400">
+            <img src="assets/entry-chocolate-v2.jpg" alt="3D render of a Couverture pouch and a ceremonial pouch of solid 100% cacao, ground from whole cacao beans, with broken cacao" width="1400" height="1400">
             <span>Chocolate</span>
           </a>
           <a class="btn solid entry-order" href="chocolate/#request">Order chocolate</a>
@@ -159,12 +170,21 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
         </div>
         <div class="entry-col">
           <a class="entry" href="merch/">
-            <img src="merch/assets/pf_mock_tee-1-cacao_main.jpg" alt="MoJoMav Design Tee in Cacao Bean" width="1000" height="1000">
+            <img src="merch/assets/pf_mock_tee-1-cacao_main.jpg" alt="Method &amp; Mastery Tee in Cacao Bean" width="1000" height="1000">
             <span>Merch</span>
           </a>
           <a class="btn solid entry-order" href="merch/">Order merch</a>
         </div>
       </div>
+      <section class="home-facts">
+        <h2>Method &amp; Mastery in St. Augustine</h2>
+        <p>Method &amp; Mastery is a bean-to-bar chocolate maker and packaging design studio in St. Augustine, Florida, founded by James Cordeiro.</p>
+        <p>Method &amp; Mastery Chocolate makes bean-to-bar chocolate in St. Augustine, Florida. Couverture $45/lb, Ceremonial $63/lb, Blanc Couverture $54/lb. Ships within Florida; local pickup in St. Augustine.</p>
+        <p class="home-facts-links"><a href="chocolate/buy-couverture-chocolate/">Buy Couverture chocolate</a> &middot; <a href="chocolate/bean-to-bar-st-augustine/">Bean-to-bar in St. Augustine</a> &middot; <a href="chocolate/">Chocolate</a></p>
+        <p>Method &amp; Mastery Design makes custom packaging for chocolate makers and small food brands, from the maker of Method &amp; Mastery Chocolate. Fixed-price packages from $3,500.</p>
+        <p class="home-facts-links"><a href="design/chocolate-packaging-designer/">Chocolate packaging designer</a> &middot; <a href="design/food-packaging-design-cost/">Food packaging design cost</a> &middot; <a href="design/template-vs-custom/">Template or custom</a> &middot; <a href="design/">Design</a></p>
+        <p>Contact: <a href="mailto:chocolate@mojomav.com">chocolate@mojomav.com</a> for chocolate, <a href="mailto:designs@mojomav.com">designs@mojomav.com</a> for design.</p>
+      </section>
     </div>
   </section>
 </main>

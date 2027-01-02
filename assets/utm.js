@@ -1,4 +1,4 @@
-/* MojoMav attribution: keeps utm_* for the browser session, tags Stripe Payment Link URLs with
+/* Method & Mastery attribution: keeps utm_* for the browser session, tags Stripe Payment Link URLs with
    client_reference_id, and sends a de-duplicated GA4 purchase event on the Stripe success return.
    Works alongside the existing GA4 tag (G-30BYKY39JC) in each page head; it only calls window.gtag. */
 (function () {
@@ -12,6 +12,13 @@
   var q = new URLSearchParams(location.search), found = {}, any = false;
   FIELDS.forEach(function (f) { var v = q.get(f); if (v) { found[f] = v.slice(0, 100); any = true; } });
   if (any) { found.landing = location.pathname; store.set(ss, KEY, found); }
+  else if (!store.get(ss, KEY)) {
+    try {
+      var rh = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./i, "").toLowerCase() : "";
+      var AI = { "chatgpt.com": 1, "chat.openai.com": 1, "claude.ai": 1, "gemini.google.com": 1, "perplexity.ai": 1, "copilot.microsoft.com": 1, "grok.com": 1 };
+      if (AI[rh]) store.set(ss, KEY, { utm_source: rh, utm_medium: "ai-assistant", landing: location.pathname });
+    } catch (e) {}
+  }
   function utm() { return store.get(ss, KEY) || {}; }
 
   // 2. client_reference_id: Stripe allows up to 200 chars of letters, digits, "-" and "_".
