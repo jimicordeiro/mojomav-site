@@ -27,13 +27,13 @@
   "collections": [
     {
       "id": "chocolate",
-      "name": "MM Chocolate",
+      "name": "Method & Mastery Chocolate",
       "url": "https://mojomav.com/chocolate/",
       "email": "chocolate@mojomav.com",
       "products": [
         {
           "id": "couverture",
-          "name": "MM Couverture",
+          "name": "Method & Mastery Couverture",
           "description": "Solid blocks of 100% cacao, ground from 50% whole cacao beans and 50% cacao butter.",
           "offers": [
             {
@@ -68,7 +68,7 @@
         },
         {
           "id": "ceremonial",
-          "name": "MM Ceremonial",
+          "name": "Method & Mastery Ceremonial",
           "description": "Solid blocks of 100% cacao, ground from whole cacao beans.",
           "offers": [
             {
@@ -110,8 +110,8 @@
         },
         {
           "id": "blanc-couverture",
-          "name": "MM Blanc Couverture",
-          "description": "Solid blocks of MM Blanc Couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin.",
+          "name": "Method & Mastery Blanc Couverture",
+          "description": "Solid blocks of Method & Mastery Blanc Couverture crafted in St. Augustine with 100% cacao butter, Direct-Source Single Origin.",
           "offers": [
             {
               "name": "1 lb, shipped",
@@ -147,7 +147,7 @@
     },
     {
       "id": "design",
-      "name": "MM Design",
+      "name": "Method & Mastery Design",
       "url": "https://mojomav.com/design/",
       "email": "designs@mojomav.com",
       "products": [
@@ -189,11 +189,11 @@
         },
         {
           "id": "die-and-press-system",
-          "name": "MM Die and Press System",
+          "name": "Method & Mastery Die and Press System",
           "description": "Five-part system: plate, base, matrix, die and register. Available for local pickup and delivery in St. Augustine. The recommended press is ordered separately from Vevor.",
           "offers": [
             {
-              "name": "MM Die and Press System",
+              "name": "Method & Mastery Die and Press System",
               "price": 805,
               "fulfillment": "pickup-or-delivery-st-augustine",
               "checkout": "https://buy.stripe.com/9B66oA4C5bAjg9f0APeME0y"
@@ -243,20 +243,20 @@
     },
     {
       "id": "merch",
-      "name": "MM Merch",
+      "name": "Method & Mastery Merch",
       "url": "https://mojomav.com/merch/",
       "email": "hello@mojomav.com",
       "products": [
         {
           "id": "design-tee",
           "sku": "MMD-TEE",
-          "name": "MM Design Tee",
-          "line": "MM Design",
+          "name": "Method & Mastery Tee",
+          "line": "Method & Mastery Design",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
             {
-              "name": "MM Design Tee",
+              "name": "Method & Mastery Tee",
               "price": 36,
               "checkout": "https://buy.stripe.com/8x2fZa7Oh47R9KR4R5eME0Q"
             }
@@ -265,13 +265,13 @@
         {
           "id": "design-tee-womens",
           "sku": "MMD-TEE-WOMENS",
-          "name": "MM Design Tee – Women's",
-          "line": "MM Design",
+          "name": "Method & Mastery Tee – Women's",
+          "line": "Method & Mastery Design",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
             {
-              "name": "MM Design Tee – Women's",
+              "name": "Method & Mastery Tee – Women's",
               "price": 36,
               "checkout": "https://buy.stripe.com/9B69AMd8B9sbg9f6ZdeME0R"
             }
@@ -280,13 +280,13 @@
         {
           "id": "design-hat",
           "sku": "MMD-HAT",
-          "name": "MM Design Hat",
-          "line": "MM Design",
+          "name": "Method & Mastery Hat",
+          "line": "Method & Mastery Design",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["OS"],
           "offers": [
             {
-              "name": "MM Design Hat",
+              "name": "Method & Mastery Hat",
               "price": 36,
               "checkout": "https://buy.stripe.com/14AaEQfgJbAjf5b6ZdeME0V"
             }
@@ -295,13 +295,13 @@
         {
           "id": "design-dieline-tote",
           "sku": "MMD-TOTE-DIELINE",
-          "name": "MM Design Dieline Tote",
-          "line": "MM Design",
+          "name": "Method & Mastery Dieline Tote",
+          "line": "Method & Mastery Design",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["OS"],
           "offers": [
             {
-              "name": "MM Design Dieline Tote",
+              "name": "Method & Mastery Dieline Tote",
               "price": 45,
               "checkout": "https://buy.stripe.com/4gMeV6d8B47RcX30APeME0T"
             }
@@ -310,13 +310,13 @@
         {
           "id": "design-spiral-dotted-notebook",
           "sku": "MMD-NOTEBOOK",
-          "name": "MM Design Spiral Dotted Notebook",
-          "line": "MM Design",
+          "name": "Method & Mastery Spiral Dotted Notebook",
+          "line": "Method & Mastery Design",
           "colors": ["Cacao Bean"],
           "sizes": ["OS"],
           "offers": [
             {
-              "name": "MM Design Spiral Dotted Notebook",
+              "name": "Method & Mastery Spiral Dotted Notebook",
               "price": 27,
               "checkout": "https://buy.stripe.com/7sY6oA7Oh5bV0ah1ETeME0X"
             }
@@ -326,7 +326,7 @@
           "id": "bean-to-bar-tee",
           "sku": "MM-TEE-BEAN-TO-BAR",
           "name": "Bean to Bar Tee",
-          "line": "MM Chocolate",
+          "line": "Method & Mastery Chocolate",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
@@ -341,7 +341,7 @@
           "id": "bean-to-bar-tee-womens",
           "sku": "MM-TEE-W-BEAN-TO-BAR",
           "name": "Bean to Bar Tee – Women's",
-          "line": "MM Chocolate",
+          "line": "Method & Mastery Chocolate",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
@@ -356,7 +356,7 @@
           "id": "map-tee",
           "sku": "MM-TEE-ORIGIN",
           "name": "Map Tee",
-          "line": "MM Chocolate",
+          "line": "Method & Mastery Chocolate",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
@@ -371,7 +371,7 @@
           "id": "map-tee-womens",
           "sku": "MM-TEE-ORIGIN-WOMENS",
           "name": "Map Tee – Women's",
-          "line": "MM Chocolate",
+          "line": "Method & Mastery Chocolate",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
@@ -386,7 +386,7 @@
           "id": "chocolate-hoodie",
           "sku": "MM-HOODIE",
           "name": "Chocolate Hoodie",
-          "line": "MM Chocolate",
+          "line": "Method & Mastery Chocolate",
           "colors": ["Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [

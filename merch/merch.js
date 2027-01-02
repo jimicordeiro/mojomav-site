@@ -5,7 +5,7 @@
   var CATALOG = [
     {
       slug: "design-tee", sku: "MMD-TEE", line: "design",
-      title: "MM Design Tee", price: 36,
+      title: "Tee", price: 36,
       stripe_price_id: "price_1UnK7s3Dnw7CtjD8FkyM9rIK",
       checkout: "https://buy.stripe.com/8x2fZa7Oh47R9KR4R5eME0Q",
       external_id_template: "MMD-TEE-{color}-{size}",
@@ -17,7 +17,7 @@
     },
     {
       slug: "design-tee-womens", sku: "MMD-TEE-WOMENS", line: "design",
-      title: "MM Design Tee – Women's", price: 36,
+      title: "Tee – Women's", price: 36,
       stripe_price_id: "price_1UnK853Dnw7CtjD8gcmvuCWi",
       checkout: "https://buy.stripe.com/9B69AMd8B9sbg9f6ZdeME0R",
       external_id_template: "MMD-TEE-W-{color}-{size}",
@@ -29,7 +29,7 @@
     },
     {
       slug: "design-hat", sku: "MMD-HAT", line: "design",
-      title: "MM Design Hat", price: 36,
+      title: "Hat", price: 36,
       stripe_price_id: "price_1UnK8f3Dnw7CtjD8Y0n9xkDT",
       checkout: "https://buy.stripe.com/14AaEQfgJbAjf5b6ZdeME0V",
       external_id_template: "MMD-HAT-{color}-OS",
@@ -41,7 +41,7 @@
     },
     {
       slug: "design-dieline-tote", sku: "MMD-TOTE-DIELINE", line: "design",
-      title: "MM Design Dieline Tote", price: 45,
+      title: "Dieline Tote", price: 45,
       stripe_price_id: "price_1UnK8M3Dnw7CtjD8NLDcSrto",
       checkout: "https://buy.stripe.com/4gMeV6d8B47RcX30APeME0T",
       external_id_template: "MMD-TOTE-DIELINE-{color}-OS",
@@ -53,7 +53,7 @@
     },
     {
       slug: "design-spiral-dotted-notebook", sku: "MMD-NOTEBOOK", line: "design",
-      title: "MM Design Spiral Dotted Notebook", price: 27,
+      title: "Spiral Dotted Notebook", price: 27,
       stripe_price_id: "price_1UnK8w3Dnw7CtjD8sjnWaOTZ",
       checkout: "https://buy.stripe.com/7sY6oA7Oh5bV0ah1ETeME0X",
       external_id_template: "MMD-NOTEBOOK-WHITE-OS",
