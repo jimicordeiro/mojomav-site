@@ -1,4 +1,4 @@
-/* MojoMav attribution: keeps utm_* for the browser session, tags Stripe Payment Link URLs with
+/* Method & Mastery attribution: keeps utm_* for the browser session, tags Stripe Payment Link URLs with
    client_reference_id, and sends a de-duplicated GA4 purchase event on the Stripe success return.
    Works alongside the existing GA4 tag (G-30BYKY39JC) in each page head; it only calls window.gtag. */
 (function () {

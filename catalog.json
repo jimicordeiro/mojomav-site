@@ -1,5 +1,5 @@
 {
-  "name": "MoJoMav retail catalog",
+  "name": "Method & Mastery retail catalog",
   "url": "https://mojomav.com/catalog.json",
   "site": "https://mojomav.com/",
   "updated": "2026-12-26",
@@ -189,11 +189,11 @@
         },
         {
           "id": "die-and-press-system",
-          "name": "MoJoMav Die and Press System",
+          "name": "MM Die and Press System",
           "description": "Five-part system: plate, base, matrix, die and register. Available for local pickup and delivery in St. Augustine. The recommended press is ordered separately from Vevor.",
           "offers": [
             {
-              "name": "MoJoMav Die and Press System",
+              "name": "MM Die and Press System",
               "price": 805,
               "fulfillment": "pickup-or-delivery-st-augustine",
               "checkout": "https://buy.stripe.com/9B66oA4C5bAjg9f0APeME0y"
@@ -243,20 +243,20 @@
     },
     {
       "id": "merch",
-      "name": "Merch",
+      "name": "MM Merch",
       "url": "https://mojomav.com/merch/",
       "email": "hello@mojomav.com",
       "products": [
         {
           "id": "design-tee",
           "sku": "MMD-TEE",
-          "name": "MoJoMav Design Tee",
-          "line": "MoJoMav Design",
+          "name": "MM Design Tee",
+          "line": "MM Design",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
             {
-              "name": "MoJoMav Design Tee",
+              "name": "MM Design Tee",
               "price": 36,
               "checkout": "https://buy.stripe.com/8x2fZa7Oh47R9KR4R5eME0Q"
             }
@@ -265,13 +265,13 @@
         {
           "id": "design-tee-womens",
           "sku": "MMD-TEE-WOMENS",
-          "name": "MoJoMav Design Tee – Women's",
-          "line": "MoJoMav Design",
+          "name": "MM Design Tee – Women's",
+          "line": "MM Design",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["S", "M", "L", "XL", "2XL"],
           "offers": [
             {
-              "name": "MoJoMav Design Tee – Women's",
+              "name": "MM Design Tee – Women's",
               "price": 36,
               "checkout": "https://buy.stripe.com/9B69AMd8B9sbg9f6ZdeME0R"
             }
@@ -280,13 +280,13 @@
         {
           "id": "design-hat",
           "sku": "MMD-HAT",
-          "name": "MoJoMav Design Hat",
-          "line": "MoJoMav Design",
+          "name": "MM Design Hat",
+          "line": "MM Design",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["OS"],
           "offers": [
             {
-              "name": "MoJoMav Design Hat",
+              "name": "MM Design Hat",
               "price": 36,
               "checkout": "https://buy.stripe.com/14AaEQfgJbAjf5b6ZdeME0V"
             }
@@ -295,13 +295,13 @@
         {
           "id": "design-dieline-tote",
           "sku": "MMD-TOTE-DIELINE",
-          "name": "MoJoMav Design Dieline Tote",
-          "line": "MoJoMav Design",
+          "name": "MM Design Dieline Tote",
+          "line": "MM Design",
           "colors": ["Cacao Bean", "Cacao Butter"],
           "sizes": ["OS"],
           "offers": [
             {
-              "name": "MoJoMav Design Dieline Tote",
+              "name": "MM Design Dieline Tote",
               "price": 45,
               "checkout": "https://buy.stripe.com/4gMeV6d8B47RcX30APeME0T"
             }
@@ -310,13 +310,13 @@
         {
           "id": "design-spiral-dotted-notebook",
           "sku": "MMD-NOTEBOOK",
-          "name": "MoJoMav Design Spiral Dotted Notebook",
-          "line": "MoJoMav Design",
+          "name": "MM Design Spiral Dotted Notebook",
+          "line": "MM Design",
           "colors": ["Cacao Bean"],
           "sizes": ["OS"],
           "offers": [
             {
-              "name": "MoJoMav Design Spiral Dotted Notebook",
+              "name": "MM Design Spiral Dotted Notebook",
               "price": 27,
               "checkout": "https://buy.stripe.com/7sY6oA7Oh5bV0ah1ETeME0X"
             }
