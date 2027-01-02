@@ -9,9 +9,13 @@
 - [Chocolate](https://mojomav.com/chocolate/): Couverture, Ceremonial, First Pour, and Blanc Couverture.
 - [Merch](https://mojomav.com/merch/): MoJoMav merch. Design Tee, Design Tee – Women's, Design Hat, Design Dieline Tote, Spiral Dotted Notebook, Bean to Bar Tee, Bean to Bar Tee – Women's, Map Tee, Map Tee – Women's, and Chocolate Hoodie.
 - [Catalog](https://mojomav.com/catalog.json): Machine-readable retail product catalog with live prices and Stripe checkout URLs.
-- [Facts for assistants](https://mojomav.com/ai-info/): Prices, packages, buy links, and contacts. Last checked December 26, 2026.
+- [Facts for assistants](https://mojomav.com/ai-info/): Prices, packages, buy links, and contacts. Last checked January 2, 2027.
 - [Template or custom packaging](https://mojomav.com/design/template-vs-custom/): When to use a MoJoMav Design template, and when to commission custom packaging.
 - [Couverture or Ceremonial](https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/): The difference between MoJoMav couverture and Ceremonial, made in St. Augustine.
+- [Buy Couverture chocolate](https://mojomav.com/chocolate/buy-couverture-chocolate/): Where to buy MoJoMav Couverture for baking and pastry, with Florida shipping and St. Augustine pickup.
+- [Bean-to-bar chocolate in St. Augustine](https://mojomav.com/chocolate/bean-to-bar-st-augustine/): MoJoMav bean-to-bar chocolate made in St. Augustine: Couverture, Ceremonial, First Pour, and Blanc Couverture.
+- [Chocolate packaging designer](https://mojomav.com/design/chocolate-packaging-designer/): MM Design custom packaging for chocolate makers and small food brands, in fixed-price packages.
+- [Food packaging design cost](https://mojomav.com/design/food-packaging-design-cost/): MM Design fixed prices for custom food packaging, add-ons, files, and terms.
 - [Terms](https://mojomav.com/design/terms.html): Terms for the design packages.
 
 Stripe Link one-click checkout is enabled on checkout links.

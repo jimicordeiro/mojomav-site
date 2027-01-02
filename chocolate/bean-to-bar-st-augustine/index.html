@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-30BYKY39JC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-30BYKY39JC');
+document.addEventListener('click', function (event) {
+  var link = event.target.closest ? event.target.closest('a') : null;
+  if (!link || !link.href) return;
+  var host;
+  try { host = new URL(link.href).hostname; } catch (e) { return; }
+  if (host === 'etsy.com' || host.slice(-9) === '.etsy.com') {
+    gtag('event', 'etsy_click', { link_url: link.href, transport_type: 'beacon' });
+    return;
+  }
+  if (host === 'buy.stripe.com') {
+    if (link.hasAttribute('data-ship-gate')) return;
+    var text = (link.textContent || '').replace(/\s+/g, ' ').trim();
+    var named = text.match(/^Order\s+(.+)$/i);
+    var item = named ? named[1] : '';
+    if (!item) {
+      var card = link.closest && link.closest('article');
+      var heading = card && card.querySelector('h3');
+      if (heading) item = heading.textContent.replace(/\s+/g, ' ').trim();
+    }
+    var params = { link_url: link.href, transport_type: 'beacon' };
+    if (item) params.item_name = item;
+    gtag('event', 'begin_checkout', params);
+  }
+});
+document.addEventListener('submit', function (event) {
+  var form = event.target;
+  if (!form || form.id !== 'brief-form') return;
+  gtag('event', 'generate_lead', { transport_type: 'beacon' });
+}, true);
+</script>
+<title>Bean-to-Bar Chocolate in St. Augustine, FL | MoJoMav</title>
+<meta name="description" content="MoJoMav makes bean-to-bar chocolate in small batches in St. Augustine, Florida: Couverture for chocolatiers and bakers, Ceremonial for drinking, and Blanc Couverture. Pick up locally in St. Augustine or have it shipped within Florida.">
+<link rel="canonical" href="https://mojomav.com/chocolate/bean-to-bar-st-augustine/">
+<meta property="og:title" content="Bean-to-Bar Chocolate in St. Augustine, FL | MoJoMav">
+<meta property="og:description" content="MoJoMav makes bean-to-bar chocolate in small batches in St. Augustine, Florida: Couverture for chocolatiers and bakers, Ceremonial for drinking, and Blanc Couverture. Pick up locally in St. Augustine or have it shipped within Florida.">
+<meta property="og:url" content="https://mojomav.com/chocolate/bean-to-bar-st-augustine/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://mojomav.com/chocolate/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bean-to-Bar Chocolate in St. Augustine, FL | MoJoMav">
+<meta name="twitter:description" content="MoJoMav makes bean-to-bar chocolate in small batches in St. Augustine, Florida: Couverture for chocolatiers and bakers, Ceremonial for drinking, and Blanc Couverture. Pick up locally in St. Augustine or have it shipped within Florida.">
+<meta name="twitter:image" content="https://mojomav.com/chocolate/assets/og.jpg">
+<link rel="icon" href="../../assets/favicon-mm-ring_v2.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon-mm-ring_v2_32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../../assets/favicon-mm-ring_v2_96.png" type="image/png" sizes="96x96">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/cottage-gate.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mojomav.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Chocolate", "item": "https://mojomav.com/chocolate/"},
+        {"@type": "ListItem", "position": 3, "name": "Bean-to-bar chocolate in St. Augustine", "item": "https://mojomav.com/chocolate/bean-to-bar-st-augustine/"}
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Bean-to-bar chocolate in St. Augustine",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "author": {"@type": "Organization", "name": "MoJoMav", "url": "https://mojomav.com/"},
+      "publisher": {"@type": "Organization", "name": "MoJoMav", "url": "https://mojomav.com/"},
+      "mainEntityOfPage": "https://mojomav.com/chocolate/bean-to-bar-st-augustine/",
+      "description": "MoJoMav makes bean-to-bar chocolate in small batches in St. Augustine, Florida: Couverture for chocolatiers and bakers, Ceremonial for drinking, and Blanc Couverture. Pick up locally in St. Augustine or have it shipped within Florida."
+    }
+  ]
+}
+</script>
+</head>
+<body class="site">
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo logo-division" href="../" aria-label="Chocolate"><span class="logo-mark"><img src="../../assets/lockups/mojomav-chocolate_R2-E_lockup-horizontal_on-dark_v3.svg" alt="" width="707" height="403.38"></span><span class="logo-division-name">Chocolate</span></a>
+    <nav class="brand-nav" aria-label="Site">
+      <ul>
+        <li><a href="../../">Home</a></li>
+        <li><a href="../" aria-current="page">Chocolate</a></li>
+        <li><a href="../../design/">Design</a></li>
+        <li><a href="../../merch/">Merch</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="../#request">Order</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="facts">
+  <div class="wrap">
+    <div class="eyebrow brand-case">MoJoMav Chocolate</div>
+    <h1>Bean-to-bar chocolate in St. Augustine</h1>
+    <p class="byline">MoJoMav &middot; January 2, 2027</p>
+    <p class="lead">MoJoMav makes bean-to-bar chocolate in small batches in St. Augustine, Florida: Couverture for chocolatiers and bakers, Ceremonial for drinking, and Blanc Couverture. Pick up locally in St. Augustine or have it shipped within Florida.</p>
+    <div class="cta-row">
+      <a class="btn solid" href="https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y" data-ship-gate="MoJoMav Ceremonial" data-checkout="https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y" data-price="63" data-item="MoJoMav Ceremonial">Order Ceremonial</a>
+      <a class="pickup" href="https://buy.stripe.com/4gM28k6Kd5bVcX31ETeME0Z" data-item="MoJoMav Ceremonial, pickup" data-price="63">Local pickup, St. Augustine</a>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="https://buy.stripe.com/00w28k8Sl8o7e1797leME1p" data-ship-gate="First Pour, 8 oz starter" data-checkout="https://buy.stripe.com/00w28k8Sl8o7e1797leME1p" data-price="45" data-item="First Pour, 8 oz starter">Order First Pour</a>
+      <a class="pickup" href="https://buy.stripe.com/bJe28k8SldIr9KRfvJeME1q" data-item="First Pour, 8 oz starter, pickup" data-price="45">Local pickup, St. Augustine</a>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-ship-gate="MoJoMav Couverture" data-checkout="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-price="45" data-item="MoJoMav Couverture">Order Couverture</a>
+      <a class="pickup" href="https://buy.stripe.com/dRm28kc4x8o71elabpeME06" data-item="MoJoMav Couverture, pickup" data-price="45">Local pickup, St. Augustine</a>
+    </div>
+
+    <h2>Made in St. Augustine</h2>
+    <p>James makes the chocolate from cacao to finished bar, and designs its packaging himself. The chocolate is made in small batches in St. Augustine for local pickup, Florida shipping, and gifts from the line.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Couverture</td>
+          <td>$45 per lb</td>
+        </tr>
+        <tr>
+          <td>Ceremonial</td>
+          <td>$63 per lb</td>
+        </tr>
+        <tr>
+          <td>First Pour</td>
+          <td>$45 for 8 oz</td>
+        </tr>
+        <tr>
+          <td>Blanc Couverture</td>
+          <td>$54 per lb</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Ceremonial for drinking</h2>
+    <p>Solid blocks of 100% cacao, ground from whole cacao beans. Made for the café bar and ceremonial drinking: shave from the block and whisk. First Pour is the 8 oz starting size. Ceremonial cacao from this line is sold as MoJoMav Ceremonial.</p>
+
+    <h2>Ordering</h2>
+    <p>Local pickup in St. Augustine. Shipped orders go within Florida only. Buyers in other states can join the waitlist through the Order button. Food items can't be returned once delivered. If your order arrives damaged or isn't right, contact us within 48 hours for a replacement or refund.</p>
+    <p>See <a href="../buy-couverture-chocolate/">where to buy Couverture chocolate</a> and the full line on <a href="../">MoJoMav Chocolate</a>. Makers who want their own packaging designed can visit <a href="../../design/">MM Design</a>. Questions: <a href="mailto:chocolate@mojomav.com">chocolate@mojomav.com</a>.</p>
+
+    <div class="cta-row">
+      <a class="btn solid" href="https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y" data-ship-gate="MoJoMav Ceremonial" data-checkout="https://buy.stripe.com/bJecMY6Kd1ZJg9f3N1eME0Y" data-price="63" data-item="MoJoMav Ceremonial">Order Ceremonial</a>
+      <a class="btn" href="https://buy.stripe.com/00w28k8Sl8o7e1797leME1p" data-ship-gate="First Pour, 8 oz starter" data-checkout="https://buy.stripe.com/00w28k8Sl8o7e1797leME1p" data-price="45" data-item="First Pour, 8 oz starter">Order First Pour</a>
+      <a class="btn" href="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-ship-gate="MoJoMav Couverture" data-checkout="https://buy.stripe.com/14A4gs6KdbAj1elerFeME05" data-price="45" data-item="MoJoMav Couverture">Order Couverture</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+    <a class="logo logo-division" href="../" aria-label="Chocolate"><span class="logo-mark"><img src="../../assets/lockups/mojomav-chocolate_R2-E_lockup-horizontal_on-dark_v3.svg" alt="" width="707" height="403.38"></span><span class="logo-division-name">Chocolate</span></a>
+    <p><a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Substack</a></p>
+    <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+    <p>Packaging designed in-house by <a href="/design/">MoJoMav Design</a> &middot; <a href="../../merch/">Merch</a></p>
+    </div>
+    <div class="footer-contact">
+      <span>Contact</span>
+      <a href="mailto:chocolate@mojomav.com">chocolate@mojomav.com</a>
+    </div>
+    <form class="signup" action="https://mojomav.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+      <label for="signup-email" class="brand-case">Method &amp; Mastery</label>
+      <div class="signup-row">
+        <input type="email" id="signup-email" name="email" required autocomplete="email" spellcheck="false">
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</footer>
+<script src="../../assets/config.js"></script>
+<script src="../../assets/waitlist-config.js"></script>
+<script src="../../assets/cottage-gate.js"></script>
+<script src="../../assets/utm.js"></script>
+</body>
+</html>

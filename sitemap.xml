@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mojomav.com/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://mojomav.com/design/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://mojomav.com/chocolate/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://mojomav.com/merch/</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://mojomav.com/ai-info/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://mojomav.com/catalog.json</loc>
@@ -30,14 +30,30 @@
   </url>
   <url>
     <loc>https://mojomav.com/llms.txt</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://mojomav.com/design/template-vs-custom/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://mojomav.com/chocolate/couverture-vs-ceremonial-cacao/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mojomav.com/chocolate/buy-couverture-chocolate/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mojomav.com/chocolate/bean-to-bar-st-augustine/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mojomav.com/design/chocolate-packaging-designer/</loc>
+    <lastmod>2027-01-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mojomav.com/design/food-packaging-design-cost/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
 </urlset>

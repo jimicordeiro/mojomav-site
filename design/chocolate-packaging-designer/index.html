@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-30BYKY39JC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-30BYKY39JC');
+document.addEventListener('click', function (event) {
+  var link = event.target.closest ? event.target.closest('a') : null;
+  if (!link || !link.href) return;
+  var host;
+  try { host = new URL(link.href).hostname; } catch (e) { return; }
+  if (host === 'etsy.com' || host.slice(-9) === '.etsy.com') {
+    gtag('event', 'etsy_click', { link_url: link.href, transport_type: 'beacon' });
+    return;
+  }
+  if (host === 'buy.stripe.com') {
+    if (link.hasAttribute('data-ship-gate')) return;
+    var text = (link.textContent || '').replace(/\s+/g, ' ').trim();
+    var named = text.match(/^Order\s+(.+)$/i);
+    var item = named ? named[1] : '';
+    if (!item) {
+      var card = link.closest && link.closest('article');
+      var heading = card && card.querySelector('h3');
+      if (heading) item = heading.textContent.replace(/\s+/g, ' ').trim();
+    }
+    var params = { link_url: link.href, transport_type: 'beacon' };
+    if (item) params.item_name = item;
+    gtag('event', 'begin_checkout', params);
+  }
+});
+document.addEventListener('submit', function (event) {
+  var form = event.target;
+  if (!form || form.id !== 'brief-form') return;
+  gtag('event', 'generate_lead', { transport_type: 'beacon' });
+}, true);
+</script>
+<title>Chocolate and Food Packaging Designer for Small Brands | MM Design</title>
+<meta name="description" content="MM Design designs custom packaging for chocolate makers and other artisan food brands. James started by designing packaging for his own bean-to-bar chocolate, MoJoMav, and now designs it for other makers in fixed-price packages: Starter $3,500, Signature $7,200 and Launch $9,800.">
+<link rel="canonical" href="https://mojomav.com/design/chocolate-packaging-designer/">
+<meta property="og:title" content="Chocolate and Food Packaging Designer for Small Brands | MM Design">
+<meta property="og:description" content="MM Design designs custom packaging for chocolate makers and other artisan food brands. James started by designing packaging for his own bean-to-bar chocolate, MoJoMav, and now designs it for other makers in fixed-price packages: Starter $3,500, Signature $7,200 and Launch $9,800.">
+<meta property="og:url" content="https://mojomav.com/design/chocolate-packaging-designer/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://mojomav.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chocolate and Food Packaging Designer for Small Brands | MM Design">
+<meta name="twitter:description" content="MM Design designs custom packaging for chocolate makers and other artisan food brands. James started by designing packaging for his own bean-to-bar chocolate, MoJoMav, and now designs it for other makers in fixed-price packages: Starter $3,500, Signature $7,200 and Launch $9,800.">
+<meta name="twitter:image" content="https://mojomav.com/assets/og.jpg">
+<link rel="icon" href="../../assets/favicon-mm-ring_v2.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon-mm-ring_v2_32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../../assets/favicon-mm-ring_v2_96.png" type="image/png" sizes="96x96">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+footer .footer-grid .footer-brand img{height:68px;width:auto}
+footer .footer-grid .footer-brand p:not(.footer-meta){flex:1 1 200px;min-width:0;white-space:normal}
+@media (max-width:600px){footer .footer-grid .footer-brand p:not(.footer-meta){flex-basis:140px;white-space:normal}}
+.site header.top .logo-division .logo-mark img{height:84.09px}
+@media (max-width:600px){.site header.top .logo-division .logo-mark img{height:63.07px}}
+.site footer .footer-brand img{height:89.35px}
+.site footer .footer-brand img{margin-top:-10.675px;margin-bottom:-10.675px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mojomav.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Design", "item": "https://mojomav.com/design/"},
+        {"@type": "ListItem", "position": 3, "name": "Chocolate packaging designer", "item": "https://mojomav.com/design/chocolate-packaging-designer/"}
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Packaging designer for chocolate makers and small food brands",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "author": {"@type": "Organization", "name": "MoJoMav", "url": "https://mojomav.com/"},
+      "publisher": {"@type": "Organization", "name": "MM Design", "url": "https://mojomav.com/design/"},
+      "mainEntityOfPage": "https://mojomav.com/design/chocolate-packaging-designer/",
+      "description": "MM Design designs custom packaging for chocolate makers and other artisan food brands. James started by designing packaging for his own bean-to-bar chocolate, MoJoMav, and now designs it for other makers in fixed-price packages: Starter $3,500, Signature $7,200 and Launch $9,800."
+    }
+  ]
+}
+</script>
+</head>
+<body class="site">
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo logo-division" href="../" aria-label="Design"><span class="logo-mark"><img src="../../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v5c5.svg" alt="" width="707" height="403.38"></span><span class="logo-division-name">Design</span></a>
+    <nav class="brand-nav" aria-label="Site">
+      <ul>
+        <li><a href="../../">Home</a></li>
+        <li><a href="../../chocolate/">Chocolate</a></li>
+        <li><a href="../" aria-current="page">Design</a></li>
+        <li><a href="../../merch/">Merch</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="../#packages">Order</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="facts">
+  <div class="wrap">
+    <div class="eyebrow brand-case">MM Design</div>
+    <h1>Packaging designer for chocolate makers and small food brands</h1>
+    <p class="byline">MM Design &middot; January 2, 2027</p>
+    <p class="lead">MM Design designs custom packaging for chocolate makers and other artisan food brands. James started by designing packaging for his own bean-to-bar chocolate, MoJoMav, and now designs it for other makers in fixed-price packages: Starter $3,500, Signature $7,200 and Launch $9,800.</p>
+    <div class="cta-row">
+      <a class="btn" href="https://buy.stripe.com/9B63co8Sl7k33mt2IXeME00">Order Starter</a>
+      <a class="btn solid" href="https://buy.stripe.com/6oU6oA6Kd0VF8GN5V9eME01">Order Signature</a>
+      <a class="btn" href="https://buy.stripe.com/00w4gs8SlfQz6yF83heME02">Order Launch</a>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th>Starter</th>
+          <th>Signature</th>
+          <th>Launch</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Price</td>
+          <td>$3,500</td>
+          <td>$7,200</td>
+          <td>$9,800</td>
+        </tr>
+        <tr>
+          <td>Scope</td>
+          <td>1 SKU, custom dieline and artwork, print-ready PDF, source Illustrator (AI) file, 3D stills</td>
+          <td>3 SKUs as one line, plus a product video</td>
+          <td>Signature plus a landing page for the launch</td>
+        </tr>
+        <tr>
+          <td>Turnaround</td>
+          <td>About 1 week</td>
+          <td>About 2 weeks</td>
+          <td>About 3 weeks</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Starter, $3,500</h2>
+    <p>1 SKU, custom dieline and artwork, print-ready PDF, source Illustrator (AI) file, 3D stills; about 1 week.</p>
+    <div class="cta-row">
+      <a class="btn solid" href="https://buy.stripe.com/9B63co8Sl7k33mt2IXeME00">Order Starter</a>
+    </div>
+
+    <h2>Signature, $7,200</h2>
+    <p>3 SKUs as one line, plus a product video; about 2 weeks.</p>
+    <div class="cta-row">
+      <a class="btn solid" href="https://buy.stripe.com/6oU6oA6Kd0VF8GN5V9eME01">Order Signature</a>
+    </div>
+
+    <h2>Launch, $9,800</h2>
+    <p>Signature plus a landing page for the launch; about 3 weeks.</p>
+    <div class="cta-row">
+      <a class="btn solid" href="https://buy.stripe.com/00w4gs8SlfQz6yF83heME02">Order Launch</a>
+    </div>
+
+    <h2>Who it's for</h2>
+    <p>This work is for artisan makers ready for retail, including small-batch chocolate makers who want packaging from someone who has packaged his own bean-to-bar chocolate. Formats: box, wrapper, label or sleeve.</p>
+
+    <h2>Which package fits?</h2>
+    <p>One product: Starter. Three products plus video: Signature. Packaging plus a launch landing page: Launch.</p>
+    <p>Smaller projects can start with a ready-made template or 3D render on the <a href="https://mojomavdesign.etsy.com" target="_blank" rel="noopener">MM Design Etsy shop</a>, including the <a href="https://mojomavdesign.etsy.com/listing/4629816674/chocolate-bar-wrapper-template-classic" target="_blank" rel="noopener">chocolate bar wrapper template</a>.</p>
+    <p>See <a href="../">MM Design</a>, <a href="../food-packaging-design-cost/">food packaging design cost</a>, <a href="../template-vs-custom/">template or custom</a>, and <a href="../../chocolate/">MoJoMav Chocolate</a>. Questions: <a href="mailto:designs@mojomav.com">designs@mojomav.com</a>.</p>
+
+    <div class="cta-row">
+      <a class="btn" href="https://buy.stripe.com/9B63co8Sl7k33mt2IXeME00">Order Starter</a>
+      <a class="btn solid" href="https://buy.stripe.com/6oU6oA6Kd0VF8GN5V9eME01">Order Signature</a>
+      <a class="btn" href="https://buy.stripe.com/00w4gs8SlfQz6yF83heME02">Order Launch</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+    <a class="logo logo-division" href="../" aria-label="Design"><span class="logo-mark"><img src="../../assets/lockups/mojomav-design_lockup-horizontal_on-dark_v5c5.svg" alt="" width="707" height="403.38"></span><span class="logo-division-name">Design</span></a>
+    <p>&copy; 2026 MM Design &middot; <a href="https://mojomavdesign.etsy.com">Etsy shop</a> &middot; <a href="../../merch/">Merch</a> &middot; <a href="https://www.instagram.com/mojomavchocolate/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://mojomav.substack.com" target="_blank" rel="noopener">Substack</a></p>
+    <p class="footer-meta"><a href="/ai-info/">AI info</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+    </div>
+    <div class="footer-contact">
+      <span>Contact</span>
+      <a href="mailto:designs@mojomav.com">designs@mojomav.com</a>
+    </div>
+    <form class="signup" action="https://mojomav.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+      <label for="signup-email" class="brand-case">Method &amp; Mastery</label>
+      <div class="signup-row">
+        <input type="email" id="signup-email" name="email" required autocomplete="email" spellcheck="false">
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</footer>
+<script src="../../assets/config.js"></script>
+<script src="../../assets/utm.js"></script>
+</body>
+</html>
